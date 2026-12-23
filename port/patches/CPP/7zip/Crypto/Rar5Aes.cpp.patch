@@ -1,0 +1,41 @@
+# Upstream: CPP/7zip/Crypto/Rar5Aes.cpp
+# Base-SHA256: dc7be24d61bf68c814a6cf8cee8f5cf0b980da607a5728057b67d6db824e6165
+# Hunk 1: Declare upstream's COM_TRY macros.
+# Hunk 2: Upstream defect: an exception in this throw() method (CDecoder::Init), such as running out of memory for the copy of the key kept in the shared cache (the first encrypted RAR5 member), ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md). The hunk holds the COM_TRY's beginning and end.
+# Hunk 3: Upstream defect: the shared key is copied member by member, the derived keys before the password, so a copy that runs out of memory leaves new keys with the old password and salt, and a later member with that password would use the wrong keys; mark the cache unusable until the copy completes (docs/upstream-fixes.md).
+--- a/CPP/7zip/Crypto/Rar5Aes.cpp
++++ b/CPP/7zip/Crypto/Rar5Aes.cpp
+@@ -3,6 +3,8 @@
+ #include "StdAfx.h"
+ 
+ #include "../../../C/CpuArch.h"
++
++#include "../../Common/ComTry.h"
+ 
+ #ifndef Z7_ST
+ #include "../../Windows/Synchronization.h"
+@@ -148,10 +150,14 @@
+ 
+ Z7_COM7F_IMF(CDecoder::Init())
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   CalcKey_and_CheckPassword();
+   RINOK(SetKey((const Byte *)_key32, kAesKeySize))
+   RINOK(SetInitVector(_iv, AES_BLOCK_SIZE))
+   return CAesCoder::Init();
++  COM_TRY_END
+ }
+ 
+ 
+@@ -260,6 +266,9 @@
+       _needCalc = false;
+       {
+         MT_LOCK
++        // ZPF: upstream leaves the shared key half copied when the password's
++        // copy runs out of memory: unusable until the copy completes.
++        g_Key._needCalc = true;
+         g_Key = *this;
+       }
+     }

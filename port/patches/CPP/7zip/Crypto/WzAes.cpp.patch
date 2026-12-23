@@ -1,0 +1,31 @@
+# Upstream: CPP/7zip/Crypto/WzAes.cpp
+# Base-SHA256: fbeef3255fdb175bce1d4d150d9f3007ba27d9e43beb66e537b6c87e93e0bb2b
+# Hunk 1: Declare upstream's COM_TRY macros.
+# Hunk 2: Upstream defect: an exception in this throw() method (CBaseCoder::CryptoSetPassword), such as running out of memory for the password's copy (AES zip Add and Extract), ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md). The hunk holds the COM_TRY's beginning and end.
+--- a/CPP/7zip/Crypto/WzAes.cpp
++++ b/CPP/7zip/Crypto/WzAes.cpp
+@@ -10,6 +10,8 @@
+ 
+ #include "../../../C/CpuArch.h"
+ 
++#include "../../Common/ComTry.h"
++
+ #include "../Common/StreamUtils.h"
+ 
+ #include "Pbkdf2HmacSha1.h"
+@@ -25,11 +27,15 @@
+ 
+ Z7_COM7F_IMF(CBaseCoder::CryptoSetPassword(const Byte *data, UInt32 size))
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   if (size > kPasswordSizeMax)
+     return E_INVALIDARG;
+   _key.Password.Wipe();
+   _key.Password.CopyFrom(data, (size_t)size);
+   return S_OK;
++  COM_TRY_END
+ }
+ 
+ void CBaseCoder::Init2()

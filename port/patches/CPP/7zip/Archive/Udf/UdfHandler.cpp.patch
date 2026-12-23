@@ -1,0 +1,24 @@
+# Upstream: CPP/7zip/Archive/Udf/UdfHandler.cpp
+# Base-SHA256: 8e1633b9090b345aa884cb41fcd728c725179aacb8365b6301f8fc82204593a7
+# Hunk 1: Upstream defect: an exception in this throw() method (GetStream), such as running out of memory for the stream and extent list of a file it extracts or tests, ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 2: The end of the COM_TRY of hunk 1.
+--- a/CPP/7zip/Archive/Udf/UdfHandler.cpp
++++ b/CPP/7zip/Archive/Udf/UdfHandler.cpp
+@@ -260,6 +260,9 @@
+ 
+ Z7_COM7F_IMF(CHandler::GetStream(UInt32 index, ISequentialInStream **stream))
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   *stream = NULL;
+ 
+   const CRef2 &ref2 = _refs2[index];
+@@ -316,6 +319,7 @@
+   extentStreamSpec->Init();
+   *stream = extentStream.Detach();
+   return S_OK;
++  COM_TRY_END
+ }
+ 
+ Z7_COM7F_IMF(CHandler::Extract(const UInt32 *indices, UInt32 numItems,

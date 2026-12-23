@@ -1,0 +1,30 @@
+# Upstream: CPP/7zip/Compress/ImplodeDecoder.cpp
+# Base-SHA256: b9960b13b9d2f9bb886fa534d411ab50baed6719ebfe5246930550446470be7a
+# Hunk 1: Upstream defect: CHuffmanDecoder::Decode is throw() and refills the bit buffer from CInBuffer, which throws when the archive's read fails, so a read error while it decodes a literal ends the process; refill the buffer before the call, where the exception reaches Code()'s handler and is returned as the read's error (docs/upstream-fixes.md).
+# Hunk 2: The same before the distance and length Decode calls of hunk 1's defect.
+--- a/CPP/7zip/Compress/ImplodeDecoder.cpp
++++ b/CPP/7zip/Compress/ImplodeDecoder.cpp
+@@ -150,6 +150,11 @@
+       Byte b;
+       if (literalsOn)
+       {
++        // ZPF: upstream throw() byte reader: Decode is throw(), so a read
++        // error while it refills the bit buffer would end the process.
++        // Refill here, where the error reaches Code()'s handler; Decode then
++        // reads no byte. The same before each Decode below.
++        _inBitStream.Normalize();
+         const unsigned sym = _litDecoder.Decode(&_inBitStream);
+         // if (sym >= kLitTableSize) break;
+         b = (Byte)sym;
+@@ -162,9 +167,11 @@
+     else
+     {
+       const UInt32 lowDistBits = _inBitStream.ReadBits(numDistDirectBits);
++      _inBitStream.Normalize();
+       UInt32 dist = (UInt32)_distDecoder.Decode(&_inBitStream);
+       // if (dist >= kDistTableSize) break;
+       dist = (dist << numDistDirectBits) + lowDistBits;
++      _inBitStream.Normalize();
+       unsigned len = _lenDecoder.Decode(&_inBitStream);
+       // if (len >= kLenTableSize) break;
+       if (len == kLenTableSize - 1)

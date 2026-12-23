@@ -1,0 +1,24 @@
+# Upstream: CPP/7zip/Archive/GzHandler.cpp
+# Base-SHA256: a355f9c1f0516f36512d393e64976c91a60bbc644eb43c3e59dcd9797495b817
+# Hunk 1: Upstream defect: an exception in this throw() method (SetProperties), such as running out of memory for the compression options of an Add, ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 2: The end of the COM_TRY of hunk 1.
+--- a/CPP/7zip/Archive/GzHandler.cpp
++++ b/CPP/7zip/Archive/GzHandler.cpp
+@@ -1153,6 +1153,9 @@
+ 
+ Z7_COM7F_IMF(CHandler::SetProperties(const wchar_t * const *names, const PROPVARIANT *values, UInt32 numProps))
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   _timeOptions.Init();
+   _props.Init();
+ 
+@@ -1183,6 +1186,7 @@
+     RINOK(_props.SetProperty(name, value))
+   }
+   return S_OK;
++  COM_TRY_END
+ }
+ 
+ static const Byte k_Signature[] = { kSignature_0, kSignature_1, kSignature_2 };

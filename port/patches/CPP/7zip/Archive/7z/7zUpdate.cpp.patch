@@ -1,0 +1,95 @@
+# Upstream: CPP/7zip/Archive/7z/7zUpdate.cpp
+# Base-SHA256: 4e6d1dbe0b8a44056b497c7afaaceb91231d0258b5f39f446a280e732fb6a83a
+# Hunk 1: Upstream defect: the decoder thread clears dataAfterEnd_Error only inside its try, after the password string is made, so a failure there leaves the flag unset (the constructor does not set it either) and the repack reads garbage as data after the end; clear it first (docs/upstream-fixes.md).
+# Hunk 2: Upstream defect: running out of memory on the repack's decoder thread is reported as E_FAIL, which the port shows as a data error; report it as E_OUTOFMEMORY (docs/upstream-fixes.md).
+# Hunk 3: Upstream defect: a repack is left without waiting for its decoder thread, on an exception (running out of memory in the encoder) or an early return, while that thread may still use the repack's state; a waiter, declared before the repack's streams, waits for the thread once they are released (docs/upstream-fixes.md).
+# Hunk 4: The waiter of hunk 3 for this repack.
+# Hunk 5: Upstream defect: the repack makes the stream binder's streams before its semaphore and event, so a failed allocation between them (the write stream) releases a semaphore that was never made: a hang, or glibc's corrupted-mutex abort; make them first (docs/upstream-fixes.md).
+# Hunk 6: The decoder thread runs: the waiter of hunk 4 waits for it if the repack is left early.
+# Hunk 7: The repack waits for the thread itself: the waiter has nothing left to do.
+--- a/CPP/7zip/Archive/7z/7zUpdate.cpp
++++ b/CPP/7zip/Archive/7z/7zUpdate.cpp
+@@ -1805,6 +1805,9 @@
+ 
+ void CThreadDecoder::Execute()
+ {
++  // ZPF: upstream clears this only once the try below has started: a failure
++  // before then (the password string) left it unset, and the repack read it.
++  dataAfterEnd_Error = false;
+   try
+   {
+     #ifndef Z7_NO_CRYPTO
+@@ -1838,6 +1841,12 @@
+ 
+       );
+   }
++  // ZPF: upstream reports running out of memory on the decoder's thread as
++  // E_FAIL, which reads as a data error. Report it as what it is.
++  catch(const CNewException &)
++  {
++    Result = E_OUTOFMEMORY;
++  }
+   catch(...)
+   {
+     Result = E_FAIL;
+@@ -1849,6 +1858,21 @@
+   */
+   FosSpec->_stream.Release();
+ }
++
++// ZPF: upstream leaves a repack without waiting for its decoder thread, on an
++// exception or an early return, while that thread may still use the repack's
++// state. Declared before the repack's streams, the waiter runs once they are
++// released, so the thread's writes end and it finishes.
++struct CThreadDecoderWaiter
++{
++  CThreadDecoder *Decoder;
++  CThreadDecoderWaiter(): Decoder(NULL) {}
++  ~CThreadDecoderWaiter()
++  {
++    if (Decoder)
++      Decoder->WaitExecuteFinish();
++  }
++};
+ 
+ #endif
+ 
+@@ -2472,6 +2496,9 @@
+         unsigned startPackIndex = newDatabase.PackSizes.Size();
+         UInt64 curUnpackSize;
+         {
++          #ifndef Z7_ST
++          CThreadDecoderWaiter decoderWaiter; // ZPF: see CThreadDecoderWaiter
++          #endif
+           CMyComPtr<ISequentialInStream> sbInStream;
+           CRepackStreamBase *repackBase;
+           CFolderInStream2 *FosSpec2 = NULL;
+@@ -2484,8 +2511,11 @@
+             {
+               repackBase = threadDecoder.FosSpec;
+               CMyComPtr<ISequentialOutStream> sbOutStream;
++              // ZPF: upstream makes the binder's streams before its events: a
++              // failure between them released a semaphore never made (a hang
++              // or a corrupted mutex). Make the events first.
++              RINOK(sb.Create_ReInit())
+               sb.CreateStreams2(sbInStream, sbOutStream);
+-              RINOK(sb.Create_ReInit())
+               
+               threadDecoder.FosSpec->_stream = sbOutStream;
+               
+@@ -2559,6 +2589,7 @@
+               WRes wres = threadDecoder.Start();
+               if (wres != 0)
+                 return HRESULT_FROM_WIN32(wres);
++              decoderWaiter.Decoder = &threadDecoder; // ZPF: see CThreadDecoderWaiter
+             }
+             #endif
+           }
+@@ -2594,6 +2625,7 @@
+             sbInStream.Release();
+             
+             {
++              decoderWaiter.Decoder = NULL; // ZPF: see CThreadDecoderWaiter
+               const WRes wres = threadDecoder.WaitExecuteFinish();
+               if (wres != 0)
+                 return HRESULT_FROM_WIN32(wres);

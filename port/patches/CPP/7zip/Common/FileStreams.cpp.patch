@@ -1,0 +1,69 @@
+# Upstream: CPP/7zip/Common/FileStreams.cpp
+# Base-SHA256: 3dd954bf17ec8db80c979171813376a76c5138f42597b6cf9859177f51b17bfc
+# Hunk 1: Declare upstream's COM_TRY macros.
+# Hunk 2: Upstream defect: the read-error branch of this throw() method (CInFileStream::Read) calls the update callback's hook, which builds a message; running out of memory there ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 3: Declare the native birth-time hooks (port/core/upstream/file_stream_hooks.hpp).
+# Hunk 4: GetProps: creation time is the native birth time, never the inode change time.
+# Hunk 5: GetProps2: creation time is the native birth time, never the inode change time.
+# Hunk 6: GetProperty: kpidCTime is the native birth time, or empty when unavailable.
+--- a/CPP/7zip/Common/FileStreams.cpp
++++ b/CPP/7zip/Common/FileStreams.cpp
+@@ -33,6 +33,8 @@
+ #endif
+ 
+ #endif // _WIN32
++
++#include "../../Common/ComTry.h"
+ 
+ #include "../../Windows/FileFind.h"
+ 
+@@ -224,7 +226,13 @@
+       return S_OK; // end of stream
+ #endif
+     if (Callback)
++    {
++      // ZPF: upstream throw() method without COM_TRY: the update callback's
++      // hook builds a message, and running out of memory would end the process.
++      COM_TRY_BEGIN
+       return Callback->InFileStream_On_Error(CallbackRef, error);
++      COM_TRY_END
++    }
+     if (error == 0)
+       return E_FAIL;
+     return HRESULT_FROM_WIN32(error);
+@@ -588,6 +596,8 @@
+ 
+ #elif !defined(_WIN32)
+ 
++#include "upstream/file_stream_hooks.hpp"
++
+ Z7_COM7F_IMF(CInFileStream::GetProps(UInt64 *size, FILETIME *cTime, FILETIME *aTime, FILETIME *mTime, UInt32 *attrib))
+ {
+   // printf("\nCInFileStream::GetProps VirtPos = %8d\n", (int)VirtPos);
+@@ -603,7 +613,7 @@
+   */
+   
+   if (size) *size = (UInt64)st.st_size;
+-  if (cTime) FiTime_To_FILETIME (ST_CTIME(st), *cTime);
++  if (cTime) zpf::stream_creation_time(File, *cTime);
+   if (aTime) FiTime_To_FILETIME (ST_ATIME(st), *aTime);
+   if (mTime) FiTime_To_FILETIME (ST_MTIME(st), *mTime);
+   if (attrib) *attrib = NWindows::NFile::NFind::Get_WinAttribPosix_From_PosixMode(st.st_mode);
+@@ -639,7 +649,7 @@
+   props->NumLinks = (UInt32)st.st_nlink; // we reduce to UInt32 from (nlink_t) that is (unsigned long)
+   props->Attrib = NWindows::NFile::NFind::Get_WinAttribPosix_From_PosixMode(st.st_mode);
+ 
+-  FiTime_To_FILETIME (ST_CTIME(st), props->CTime);
++  zpf::stream_creation_time(File, props->CTime);
+   FiTime_To_FILETIME (ST_ATIME(st), props->ATime);
+   FiTime_To_FILETIME (ST_MTIME(st), props->MTime);
+ 
+@@ -675,7 +685,7 @@
+       case kpidAttrib:
+         prop = (UInt32)NWindows::NFile::NFind::Get_WinAttribPosix_From_PosixMode(st.st_mode);
+         break;
+-      case kpidCTime:  PropVariant_SetFrom_FiTime(prop, ST_CTIME(st)); break;
++      case kpidCTime:  zpf::stream_creation_time(File, prop); break;
+       case kpidATime:  PropVariant_SetFrom_FiTime(prop, ST_ATIME(st)); break;
+       case kpidMTime:  PropVariant_SetFrom_FiTime(prop, ST_MTIME(st)); break;
+       case kpidPosixAttrib: prop = (UInt32)st.st_mode; break;

@@ -1,0 +1,93 @@
+# Upstream: CPP/7zip/Archive/7z/7zIn.cpp
+# Base-SHA256: 8120be5248c001ff799c724b4daf4f1dc22aa4768fe01b355bd9269ff6cb87f8
+# Hunk 1: GetRamSize, for hunk 3.
+# Hunk 2: Upstream defect: packed headers are unpacked without progress, so a Cancel waits until they are done; this progress asks the open callback (docs/upstream-fixes.md).
+# Hunk 3: Upstream defect: the memory for packed headers is whatever size they claim, so a few KB can take all of the RAM; keep to the share of the RAM that decoding may use. Hunk 2's progress is made here (docs/upstream-fixes.md).
+# Hunk 4: Headers past the limit of hunk 3 are out of memory.
+# Hunk 5: The decoder is given the progress of hunk 2.
+# Hunk 6: Upstream defect: packed headers that do not unpack end the open with no error to show; they are a header error, as the checks after it say (docs/upstream-fixes.md).
+--- a/CPP/7zip/Archive/7z/7zIn.cpp
++++ b/CPP/7zip/Archive/7z/7zIn.cpp
+@@ -12,10 +12,13 @@
+ #include "../../../../C/CpuArch.h"
+ 
+ #include "../../../Common/MyBuffer2.h"
++#include "../../../Windows/System.h" // ZPF: see COpenPoll
+ // #include "../../../Common/UTFConvert.h"
+ 
+ #include "../../Common/StreamObjects.h"
+ #include "../../Common/StreamUtils.h"
++
++#include "../IArchive.h" // ZPF: see COpenPoll
+ 
+ #include "7zDecode.h"
+ #include "7zIn.h"
+@@ -1208,6 +1211,22 @@
+   }
+ }
+ 
++// ZPF: upstream unpacks the headers without asking the open callback, so a
++// Cancel waits until they are done. This asks it; the object that answers for
++// the password is the open callback.
++Z7_CLASS_IMP_COM_1(
++  COpenPoll
++  , ICompressProgressInfo
++)
++public:
++  CMyComPtr<IArchiveOpenCallback> Callback;
++};
++
++Z7_COM7F_IMF(COpenPoll::SetRatioInfo(const UInt64 * /* inSize */, const UInt64 * /* outSize */))
++{
++  return Callback ? Callback->SetCompleted(NULL, NULL) : S_OK;
++}
++
+ HRESULT CInArchive::ReadAndDecodePackedStreams(
+     DECL_EXTERNAL_CODECS_LOC_VARS
+     UInt64 baseOffset,
+@@ -1227,6 +1246,16 @@
+   
+   CDecoder decoder(_useMixerMT);
+ 
++  // ZPF: upstream allocates whatever size the headers claim: a few KB can take
++  // all of the memory. Keep to the share of the RAM that decoding may use
++  // (CCommonMethodProps::InitCommon).
++  size_t ramSize = (size_t)sizeof(size_t) << 28;
++  NSystem::GetRamSize(ramSize);
++  UInt64 headersLimit = ramSize / 32 * 17;
++  CMyComPtr2_Create<ICompressProgressInfo, COpenPoll> poll;
++  if (getTextPassword)
++    getTextPassword->QueryInterface(IID_IArchiveOpenCallback, (void **)&poll->Callback);
++
+   for (CNum i = 0; i < folders.NumFolders; i++)
+   {
+     CByteBuffer &data = dataVector.AddNew();
+@@ -1234,6 +1263,9 @@
+     const size_t unpackSize = (size_t)unpackSize64;
+     if (unpackSize != unpackSize64)
+       ThrowUnsupported();
++    if (unpackSize64 > headersLimit)
++      return E_OUTOFMEMORY;
++    headersLimit -= unpackSize64;
+     data.Alloc(unpackSize);
+     
+     CMyComPtr2_Create<ISequentialOutStream, CBufPtrSeqOutStream> outStreamSpec;
+@@ -1248,7 +1280,7 @@
+         NULL, // &unpackSize64
+         
+         outStreamSpec,
+-        NULL, // *compressProgress
++        poll, // *compressProgress
+ 
+         NULL  // **inStreamMainRes
+         , dataAfterEnd_Error
+@@ -1261,6 +1293,9 @@
+         #endif
+       );
+     
++    // ZPF: upstream says no error for headers that do not unpack.
++    if (result == S_FALSE && !isEncrypted)
++      ThereIsHeaderError = true;
+     RINOK(result)
+     
+     if (dataAfterEnd_Error)

@@ -1,0 +1,24 @@
+# Upstream: CPP/7zip/Archive/Zip/ZipHandlerOut.cpp
+# Base-SHA256: b13f4ac758abb3c53b5c00587fec3ce5a95c1e80c96f61d451cc9ce6524c09a4
+# Hunk 1: Upstream defect: an exception in this throw() method (SetProperties), such as running out of memory for the compression options of an Add, ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 2: The end of the COM_TRY of hunk 1.
+--- a/CPP/7zip/Archive/Zip/ZipHandlerOut.cpp
++++ b/CPP/7zip/Archive/Zip/ZipHandlerOut.cpp
+@@ -498,6 +498,9 @@
+ 
+ Z7_COM7F_IMF(CHandler::SetProperties(const wchar_t * const *names, const PROPVARIANT *values, UInt32 numProps))
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   InitMethodProps();
+   
+   for (UInt32 i = 0; i < numProps; i++)
+@@ -621,6 +624,7 @@
+   }
+   
+   return S_OK;
++  COM_TRY_END
+ }
+ 
+ }}

@@ -1,0 +1,7 @@
+# Local builds and release outputs
+/build-*/
+/dist/
+# Python caches and native desktop metadata
+__pycache__/
+*.py[cod]
+.DS_Store

@@ -1,0 +1,52 @@
+# Upstream: CPP/7zip/UI/Common/Bench.cpp
+# Base-SHA256: 02ff5080e4c08e936bc4140bb1ebb206ea2a21643d7492943da956bfc0d2dbbe
+# Hunk 1: Upstream defect: the benchmark's encoding thread reports running out of memory as E_FAIL, a data error; report E_OUTOFMEMORY, for a C++ allocation and for upstream's kMemException, a string from malloc (docs/upstream-fixes.md).
+# Hunk 2: Upstream defect: the benchmark's decoding thread has no handler (its encoding thread has one), so an exception, such as running out of memory, ends the process; report it as the thread's result (docs/upstream-fixes.md).
+--- a/CPP/7zip/UI/Common/Bench.cpp
++++ b/CPP/7zip/UI/Common/Bench.cpp
+@@ -1147,6 +1147,16 @@
+ 
+       res = encoder->Encode();
+     }
++    // ZPF: upstream reports running out of memory as E_FAIL, a data error.
++    catch(const CNewException &)
++    {
++      res = E_OUTOFMEMORY;
++    }
++    catch(const char *)
++    {
++      // upstream's kMemException: a string from malloc (PropVariant.cpp)
++      res = E_OUTOFMEMORY;
++    }
+     catch(...)
+     {
+       res = E_FAIL;
+@@ -1168,7 +1178,27 @@
+     #endif
+     
+     CEncoderInfo *encoder = decoder->Encoder;
+-    encoder->Results[decoder->DecoderIndex] = encoder->Decode(decoder->DecoderIndex);
++    // ZPF: upstream thread without a handler: an exception, such as running
++    // out of memory, would end the process. Report it as the result.
++    HRESULT res;
++    try
++    {
++      res = encoder->Decode(decoder->DecoderIndex);
++    }
++    catch(const CNewException &)
++    {
++      res = E_OUTOFMEMORY;
++    }
++    catch(const char *)
++    {
++      // upstream's kMemException: a string from malloc (PropVariant.cpp)
++      res = E_OUTOFMEMORY;
++    }
++    catch(...)
++    {
++      res = E_FAIL;
++    }
++    encoder->Results[decoder->DecoderIndex] = res;
+     return THREAD_FUNC_RET_ZERO;
+   }
+ 

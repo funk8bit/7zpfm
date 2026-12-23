@@ -1,0 +1,14 @@
+# Upstream: CPP/7zip/Archive/Zip/ZipIn.cpp
+# Base-SHA256: ce1d84afb8126b1a86542128e8919177d3afdf9d7b4994c0c47db66ea2cc0388
+# Hunk 1: Upstream defect: running out of memory while it reads a member's local header is reported as a headers error; return E_OUTOFMEMORY (docs/upstream-fixes.md).
+--- a/CPP/7zip/Archive/Zip/ZipIn.cpp
++++ b/CPP/7zip/Archive/Zip/ZipIn.cpp
+@@ -1425,6 +1425,8 @@
+     }
+     item.FromLocal = true;
+   }
++  // ZPF: upstream reports running out of memory as a headers error.
++  catch(const CNewException &) { return E_OUTOFMEMORY; }
+   catch(...) { return S_FALSE; }
+   return S_OK;
+ }

@@ -1,0 +1,80 @@
+# Upstream: CPP/7zip/Archive/Common/CoderMixer2.cpp
+# Base-SHA256: 042af03c76506eb0b5c4590ef42fdf64eff078b6b5af27113708a89c63eb4f0d
+# Hunk 1: Upstream defect: running out of memory on a coder's thread is reported as E_FAIL, which the port shows as a data error; report it as E_OUTOFMEMORY (docs/upstream-fixes.md).
+# Hunk 2: Upstream defect: a coder releases its streams only once it runs, so an allocation that fails before then (the main coder's stream lists, or a filter's on its own thread) keeps them, and the coders on the other ends of their binders wait forever: a hang in extracting a filtered 7z; release them on any exit (docs/upstream-fixes.md).
+# Hunk 3: The releaser that hunk 2 moved to the start of the function.
+# Hunk 4: Upstream defect: when a coder's thread cannot be created (the thread limit), Code returns with every coder still holding the streams of Init, so a 7z repack waits for its decoder thread forever; no coder runs yet, so release them all (docs/upstream-fixes.md).
+# Hunk 5: Upstream defect: an exception from the main coder on the calling thread, such as running out of memory, leaves CMixerMT::Code while the other coders' threads still use the caller's streams and objects: a crash in Add with a filter; wait for them before it leaves (docs/upstream-fixes.md).
+--- a/CPP/7zip/Archive/Common/CoderMixer2.cpp
++++ b/CPP/7zip/Archive/Common/CoderMixer2.cpp
+@@ -869,6 +869,12 @@
+   {
+     Code(NULL);
+   }
++  // ZPF: upstream reports running out of memory on a coder's thread as E_FAIL,
++  // which reads as a data error. Report it as what it is.
++  catch(const CNewException &)
++  {
++    Result = E_OUTOFMEMORY;
++  }
+   catch(...)
+   {
+     Result = E_FAIL;
+@@ -877,6 +883,10 @@
+ 
+ void CCoderMT::Code(ICompressProgressInfo *progress)
+ {
++  // ZPF: upstream releases the coder's streams only once the coder runs: an
++  // allocation that failed before kept them, and the coders on the other
++  // ends of their binders waited for them forever. Release them on any exit.
++  CReleaser releaser(*this);
+   unsigned numInStreams = EncodeMode ? 1 : NumStreams;
+   unsigned numOutStreams = EncodeMode ? NumStreams : 1;
+ 
+@@ -900,8 +910,6 @@
+       PackSizePointers[i] = &PackSizes[i];
+   */
+ 
+-  CReleaser releaser(*this);
+-  
+   if (Coder)
+     Result = Coder->Code(InStreamPointers[0], OutStreamPointers[0],
+         EncodeMode ? UnpackSizePointer : PackSizePointers[0],
+@@ -1080,7 +1088,14 @@
+     {
+       const WRes wres = _coders[i].Create();
+       if (wres != 0)
++      {
++        // ZPF: upstream returns with each coder still holding the streams of
++        // Init, so the caller's waits for them (a 7z repack's decoder) never
++        // end. No coder runs yet: release them all.
++        for (unsigned k = 0; k < _coders.Size(); k++)
++          _coders[k].Release();
+         return HRESULT_FROM_WIN32(wres);
++      }
+     }
+ 
+   for (i = 0; i < _coders.Size(); i++)
+@@ -1091,7 +1106,21 @@
+         return HRESULT_FROM_WIN32(wres);
+     }
+ 
+-  _coders[MainCoderIndex].Code(progress);
++  // ZPF: upstream lets an exception from the main coder, such as running out
++  // of memory, leave while the other coders' threads still use the caller's
++  // streams and objects. With the main coder's streams released, they
++  // finish: wait for them first.
++  try
++  {
++    _coders[MainCoderIndex].Code(progress);
++  }
++  catch (...)
++  {
++    for (i = 0; i < _coders.Size(); i++)
++      if (i != MainCoderIndex)
++        _coders[i].WaitExecuteFinish();
++    throw;
++  }
+ 
+   WRes wres = 0;
+   for (i = 0; i < _coders.Size(); i++)

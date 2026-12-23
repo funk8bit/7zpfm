@@ -1,0 +1,108 @@
+# Upstream: CPP/7zip/Archive/Zip/ZipUpdate.cpp
+# Base-SHA256: cc23befb48a92cc6b33faefe17c138d2b394cc4c04796139fa85d229f90de7cc
+# Hunk 1: Upstream defect: the compressing thread of a multithreaded zip Add has no handler, so an exception in CAddCommon::Compress, such as running out of memory, ends the process; report it as the thread's result, E_OUTOFMEMORY for a C++ allocation and for upstream's kMemException, a string from malloc (docs/upstream-fixes.md).
+# Hunk 2: Upstream defect: running out of memory while it reads a kept member's local header is reported as "not supported" (E_NOTIMPL); return E_OUTOFMEMORY (docs/upstream-fixes.md).
+# Hunk 3: Upstream defect: running out of memory while it reads a kept member's local header is reported as "not supported" (E_NOTIMPL); return E_OUTOFMEMORY (docs/upstream-fixes.md).
+# Hunk 4: Upstream defect: running out of memory while it reads a kept member's local header is reported as "not supported" (E_NOTIMPL); return E_OUTOFMEMORY (docs/upstream-fixes.md).
+# Hunk 5: Upstream defect: running out of memory while it reads a kept member's local header is reported as "not supported" (E_NOTIMPL); return E_OUTOFMEMORY (docs/upstream-fixes.md).
+--- a/CPP/7zip/Archive/Zip/ZipUpdate.cpp
++++ b/CPP/7zip/Archive/Zip/ZipUpdate.cpp
+@@ -294,12 +294,30 @@
+     if (ExitThread)
+       return;
+ 
++    // ZPF: upstream thread without a handler: an exception, such as running
++    // out of memory, would end the process. Report it as the result.
++    try
++    {
+     Result = Coder.Compress(
+         EXTERNAL_CODECS_LOC_VARS
+         InStream, OutStream,
+         InSeqMode, OutSeqMode, FileTime, ExpectedDataSize,
+         ExpectedDataSize_IsConfirmed,
+         Progress, CompressingResult);
++    }
++    catch(const CNewException &)
++    {
++      Result = E_OUTOFMEMORY;
++    }
++    catch(const char *)
++    {
++      // upstream's kMemException: a string from malloc (PropVariant.cpp)
++      Result = E_OUTOFMEMORY;
++    }
++    catch(...)
++    {
++      Result = E_FAIL;
++    }
+     
+     if (Result == S_OK && Progress)
+       Result = Progress->SetRatioInfo(&CompressingResult.UnpackSize, &CompressingResult.PackSize);
+@@ -676,8 +694,14 @@
+       // Note: for (ui.NewProps && !ui.NewData) it copies Props from old archive,
+       // But we will rewrite all important properties later. But we can keep some properties like Comment
+       itemEx = inputItems[(unsigned)ui.IndexInArc];
+-      if (inArchive->Read_LocalItem_After_CdItem_Full(itemEx) != S_OK)
+-        return E_NOTIMPL;
++      {
++        // ZPF: upstream reports running out of memory as "not supported".
++        const HRESULT res = inArchive->Read_LocalItem_After_CdItem_Full(itemEx);
++        if (res == E_OUTOFMEMORY)
++          return res;
++        if (res != S_OK)
++          return E_NOTIMPL;
++      }
+       (CItem &)item = itemEx;
+     }
+ 
+@@ -964,8 +988,14 @@
+     else
+     {
+       CItemEx inputItem = inputItems[(unsigned)ui.IndexInArc];
+-      if (inArchive->Read_LocalItem_After_CdItem_Full(inputItem) != S_OK)
+-        return E_NOTIMPL;
++      {
++        // ZPF: upstream reports running out of memory as "not supported".
++        const HRESULT res = inArchive->Read_LocalItem_After_CdItem_Full(inputItem);
++        if (res == E_OUTOFMEMORY)
++          return res;
++        if (res != S_OK)
++          return E_NOTIMPL;
++      }
+       complexity += inputItem.GetLocalFullSize();
+       // complexity += inputItem.GetCentralExtraPlusCommentSize();
+     }
+@@ -1322,8 +1352,14 @@
+       else
+       {
+         itemEx = inputItems[(unsigned)ui.IndexInArc];
+-        if (inArchive->Read_LocalItem_After_CdItem_Full(itemEx) != S_OK)
+-          return E_NOTIMPL;
++        {
++          // ZPF: upstream reports running out of memory as "not supported".
++          const HRESULT res = inArchive->Read_LocalItem_After_CdItem_Full(itemEx);
++          if (res == E_OUTOFMEMORY)
++            return res;
++          if (res != S_OK)
++            return E_NOTIMPL;
++        }
+         (CItem &)item = itemEx;
+         if (item.IsDir() != ui.IsDir)
+           return E_NOTIMPL;
+@@ -1414,8 +1450,14 @@
+     if (!ui.NewProps || !ui.NewData)
+     {
+       itemEx = inputItems[(unsigned)ui.IndexInArc];
+-      if (inArchive->Read_LocalItem_After_CdItem_Full(itemEx) != S_OK)
+-        return E_NOTIMPL;
++      {
++        // ZPF: upstream reports running out of memory as "not supported".
++        const HRESULT res = inArchive->Read_LocalItem_After_CdItem_Full(itemEx);
++        if (res == E_OUTOFMEMORY)
++          return res;
++        if (res != S_OK)
++          return E_NOTIMPL;
++      }
+       (CItem &)item = itemEx;
+     }
+ 

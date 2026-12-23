@@ -1,0 +1,64 @@
+# port/abi/abi_exports.txt — single source of truth for the engine's dynamic exports.
+# One symbol per line, comments start with '#', no blank lines. Every zpfm_* export
+# declared in port/abi/zpfm.h must be listed here in the same edit, or the shared
+# library will not export it (the project's ABI conformance test compares the library's
+# dynamic symbols and the headers' declarations with this list, which the project's
+# tests freeze as the version 2 interface).
+# The linker version script is generated from this file at build time by
+# port/build/gen_exports_map.sh — deterministic, no timestamps.
+zpfm_layout_load
+zpfm_layout_save
+zpfm_settings_get
+zpfm_settings_scope
+zpfm_settings_reset
+zpfm_settings_set
+zpfm_settings_delete
+zpfm_settings_name
+zpfm_settings_list_get
+zpfm_settings_list_set
+zpfm_abi_version
+zpfm_caps
+zpfm_strerror
+zpfm_out_of_memory_exit_at_terminate
+zpfm_open
+zpfm_close
+zpfm_last_message
+zpfm_ctx_get_prop
+zpfm_format_count
+zpfm_format_get_prop
+zpfm_folder_open
+zpfm_folder_close
+zpfm_folder_get_num_items
+zpfm_folder_get_prop
+zpfm_folder_get_item_prop
+zpfm_folder_resort
+zpfm_folder_get_order
+zpfm_folder_sel_apply
+zpfm_folder_sel_mask
+zpfm_folder_sel_focus
+zpfm_folder_sel_count
+zpfm_folder_sel_contains
+zpfm_folder_sel_at
+zpfm_folder_columns_load
+zpfm_folder_columns_save
+zpfm_command_count
+zpfm_command_get
+zpfm_command_state
+zpfm_places_get
+zpfm_bookmark_set
+zpfm_history_visit
+zpfm_history_replace
+zpfm_properties_open
+zpfm_properties_close
+zpfm_properties_count
+zpfm_properties_get
+zpfm_benchmark_open
+zpfm_benchmark_close
+zpfm_benchmark_info
+zpfm_benchmark_memory
+zpfm_benchmark_start
+zpfm_benchmark_stop
+zpfm_benchmark_poll
+zpfm_folder_open_with_callbacks
+zpfm_launch_command
+zpfm_launch_policy

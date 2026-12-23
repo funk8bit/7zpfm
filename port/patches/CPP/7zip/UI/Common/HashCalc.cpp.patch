@@ -1,0 +1,52 @@
+# Upstream: CPP/7zip/UI/Common/HashCalc.cpp
+# Base-SHA256: 9a0df0e7cd937f5576a75a3a1b38a8f6ba1d4e3a91b8d03f1dcf68808426e8fc
+# Hunk 1: Declare upstream's COM_TRY macros.
+# Hunk 2: Upstream defect: an exception in this throw() method (GetArchiveProperty), such as running out of memory for the characteristics text (Properties of a checksum file), ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 3: The end of the COM_TRY of hunk 2. Upstream defect: an exception in this throw() method (GetProperty), such as running out of memory for an item's path (opening any checksum file), ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md). Upstream's own COM_TRY here is commented out.
+# Hunk 4: The end of the COM_TRY of hunk 3, upstream's own, commented out.
+--- a/CPP/7zip/UI/Common/HashCalc.cpp
++++ b/CPP/7zip/UI/Common/HashCalc.cpp
+@@ -5,6 +5,7 @@
+ #include "../../../../C/Alloc.h"
+ #include "../../../../C/CpuArch.h"
+ 
++#include "../../../Common/ComTry.h"
+ #include "../../../Common/DynLimBuf.h"
+ #include "../../../Common/IntToString.h"
+ #include "../../../Common/StringToInt.h"
+@@ -1122,6 +1123,9 @@
+ 
+ Z7_COM7F_IMF(CHandler::GetArchiveProperty(PROPID propID, PROPVARIANT *value))
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   NCOM::CPropVariant prop;
+   switch (propID)
+   {
+@@ -1188,12 +1192,15 @@
+   }
+   prop.Detach(value);
+   return S_OK;
++  COM_TRY_END
+ }
+ 
+ 
+ Z7_COM7F_IMF(CHandler::GetProperty(UInt32 index, PROPID propID, PROPVARIANT *value))
+ {
+-  // COM_TRY_BEGIN
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   NCOM::CPropVariant prop;
+   const CHashPair &hp = HashPairs[index];
+   switch (propID)
+@@ -1246,7 +1253,7 @@
+   }
+   prop.Detach(value);
+   return S_OK;
+-  // COM_TRY_END
++  COM_TRY_END
+ }
+ 
+ 

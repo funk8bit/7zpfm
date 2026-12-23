@@ -1,0 +1,14 @@
+# Upstream: CPP/7zip/Archive/LzhHandler.cpp
+# Base-SHA256: 659d9f58fc14a02a8d9cb3918f9b5ea3b144e32825a091dfb7bd23add7fb4502
+# Hunk 1: Upstream defect: running out of memory while it opens an LZH archive is reported as not an archive ("no suitable archive format"); return E_OUTOFMEMORY (docs/upstream-fixes.md).
+--- a/CPP/7zip/Archive/LzhHandler.cpp
++++ b/CPP/7zip/Archive/LzhHandler.cpp
+@@ -565,6 +565,8 @@
+ 
+     _stream = stream;
+   }
++  // ZPF: upstream reports running out of memory as not an archive.
++  catch(const CNewException &) { return E_OUTOFMEMORY; }
+   catch(...)
+   {
+     return S_FALSE;

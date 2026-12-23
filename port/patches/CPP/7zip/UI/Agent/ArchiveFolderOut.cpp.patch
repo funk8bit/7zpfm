@@ -1,0 +1,86 @@
+# Upstream: CPP/7zip/UI/Agent/ArchiveFolderOut.cpp
+# Base-SHA256: db5a8d6cbf61423de5ef3ee65ad798d015c88a70d7da1fa1200eeda42d5a3d83
+# Hunk 1: POSIX directory entries may lack a type: ask the enumerator, without following links.
+# Hunk 2: SetFileAttrib is Windows-only; the POSIX variant clears read-only before removal.
+# Hunk 3: Cancellation while the staged archive is moved rolls back: the port commit is atomic and leaves the original untouched until then.
+# Hunk 4: Offer a last cancellation point before the archive is closed for the commit.
+# Hunk 5: A failed or cancelled MoveArc_Start skips the commit but still reaches the reopen below.
+# Hunk 6: A Before_ArcReopen failure is reported after the archive is reopened, not instead of it.
+--- a/CPP/7zip/UI/Agent/ArchiveFolderOut.cpp
++++ b/CPP/7zip/UI/Agent/ArchiveFolderOut.cpp
+@@ -44,7 +44,7 @@
+           return false;
+         if (!found)
+           break;
+-        if (fileInfo.IsDir())
++        if (enumerator.DirEntry_IsDir(fileInfo, false))
+           names.Add(fileInfo.Name);
+       }
+     }
+@@ -58,7 +58,7 @@
+       return false;
+   }
+   // we clear read-only attrib to remove read-only dir
+-  if (!SetFileAttrib(path, 0))
++  if (!NFile::NDir::SetFileAttrib_PosixHighDetect(path, 0))
+     return false;
+   return RemoveDir(path);
+ }
+@@ -75,10 +75,8 @@
+   {
+     HRESULT res = Callback->MoveArc_Progress(total, current);
+     CallbackResult = res;
+-    // we can ignore E_ABORT here, because we update archive,
+-    // and we want to get correct archive after updating
+-    if (res == E_ABORT)
+-      res = S_OK;
++    // ZPF: the original stays untouched until the atomic commit, so
++    // cancelling while the staged archive is moved is safe and rolls back.
+     return res == S_OK ? PROGRESS_CONTINUE : PROGRESS_CANCEL;
+   }
+ 
+@@ -180,6 +178,11 @@
+     RINOK(result)
+   }
+ 
++  // ZPF: last cancellable update boundary while the original is still open.
++  if (progress)
++  {
++    RINOK(progress->SetCompleted(NULL))
++  }
+   _agentSpec->KeepModeForNextOpen();
+   _agent->Close();
+   
+@@ -204,16 +207,15 @@
+       if (fi.Find(tempFilePath))
+         totalSize = fi.Size;
+     }
+-    RINOK(updateCallback_MoveArc->MoveArc_Start(
++    res = updateCallback_MoveArc->MoveArc_Start(
+         fs2us(tempFilePath),
+         fs2us(tempFile.Get_OriginalFilePath()),
+         totalSize,
+-        1)) // updateMode
++        1); // updateMode
+ 
+     C_CopyFileProgress_to_FolderCallback_MoveArc prox(updateCallback_MoveArc);
+-    res = tempFile.MoveToOriginal(
+-        true, // deleteOriginal
+-        &prox);
++    if (res == S_OK)
++      res = tempFile.MoveToOriginal(true, &prox);
+     if (res == S_OK)
+     {
+       res = updateCallback_MoveArc->MoveArc_Finish();
+@@ -228,7 +230,10 @@
+     // So ReOpen() will return with E_ABORT.
+     // But we want to open archive still.
+     // And Before_ArcReopen() call will clear user break status in that case.
+-    RINOK(updateCallback_MoveArc->Before_ArcReopen())
++    // ZPF: even a callback failure must not leave the archive closed.
++    const HRESULT before = updateCallback_MoveArc->Before_ArcReopen();
++    if (res == S_OK)
++      res = before;
+   }
+   else
+     res = tempFile.MoveToOriginal(true); // deleteOriginal

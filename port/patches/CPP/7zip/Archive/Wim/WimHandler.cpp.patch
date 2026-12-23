@@ -1,0 +1,24 @@
+# Upstream: CPP/7zip/Archive/Wim/WimHandler.cpp
+# Base-SHA256: 0ffed9a8b36b7dd338ff18accbca406c11a48176d85400955f74f811246933c6
+# Hunk 1: Upstream defect: an exception in this throw() method (SetProperties), such as running out of memory for the options of an Add, ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 2: The end of the COM_TRY of hunk 1.
+--- a/CPP/7zip/Archive/Wim/WimHandler.cpp
++++ b/CPP/7zip/Archive/Wim/WimHandler.cpp
+@@ -1224,6 +1224,9 @@
+ 
+ Z7_COM7F_IMF(CHandler::SetProperties(const wchar_t * const *names, const PROPVARIANT *values, UInt32 numProps))
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   InitDefaults();
+ 
+   for (UInt32 i = 0; i < numProps; i++)
+@@ -1281,6 +1284,7 @@
+     }
+   }
+   return S_OK;
++  COM_TRY_END
+ }
+ 
+ Z7_COM7F_IMF(CHandler::KeepModeForNextOpen())

@@ -1,0 +1,100 @@
+# Upstream: CPP/7zip/UI/Agent/Agent.cpp
+# Base-SHA256: ae8ba20818071b76987a4d715994e058927413804411b55dba1caec5934c4786
+# Hunk 1: Declare the port Agent hooks (port/core/upstream/agent_hooks.hpp).
+# Hunk 2: Upstream defect: LoadGlobalCodecs publishes the codec table before it loads it, so a load that fails part way, for want of memory, keeps a part-filled table for the rest of the process and later opens miss formats; a port guard (ZpfCodecsLoad) drops the table unless the load completes (docs/upstream-fixes.md).
+# Hunk 3: The load completed: the guard of hunk 2 keeps the table.
+# Hunk 4: Upstream defect: an exception in this throw() method (LoadItems), such as running out of memory while Flat View lists every archive item, ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 5: The end of the COM_TRY of hunk 4.
+# Hunk 6: Upstream defect: a value CompareItems3 cannot read for want of memory compares as no value, while a later compare of the same item reads it, so the panel's sort has no consistent order (std::sort's comparator, which then reads past its range); the read's failure stops the sort (agent_hooks.hpp, docs/upstream-fixes.md).
+# Hunk 7: Upstream defect: CompareItems answers "equal" when it fails, such as running out of memory in Flat View's prefixes, with the same effect; the failure is kept for the panel's sort, which stops with it (agent_hooks.hpp, docs/upstream-fixes.md).
+# Hunk 8: POSIX CFileInfo has no Attrib or IsDevice members: use the attribute accessor and st_mode.
+# Hunk 9: POSIX CFileInfo has no IsDevice member: device files are detected from st_mode.
+--- a/CPP/7zip/UI/Agent/Agent.cpp
++++ b/CPP/7zip/UI/Agent/Agent.cpp
+@@ -23,6 +23,7 @@
+ #include "../FileManager/RegistryUtils.h"
+ 
+ #include "Agent.h"
++#include "upstream/agent_hooks.hpp"
+ 
+ using namespace NWindows;
+ 
+@@ -89,6 +90,9 @@
+   g_CodecsRef = g_CodecsObj;
+   #endif
+ 
++  // ZPF: upstream keeps a part-filled codec table: a load that failed part
++  // way, for want of memory, stayed for the rest of the process.
++  ZpfCodecsLoad codecsLoad;
+   RINOK(g_CodecsObj->Load())
+   if (g_CodecsObj->Formats.IsEmpty())
+   {
+@@ -103,6 +107,7 @@
+   g_ExternalCodecs_Ptr = &g_ExternalCodecs;
+   #endif
+ 
++  codecsLoad.Done();
+   return S_OK;
+ }
+ 
+@@ -172,6 +177,9 @@
+ 
+ Z7_COM7F_IMF(CAgentFolder::LoadItems())
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   if (!_agentSpec->_archiveLink.IsOpen)
+     return E_FAIL;
+   _items.Clear();
+@@ -185,6 +193,7 @@
+     }
+   }
+   return S_OK;
++  COM_TRY_END
+ }
+ 
+ Z7_COM7F_IMF(CAgentFolder::GetNumberOfItems(UInt32 *numItems))
+@@ -545,8 +554,9 @@
+ {
+   NCOM::CPropVariant prop1, prop2;
+   // Name must be first property
+-  GetProperty(index1, propID, &prop1);
+-  GetProperty(index2, propID, &prop2);
++  // ZPF: upstream compares as equal what it cannot compare; a value not read
++  // for want of memory stops the panel's sort (agent_hooks.hpp).
++  zpf_agent_compare_read(GetProperty(index1, propID, &prop1), GetProperty(index2, propID, &prop2));
+   if (prop1.vt != prop2.vt)
+     return MyCompare(prop1.vt, prop2.vt);
+   if (prop1.vt == VT_BSTR)
+@@ -844,7 +854,9 @@
+ 
+   return CompareItems3(index1, index2, propID);
+ 
+-  } catch(...) { return 0; }
++  // ZPF: upstream compares as equal what it cannot compare; the failure is
++  // kept for the panel's sort, which stops with it (agent_hooks.hpp).
++  } catch(...) { return zpf_agent_compare_failed(); }
+ }
+ 
+ 
+@@ -1645,8 +1657,8 @@
+       return GetLastError_noZero_HRESULT();
+     if (fi.IsDir())
+       return E_FAIL;
+-    _attrib = fi.Attrib;
+-    _isDeviceFile = fi.IsDevice;
++    _attrib = fi.GetWinAttrib();
++    _isDeviceFile = zpf_agent_is_device(fi);
+     FString dirPrefix, fileName;
+     if (NFile::NDir::GetFullPathAndSplit(us2fs(_archiveFilePath), dirPrefix, fileName))
+     {
+@@ -1692,7 +1704,7 @@
+     if (!inStream)
+     {
+       arc.MTime.Set_From_FiTime(fi.MTime);
+-      arc.MTime.Def = !fi.IsDevice;
++      arc.MTime.Def = !zpf_agent_is_device(fi);
+     }
+     
+     ArchiveType = GetTypeOfArc(arc);

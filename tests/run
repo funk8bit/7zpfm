@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""7zpfm's optional test suite: tests/run [actions|uitests [PROGRAM...]|launch|speed|all].
+
+Started from any folder. Builds what it needs in build-tests/, beside tests/,
+and writes only in a new folder there, which it removes when nothing failed.
+Prints one line per check, ok, FAIL, or skip with the reason, and each part's
+time; exits 1 if anything failed. Everything stops at 30 minutes. With no
+argument it runs actions alone. uitests works the built PROGRAMs, such as a
+packaged one, or else the Qt and GTK applications, which it builds; on macOS,
+the macOS application, on the real screen.
+"""
+import os
+import platform
+import shutil
+import signal
+import subprocess
+import sys
+import tempfile
+import time
+
+sys.dont_write_bytecode = True
+from uitests import missing  # noqa: E402
+
+TESTS = os.path.dirname(os.path.realpath(__file__))
+BUILD = os.path.join(os.path.dirname(TESTS), "build-tests")
+CMAKE = os.path.join(BUILD, "cmake")
+LIMIT = 30 * 60
+PROGRAMS = []  # uitests' arguments
+child = None  # the program running now
+
+
+def line(status, name, text):
+    print(f"{status:<4}  {name:<22} {text}", flush=True)
+
+
+def stop(signum, _frame):
+    """Ends the program running now, with all it started, and the run."""
+    if child and child.poll() is None:
+        os.killpg(child.pid, signal.SIGKILL)
+    line("FAIL", "run", "stopped at 30 minutes" if signum == signal.SIGALRM else "stopped")
+    sys.exit(1)
+
+
+def call(cmd, **kw):
+    """Runs cmd in a process group of its own, which stop() can end whole."""
+    global child
+    child = subprocess.Popen(cmd, start_new_session=True, **kw)
+    return child.wait()
+
+
+def build(target, source=TESTS, folder=CMAKE, *options):
+    """Builds target in folder, below build-tests/; returns what went wrong, or None."""
+    if not shutil.which("cmake"):
+        return "cmake is not on PATH; building 7zpfm needs it"
+    cache = os.path.join(folder, "CMakeCache.txt")
+    if os.path.exists(cache):
+        with open(cache, encoding="utf-8", errors="replace") as f:
+            if f"CMAKE_HOME_DIRECTORY:INTERNAL={source}\n" not in f.read():
+                shutil.rmtree(folder)  # made for this tree in another place; CMake cannot reuse it
+    log_path = folder + ".log"
+    with open(log_path, "w", encoding="utf-8") as log:
+        if not os.path.exists(cache):
+            cmd = ["cmake", "-S", source, "-B", folder, "-DCMAKE_BUILD_TYPE=Release", *options]
+            if sys.platform == "darwin":
+                cmd.append("-DCMAKE_OSX_ARCHITECTURES=" + platform.machine())
+            if call(cmd, stdout=log, stderr=subprocess.STDOUT):
+                return f"configuring failed; see {log_path}"
+        cmd = ["cmake", "--build", folder, "--target", target, "--parallel", str(os.cpu_count() or 1)]
+        if call(cmd, stdout=log, stderr=subprocess.STDOUT):
+            return f"building failed; see {log_path}"
+    return None
+
+
+def actions(run):
+    problem = build("actions")
+    if problem:
+        line("FAIL", "actions", problem)
+        return False
+    sevenzip = shutil.which("7zz") or shutil.which("7z")
+    cmd = [os.path.join(CMAKE, "actions"), os.path.join(run, "actions"), sys.executable,
+           os.path.join(TESTS, "sample.rar")]
+    code = call(cmd + ([sevenzip] if sevenzip else []))
+    if code < 0:
+        line("FAIL", "actions", f"ended by signal {-code}")
+    return code == 0
+
+
+def uitests_macos(run):
+    """uitests.swift on each application, with a disk image for its files: its Trash is the disk's own."""
+    sevenzip = shutil.which("7zz") or shutil.which("7z")
+    if not sevenzip:
+        line("skip", "uitests", "needs 7zz or 7z")
+        return True
+    programs = [os.path.abspath(p) for p in PROGRAMS]
+    if not programs:
+        folder = os.path.join(BUILD, "macos")
+        problem = build("zpf_swift_app", os.path.dirname(TESTS), folder)
+        if problem:
+            line("FAIL", "uitests", problem)
+            return False
+        programs = [os.path.join(folder, "swift", "7zpfm.app")]
+    checks = os.path.join(BUILD, "uitests")
+    if call(["xcrun", "swiftc", "-O", os.path.join(TESTS, "uitests.swift"), "-o", checks]):
+        line("FAIL", "uitests", "building uitests.swift failed")
+        return False
+    good = True
+    for number, program in enumerate(programs):
+        if program.endswith(".app"):
+            program = os.path.join(program, "Contents", "MacOS", "7zpfm")
+        image = os.path.join(run, f"uitests{number}.sparseimage")
+        disk = tempfile.mkdtemp(prefix="zpf-")  # not in build-tests/: macOS has no Trash for a disk below ~/Documents
+        if (call(["hdiutil", "create", "-quiet", "-size", "1g", "-fs", "APFS", "-volname", "7zpfm uitests", image])
+                or call(["hdiutil", "attach", "-quiet", "-nobrowse", "-mountpoint", disk, image])):
+            line("FAIL", "uitests", "cannot make a disk image")
+            return False
+        try:
+            print(f"      {program}", flush=True)
+            good = call([checks, disk, program, sevenzip]) == 0 and good
+        finally:
+            subprocess.run(["hdiutil", "detach", "-quiet", "-force", disk], check=False)
+            os.rmdir(disk)
+    return good
+
+
+def uitests(run):
+    if sys.platform == "darwin":
+        return uitests_macos(run)
+    lacks = missing()
+    if lacks:
+        line("skip", "uitests", "needs " + ", ".join(lacks))
+        return True
+    programs = list(PROGRAMS)
+    for frontend in () if programs else ("gtk", "qt"):
+        folder = os.path.join(BUILD, frontend)
+        problem = build("zpf_fm_" + frontend, os.path.dirname(TESTS), folder, "-DZPF_LINUX_FRONTEND=" + frontend)
+        if problem:
+            line("skip", "uitests", f"{frontend}: {problem}")
+        else:
+            programs.append(os.path.join(folder, frontend, "7zpfm"))
+    if not programs:
+        line("FAIL", "uitests", "no application was built")
+        return False
+    return call([sys.executable, os.path.join(TESTS, "uitests.py"), os.path.join(run, "uitests"), *programs]) == 0
+
+
+def not_written(name):
+    line("skip", name, "not written yet")
+    return True
+
+
+PARTS = {
+    "actions": actions,
+    "uitests": uitests,
+    "launch": lambda run: not_written("launch"),
+    "speed": lambda run: not_written("speed"),
+}
+
+
+def main():
+    args = sys.argv[1:] or ["actions"]
+    if args[0] == "uitests":
+        PROGRAMS.extend(args[1:])
+        args = args[:1]
+    if len(args) != 1 or args[0] not in [*PARTS, "all"]:
+        sys.exit("usage: tests/run [actions|uitests [PROGRAM...]|launch|speed|all]")
+    for signum in (signal.SIGALRM, signal.SIGINT, signal.SIGTERM):
+        signal.signal(signum, stop)
+    signal.alarm(LIMIT)
+    os.makedirs(BUILD, exist_ok=True)
+    run = tempfile.mkdtemp(prefix=time.strftime("run-%Y%m%d-%H%M%S-"), dir=BUILD)
+    os.environ["ZPF_KV_FILE"] = os.path.join(run, "7zpfm.conf")  # never the user's settings
+    ok = True
+    for name in PARTS if args[0] == "all" else args:
+        start = time.monotonic()
+        ok = PARTS[name](run) and ok
+        line("time", name, f"{time.monotonic() - start:.1f} s")
+    if ok:
+        shutil.rmtree(run)
+    else:
+        print(f"What the checks wrote is kept in {run}")
+    sys.exit(0 if ok else 1)
+
+
+if __name__ == "__main__":
+    main()

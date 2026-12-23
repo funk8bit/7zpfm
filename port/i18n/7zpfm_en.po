@@ -1,0 +1,5373 @@
+# Generated English source template. Translate a locale-specific copy.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: port/core/models/cli_zpfm.cpp:170
+msgctxt "7zpfm"
+msgid "       --desktop-action open|add|quick_7z|quick_zip|extract|here|extract_to|test -- PATH...\n       Desktop selections must be absolute local paths.\n       --install-dolphin-menu | --remove-dolphin-menu : explicit current-user registration\n"
+msgstr ""
+
+#: port/core/models/cli_zpfm.cpp:168
+msgctxt "7zpfm"
+msgid "       --help | -h : print this usage text\n"
+msgstr ""
+
+#: port/core/models/cli_zpfm.cpp:173
+msgctxt "7zpfm"
+msgid "       --reset-settings local|shared|all : delete selected user settings and exit\n       Close all other instances first. Local = machine-dependent user state;\n       shared = portable preferences (no sync). Does not alter system settings.\n"
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:189
+msgctxt "7zpfm"
+msgid "%1 (dlerror: %2)"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:987
+msgctxt "7zpfm"
+msgid "%1 - Fast"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:985
+msgctxt "7zpfm"
+msgid "%1 - Fastest"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:991
+msgctxt "7zpfm"
+msgid "%1 - Maximum"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:989
+msgctxt "7zpfm"
+msgid "%1 - Normal"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:984
+msgctxt "7zpfm"
+msgid "%1 - Store"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:993
+msgctxt "7zpfm"
+msgid "%1 - Ultra"
+msgstr ""
+
+#: port/core/models/display_text_zpfm.cpp:182
+msgctxt "7zpfm"
+msgid "%1 / %2 object(s) selected"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:184 port/core/models/compress_zpfm.cpp:206
+msgctxt "7zpfm"
+msgid "%1 B"
+msgstr ""
+
+#: port/core/models/progress_zpfm.cpp:114
+msgctxt "7zpfm"
+msgid "%1 B/s"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:187 port/core/models/compress_zpfm.cpp:190 port/core/models/compress_zpfm.cpp:209 port/core/models/progress_zpfm.cpp:127 port/core/models/text.hpp:145 port/core/ops/benchmark_zpfm.cpp:437 port/core/ops/benchmark_zpfm.cpp:484
+msgctxt "7zpfm"
+msgid "%1 GB"
+msgstr ""
+
+#: port/core/models/replace_zpfm.cpp:72 port/core/models/text.hpp:129
+msgctxt "7zpfm"
+msgid "%1 GiB"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:196 port/core/models/compress_zpfm.cpp:215 port/core/models/text.hpp:149 port/core/ops/benchmark_zpfm.cpp:439
+msgctxt "7zpfm"
+msgid "%1 KB"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:358 port/backends/qt/benchmark_dialog.cpp:242 port/core/models/progress_zpfm.cpp:113
+msgctxt "7zpfm"
+msgid "%1 KB/s"
+msgstr ""
+
+#: port/core/models/replace_zpfm.cpp:74 port/core/models/text.hpp:126
+msgctxt "7zpfm"
+msgid "%1 KiB"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:187 port/core/models/compress_zpfm.cpp:193 port/core/models/compress_zpfm.cpp:2082 port/core/models/compress_zpfm.cpp:212 port/core/models/text.hpp:147 port/core/ops/benchmark_zpfm.cpp:438 port/core/ops/benchmark_zpfm.cpp:485
+msgctxt "7zpfm"
+msgid "%1 MB"
+msgstr ""
+
+#: port/core/models/progress_zpfm.cpp:111
+msgctxt "7zpfm"
+msgid "%1 MB/s"
+msgstr ""
+
+#: port/core/models/replace_zpfm.cpp:73 port/core/models/text.hpp:132
+msgctxt "7zpfm"
+msgid "%1 MiB"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:187
+msgctxt "7zpfm"
+msgid "%1 TB"
+msgstr ""
+
+#: port/core/os/linux_desktop_zpfm.cpp:587
+msgctxt "7zpfm"
+msgid "%1 archive"
+msgstr ""
+
+#: port/core/models/display_text_zpfm.cpp:160
+msgctxt "7zpfm"
+msgid "%1 available / %2 total"
+msgstr ""
+
+#: port/core/models/replace_zpfm.cpp:68
+msgctxt "7zpfm"
+msgid "%1 bytes"
+msgstr ""
+
+#: port/core/os/linux_desktop_zpfm.cpp:587
+msgctxt "7zpfm"
+msgid "%1 disk image"
+msgstr ""
+
+#: port/core/models/properties_zpfm.cpp:366
+msgctxt "7zpfm"
+msgid "%1 object(s) selected"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:108 port/backends/qt/benchmark_dialog.cpp:94 port/core/ops/benchmark_zpfm.cpp:473
+msgctxt "7zpfm"
+msgid "%1 s"
+msgstr ""
+
+#: port/core/models/language_zpfm.cpp:1028
+msgctxt "7zpfm"
+msgid "%1, not reviewed"
+msgstr ""
+
+#: port/backends/qt/folder_model.cpp:621 port/backends/qt/folder_model.cpp:676
+msgctxt "7zpfm"
+msgid "%1: not available in this engine"
+msgstr ""
+
+#: port/core/os/linux_desktop_zpfm.cpp:422
+msgctxt "7zpfm"
+msgid "%1: timed out"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:263
+msgctxt "7zpfm"
+msgid "%1: unknown option key"
+msgstr ""
+
+#: port/core/os/linux_desktop_zpfm.cpp:806
+msgctxt "7zpfm"
+msgid "%1; earlier associations may have changed."
+msgstr ""
+
+#: port/core/ops/benchmark_zpfm.cpp:174
+msgctxt "7zpfm"
+msgid "%1T Frequency (MHz):"
+msgstr ""
+
+#: port/specs/menu_layout.inc:67
+msgctxt "7zpfm"
+msgid "&2 Panels"
+msgstr ""
+
+#: port/specs/menu_layout.inc:85
+msgctxt "7zpfm"
+msgid "&Add folder to Favorites as"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:1056 port/backends/qt/progress_dialog.cpp:621
+msgctxt "7zpfm"
+msgid "&Allow archive unpacking"
+msgstr ""
+
+#: port/specs/menu_layout.inc:40
+msgctxt "7zpfm"
+msgid "&Alternate streams"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:244 port/core/models/compress_zpfm.cpp:1176
+msgctxt "7zpfm"
+msgid "&Archive:"
+msgstr ""
+
+#: port/core/models/progress_zpfm.cpp:411
+msgctxt "7zpfm"
+msgid "&Background"
+msgstr ""
+
+#: port/specs/menu_layout.inc:93
+msgctxt "7zpfm"
+msgid "&Benchmark"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:1068 port/backends/gtk/compress_dialog.cpp:1420 port/backends/gtk/compress_dialog.cpp:447 port/backends/gtk/compress_dialog.cpp:82 port/backends/gtk/extract_dialog.cpp:256 port/backends/gtk/extract_dialog.cpp:468 port/backends/gtk/file_clipboard.cpp:1147 port/backends/gtk/file_clipboard.cpp:1822 port/backends/gtk/file_clipboard.cpp:1828 port/backends/gtk/file_clipboard.cpp:590 port/backends/gtk/file_parts.cpp:140 port/backends/gtk/file_parts.cpp:214 port/backends/gtk/launch.cpp:280 port/backends/gtk/launch.cpp:549 port/backends/gtk/menu_bar.cpp:910 port/backends/gtk/mutation.cpp:333 port/backends/gtk/mutation.cpp:341 port/backends/gtk/mutation.cpp:628 port/backends/gtk/options_dialog.cpp:198 port/backends/gtk/panel.cpp:351 port/backends/gtk/places_menu.cpp:445 port/backends/gtk/progress_window.cpp:221 port/backends/gtk/progress_window.cpp:599 port/backends/gtk/progress_window.cpp:913 port/backends/gtk/properties_dialog.cpp:248 port/backends/gtk/replace_dialog.cpp:25 port/backends/gtk/temp_files.cpp:583 port/backends/gtk/temp_files.cpp:591 port/backends/gtk/transfer.cpp:262 port/backends/gtk/transfer.cpp:434 port/backends/qt/replace_dialog.cpp:16
+msgctxt "7zpfm"
+msgid "&Cancel"
+msgstr ""
+
+#. IDS_CLOSE
+#: port/backends/gtk/about_dialog.cpp:85 port/backends/gtk/places_menu.cpp:137 port/backends/gtk/progress_window.cpp:944 port/backends/gtk/properties_dialog.cpp:77 port/backends/qt/progress_dialog.cpp:145 port/backends/qt/widget_localisation.h:56 port/core/models/progress_zpfm.cpp:415 vendor/7zip/CPP/7zip/UI/FileManager/ProgressDialog2.rc:39
+msgctxt "7zpfm"
+msgid "&Close"
+msgstr ""
+
+#. IDS_COMBINE_TO
+#: vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:264
+msgctxt "7zpfm"
+msgid "&Combine to:"
+msgstr ""
+
+#. IDS_COMMENT2
+#: port/core/models/extract_plan_zpfm.cpp:1036 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:237
+msgctxt "7zpfm"
+msgid "&Comment:"
+msgstr ""
+
+#: port/specs/menu_layout.inc:98
+msgctxt "7zpfm"
+msgid "&Contents..."
+msgstr ""
+
+#. IDS_CONTINUE
+#: port/backends/gtk/progress_window.cpp:1075 port/backends/qt/progress_dialog.cpp:636 port/core/models/progress_zpfm.cpp:413 vendor/7zip/CPP/7zip/UI/FileManager/ProgressDialog2.rc:37
+msgctxt "7zpfm"
+msgid "&Continue"
+msgstr ""
+
+#: port/specs/menu_own.inc:26
+msgctxt "7zpfm"
+msgid "&Copy"
+msgstr ""
+
+#: port/specs/menu_layout.inc:12
+msgctxt "7zpfm"
+msgid "&Copy To..."
+msgstr ""
+
+#: port/specs/menu_layout.inc:14
+msgctxt "7zpfm"
+msgid "&Delete"
+msgstr ""
+
+#: port/specs/menu_layout.inc:58
+msgctxt "7zpfm"
+msgid "&Details"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:56 port/backends/gtk/compress_dialog.cpp:260 port/backends/qt/benchmark_dialog.cpp:50
+msgctxt "7zpfm"
+msgid "&Dictionary size:"
+msgstr ""
+
+#: port/specs/menu_layout.inc:44 port/specs/menu_layout.inc:9
+msgctxt "7zpfm"
+msgid "&Edit"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:265
+msgctxt "7zpfm"
+msgid "&Encryption method:"
+msgstr ""
+
+#: port/specs/menu_layout.inc:2
+msgctxt "7zpfm"
+msgid "&File"
+msgstr ""
+
+#. IDS_PROGRESS_FOREGROUND
+#: port/core/models/progress_zpfm.cpp:410 vendor/7zip/CPP/7zip/UI/FileManager/ProgressDialog2.rc:36
+msgctxt "7zpfm"
+msgid "&Foreground"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:135 port/backends/gtk/temp_files.cpp:289 port/backends/qt/benchmark_dialog.cpp:116 port/backends/qt/scratch_store.cpp:211 port/backends/qt/widget_localisation.h:58 port/specs/menu_layout.inc:97
+msgctxt "7zpfm"
+msgid "&Help"
+msgstr ""
+
+#: port/specs/menu_layout.inc:47
+msgctxt "7zpfm"
+msgid "&Invert Selection"
+msgstr ""
+
+#: port/backends/gtk/about_dialog.cpp:150 port/backends/qt/about_dialog.cpp:54
+msgctxt "7zpfm"
+msgid "&Licences…"
+msgstr ""
+
+#: port/specs/menu_layout.inc:39
+msgctxt "7zpfm"
+msgid "&Link..."
+msgstr ""
+
+#: port/specs/menu_layout.inc:57
+msgctxt "7zpfm"
+msgid "&List"
+msgstr ""
+
+#: port/specs/menu_layout.inc:13
+msgctxt "7zpfm"
+msgid "&Move To..."
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:1420 port/backends/gtk/compress_dialog.cpp:79 port/backends/gtk/compress_dialog.cpp:82 port/backends/gtk/compress_dialog.cpp:83 port/backends/gtk/compress_dialog.cpp:85 port/backends/gtk/file_clipboard.cpp:1147 port/backends/gtk/file_clipboard.cpp:1822 port/backends/gtk/file_clipboard.cpp:1828 port/backends/gtk/file_clipboard.cpp:460 port/backends/gtk/file_clipboard.cpp:590 port/backends/gtk/file_parts.cpp:214 port/backends/gtk/launch.cpp:1185 port/backends/gtk/launch.cpp:549 port/backends/gtk/mutation.cpp:333 port/backends/gtk/mutation.cpp:341 port/backends/gtk/panel.cpp:351 port/backends/gtk/progress_window.cpp:599 port/backends/gtk/replace_dialog.cpp:23 port/backends/gtk/temp_files.cpp:583 port/backends/gtk/transfer.cpp:434 port/backends/gtk/transfer.cpp:441 port/backends/qt/replace_dialog.cpp:14 port/backends/qt/widget_localisation.h:61
+msgctxt "7zpfm"
+msgid "&No"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:59 port/backends/qt/benchmark_dialog.cpp:52
+msgctxt "7zpfm"
+msgid "&Number of CPU threads:"
+msgstr ""
+
+#: port/backends/qt/widget_localisation.h:59 port/specs/menu_layout.inc:3
+msgctxt "7zpfm"
+msgid "&Open"
+msgstr ""
+
+#: port/specs/menu_layout.inc:91
+msgctxt "7zpfm"
+msgid "&Options..."
+msgstr ""
+
+#: port/specs/menu_own.inc:27
+msgctxt "7zpfm"
+msgid "&Paste"
+msgstr ""
+
+#: port/core/models/progress_zpfm.cpp:413
+msgctxt "7zpfm"
+msgid "&Pause"
+msgstr ""
+
+#: port/backends/gtk/temp_files.cpp:92 port/backends/qt/scratch_store.cpp:171 port/specs/menu_layout.inc:81
+msgctxt "7zpfm"
+msgid "&Refresh"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:1060 port/backends/qt/progress_dialog.cpp:623
+msgctxt "7zpfm"
+msgid "&Repeat selected action for current operation"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:66 port/backends/qt/benchmark_dialog.cpp:62
+msgctxt "7zpfm"
+msgid "&Restart"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:208 port/backends/qt/operation_worker.h:100
+msgctxt "7zpfm"
+msgid "&Show password"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:1058 port/backends/qt/progress_dialog.cpp:622
+msgctxt "7zpfm"
+msgid "&Skip archive unpacking"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:262
+msgctxt "7zpfm"
+msgid "&Solid Block size:"
+msgstr ""
+
+#: port/specs/menu_layout.inc:16
+msgctxt "7zpfm"
+msgid "&Split file..."
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:68 port/backends/qt/benchmark_dialog.cpp:65
+msgctxt "7zpfm"
+msgid "&Stop"
+msgstr ""
+
+#: port/specs/menu_layout.inc:90
+msgctxt "7zpfm"
+msgid "&Tools"
+msgstr ""
+
+#: port/specs/menu_own.inc:5
+msgctxt "7zpfm"
+msgid "&Tree View"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:374
+msgctxt "7zpfm"
+msgid "&Update mode:"
+msgstr ""
+
+#: port/specs/menu_layout.inc:54 port/specs/menu_layout.inc:8
+msgctxt "7zpfm"
+msgid "&View"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:261
+msgctxt "7zpfm"
+msgid "&Word size:"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:1420 port/backends/gtk/compress_dialog.cpp:79 port/backends/gtk/compress_dialog.cpp:82 port/backends/gtk/compress_dialog.cpp:83 port/backends/gtk/compress_dialog.cpp:85 port/backends/gtk/file_clipboard.cpp:1147 port/backends/gtk/file_clipboard.cpp:1822 port/backends/gtk/file_clipboard.cpp:1828 port/backends/gtk/file_clipboard.cpp:460 port/backends/gtk/file_clipboard.cpp:590 port/backends/gtk/file_parts.cpp:214 port/backends/gtk/launch.cpp:1185 port/backends/gtk/launch.cpp:549 port/backends/gtk/mutation.cpp:333 port/backends/gtk/mutation.cpp:341 port/backends/gtk/panel.cpp:351 port/backends/gtk/progress_window.cpp:599 port/backends/gtk/replace_dialog.cpp:20 port/backends/gtk/temp_files.cpp:583 port/backends/gtk/transfer.cpp:434 port/backends/gtk/transfer.cpp:441 port/backends/qt/replace_dialog.cpp:11 port/backends/qt/widget_localisation.h:60
+msgctxt "7zpfm"
+msgid "&Yes"
+msgstr ""
+
+#: port/specs/menu_layout.inc:32
+msgctxt "7zpfm"
+msgid "*"
+msgstr ""
+
+#: port/backends/gtk/panel.cpp:764 port/backends/qt/panel.cpp:165
+msgctxt "7zpfm"
+msgid "* * Archive View *  *"
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:310 port/backends/gtk/options_dialog.cpp:312 port/backends/qt/options_dialog.cpp:225
+msgctxt "7zpfm"
+msgid "+"
+msgstr ""
+
+#: port/backends/gtk/main.cpp:74 port/backends/qt/main.cpp:115
+msgctxt "7zpfm"
+msgid "--engine needs a path"
+msgstr ""
+
+#: port/backends/gtk/file_parts.cpp:54 port/backends/gtk/mutation.cpp:574 port/backends/gtk/options_dialog.cpp:744 port/backends/gtk/options_dialog.cpp:818 port/backends/qt/link_dialog.cpp:65 port/backends/qt/options_dialog.cpp:490 port/backends/qt/options_dialog.cpp:542
+msgctxt "7zpfm"
+msgid "..."
+msgstr ""
+
+#: port/specs/menu_layout.inc:68
+msgctxt "7zpfm"
+msgid "2017"
+msgstr ""
+
+#. IDS_PROP_BIT64
+#: port/core/models/properties_zpfm.cpp:82 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:45
+msgctxt "7zpfm"
+msgid "64-bit"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:191 port/specs/options_layout.inc:10
+msgctxt "7zpfm"
+msgid "7-Zip"
+msgstr ""
+
+#: port/specs/about_spec.h:13
+msgctxt "7zpfm"
+msgid "7-Zip is free software"
+msgstr ""
+
+#: port/specs/about_spec.h:18
+msgctxt "7zpfm"
+msgid "7-Zip notices"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:938 port/backends/qt/progress_dialog.cpp:139 port/backends/qt/progress_dialog.cpp:160 port/backends/qt/progress_dialog.cpp:173
+msgctxt "7zpfm"
+msgid "7-Zip: Diagnostic messages"
+msgstr ""
+
+#: port/specs/about_spec.h:11
+msgctxt "7zpfm"
+msgid "7zpfm - portable 7-Zip file manager. 7zpfm code Copyright (c) 2026 Richard Lawrence"
+msgstr ""
+
+#: port/backends/gtk/about_dialog.cpp:161 port/backends/qt/about_dialog.cpp:82
+msgctxt "7zpfm"
+msgid "7zpfm Github"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:789
+msgctxt "7zpfm"
+msgid "7zpfm did not make this item"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:1391
+msgctxt "7zpfm"
+msgid "7zpfm temporary files"
+msgstr ""
+
+#: port/specs/about_spec.h:14
+msgctxt "7zpfm"
+msgid "7zpfm uses 7-Zip under LGPL-2.1-or-later, with BSD parts and the unRAR restriction. See Licences for the full texts."
+msgstr ""
+
+#: port/specs/menu_layout.inc:100
+msgctxt "7zpfm"
+msgid "7zpfm..."
+msgstr ""
+
+#: port/backends/gtk/panel.cpp:3885 port/backends/qt/folder_navigation.cpp:580 port/backends/qt/folder_navigation.cpp:656
+msgctxt "7zpfm"
+msgid ": %1"
+msgstr ""
+
+#. IDS_CONTEXT_ARCHIVE
+#: port/core/models/commands_zpfm.cpp:548 port/core/models/commands_zpfm.cpp:549 port/core/models/commands_zpfm.cpp:551 port/core/models/commands_zpfm.cpp:553 port/core/models/transfer_target_zpfm.cpp:330 vendor/7zip/CPP/7zip/UI/Explorer/resource2.rc:6
+msgctxt "7zpfm"
+msgid "<Archive>"
+msgstr ""
+
+#. IDS_CONTEXT_FOLDER
+#: port/core/models/commands_zpfm.cpp:545 vendor/7zip/CPP/7zip/UI/Explorer/resource2.rc:5
+msgctxt "7zpfm"
+msgid "<Folder>"
+msgstr ""
+
+#: port/core/models/link_zpfm.cpp:152
+msgctxt "7zpfm"
+msgid "A hard-link target must be a regular file, not a folder or symbolic link."
+msgstr ""
+
+#: port/backends/gtk/replace_dialog.cpp:22 port/backends/qt/replace_dialog.cpp:13
+msgctxt "7zpfm"
+msgid "A&uto Rename"
+msgstr ""
+
+#: port/specs/about_spec.h:8
+msgctxt "7zpfm"
+msgid "About 7zpfm"
+msgstr ""
+
+#. IDS_EXTRACT_PATHS_ABS
+#: port/backends/gtk/compress_dialog.cpp:373 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:26
+msgctxt "7zpfm"
+msgid "Absolute pathnames"
+msgstr ""
+
+#. IDS_PROP_ATIME
+#: port/backends/qt/column_spec.cpp:174 port/backends/qt/column_spec.cpp:60 port/backends/qt/column_spec.cpp:84 port/core/models/properties_zpfm.cpp:52 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:15
+msgctxt "7zpfm"
+msgid "Accessed"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:1053 port/backends/qt/progress_dialog.cpp:619
+msgctxt "7zpfm"
+msgid "Action"
+msgstr ""
+
+#. IDS_ADD
+#: port/core/models/commands_zpfm.cpp:411 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:250
+msgctxt "7zpfm"
+msgid "Add"
+msgstr ""
+
+#. IDS_COMPRESS_UPDATE_MODE_ADD
+#: port/backends/gtk/compress_dialog.cpp:369 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:213
+msgctxt "7zpfm"
+msgid "Add and replace files"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:1348 port/backends/gtk/compress_dialog.cpp:1396 port/backends/gtk/compress_dialog.cpp:1595 port/backends/gtk/compress_dialog.cpp:1648 port/backends/gtk/compress_dialog.cpp:199 port/backends/gtk/compress_dialog.cpp:61 port/backends/gtk/compress_dialog.cpp:726 port/backends/gtk/compress_dialog.cpp:790 port/backends/gtk/compress_dialog.cpp:863 port/backends/gtk/compress_dialog.cpp:896 port/backends/gtk/file_clipboard.cpp:1146 port/backends/qt/file_clipboard.cpp:1164 port/backends/qt/file_clipboard.cpp:314 port/core/models/compress_zpfm.cpp:2060 port/core/models/extract_plan_zpfm.cpp:376 port/core/models/extract_plan_zpfm.cpp:460 port/core/models/extract_plan_zpfm.cpp:472
+msgctxt "7zpfm"
+msgid "Add to Archive"
+msgstr ""
+
+#. IDS_CONTEXT_COMPRESS
+#: port/core/models/commands_zpfm.cpp:547 port/core/models/commands_zpfm.cpp:682 port/core/models/transfer_target_zpfm.cpp:332 vendor/7zip/CPP/7zip/UI/Explorer/resource2.rc:9
+msgctxt "7zpfm"
+msgid "Add to archive..."
+msgstr ""
+
+#. IDS_CONTEXT_COMPRESS_TO
+#: port/core/models/commands_zpfm.cpp:548 port/core/models/commands_zpfm.cpp:549 port/core/models/commands_zpfm.cpp:690 vendor/7zip/CPP/7zip/UI/Explorer/resource2.rc:13
+msgctxt "7zpfm"
+msgid "Add to {0}"
+msgstr ""
+
+#. IDS_PROGRESS_ADD
+#: port/core/models/operation_text_zpfm.cpp:464 vendor/7zip/CPP/7zip/UI/GUI/resource3.rc:7
+msgctxt "7zpfm"
+msgid "Adding"
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:925 port/backends/qt/options_dialog.cpp:578
+msgctxt "7zpfm"
+msgid "After Apply, eligible new engine allocations try reserved Linux hugetlb pages, with ordinary-page fallback. Requires a configured pool and permission; transparent huge pages are not explicit hugetlb support. Existing allocations are unchanged."
+msgstr ""
+
+#. IDS_OPEN_TYPE_ALL_FILES
+#: port/core/models/compress_zpfm.cpp:1187 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:218
+msgctxt "7zpfm"
+msgid "All Files"
+msgstr ""
+
+#. IDS_SYSTEM_ALL_USERS
+#: port/backends/gtk/options_dialog.cpp:358 port/backends/qt/options_dialog.cpp:241 vendor/7zip/CPP/7zip/UI/FileManager/SystemPage.rc:42
+msgctxt "7zpfm"
+msgid "All users"
+msgstr ""
+
+#. IDS_PROP_ALT_STREAM
+#: port/core/models/properties_zpfm.cpp:104 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:67
+msgctxt "7zpfm"
+msgid "Alternate Stream"
+msgstr ""
+
+#. IDS_PROP_NUM_ALT_STREAMS
+#: port/core/models/properties_zpfm.cpp:116 port/core/ops/checksum_zpfm.cpp:586 port/core/ops/checksum_zpfm.cpp:986 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:79
+msgctxt "7zpfm"
+msgid "Alternate Streams"
+msgstr ""
+
+#. IDS_PROP_ALT_STREAMS_SIZE
+#: port/core/models/properties_zpfm.cpp:117 port/core/ops/checksum_zpfm.cpp:587 port/core/ops/checksum_zpfm.cpp:987 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:80
+msgctxt "7zpfm"
+msgid "Alternate Streams Size"
+msgstr ""
+
+#: port/specs/options_layout.inc:40
+msgctxt "7zpfm"
+msgid "Alternative selection mode"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:512
+msgctxt "7zpfm"
+msgid "An archive that is a symbolic link cannot be changed."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:514
+msgctxt "7zpfm"
+msgid "An enclosing archive is read-only."
+msgstr ""
+
+#: port/core/os/linux_dnd_zpfm.cpp:272
+msgctxt "7zpfm"
+msgid "An extraction is already in progress"
+msgstr ""
+
+#. IDS_PROGRESS_ANALYZE
+#: port/core/models/operation_text_zpfm.cpp:468 vendor/7zip/CPP/7zip/UI/GUI/resource3.rc:9
+msgctxt "7zpfm"
+msgid "Analyzing"
+msgstr ""
+
+#. IDS_PROP_ANTI
+#: port/core/models/properties_zpfm.cpp:62 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:25
+msgctxt "7zpfm"
+msgid "Anti"
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:981 port/backends/qt/options_dialog.cpp:634
+msgctxt "7zpfm"
+msgid "Applies to RAR5/RAR7 dictionary requests above 1 GiB. Unchecked uses the 4 GiB handler default. Larger requests are refused. Other formats and total application RAM are not limited."
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:200 port/backends/qt/widget_localisation.h:57
+msgctxt "7zpfm"
+msgid "Apply"
+msgstr ""
+
+#. IDS_PROP_ARC_FILE_NAME
+#: port/core/models/properties_zpfm.cpp:137 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:100
+msgctxt "7zpfm"
+msgid "ArcFileName"
+msgstr ""
+
+#: port/backends/qt/menu_bar.cpp:343
+msgctxt "7zpfm"
+msgid "Archive"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:257
+msgctxt "7zpfm"
+msgid "Archive &format:"
+msgstr ""
+
+#: port/specs/menu_layout.inc:72
+msgctxt "7zpfm"
+msgid "Archive Toolbar"
+msgstr ""
+
+#: port/core/models/help_zpfm.cpp:18
+msgctxt "7zpfm"
+msgid "Archive View/Edit opens a recovery copy. Close the external file and confirm before writing changes back. Archive Diff uses copies without writeback. Retain recovery files until you have finished with them."
+msgstr ""
+
+#: port/core/ops/archive_run_zpfm.cpp:618
+msgctxt "7zpfm"
+msgid "Archive destination overlaps selected source item %1. Choose a destination outside the selected inputs."
+msgstr ""
+
+#. IDS_MSG_ARC_UNPACKING_WAS_SKIPPED
+#: vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:27
+msgctxt "7zpfm"
+msgid "Archive extraction was skipped."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:526
+msgctxt "7zpfm"
+msgid "Archive source changed. Reopen the archive and select the items again."
+msgstr ""
+
+#: port/backends/gtk/launch.cpp:613
+msgctxt "7zpfm"
+msgid "Archive updated, but the panel could not refresh: %1"
+msgstr ""
+
+#. IDS_ARCHIVES_COLON
+#: port/core/ops/checksum_zpfm.cpp:569 vendor/7zip/CPP/7zip/UI/GUI/resource2.rc:9
+msgctxt "7zpfm"
+msgid "Archives:"
+msgstr ""
+
+#. IDS_PROGRESS_ASK_CANCEL
+#: port/backends/gtk/panel.cpp:350 port/backends/qt/folder_navigation.cpp:54 port/core/models/progress_zpfm.cpp:416 vendor/7zip/CPP/7zip/UI/FileManager/ProgressDialog2.rc:38
+msgctxt "7zpfm"
+msgid "Are you sure you want to cancel?"
+msgstr ""
+
+#. IDS_WANT_TO_COPY_FILES
+#: port/core/models/transfer_target_zpfm.cpp:597 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:215
+msgctxt "7zpfm"
+msgid "Are you sure you want to copy files to archive"
+msgstr ""
+
+#. IDS_WANT_TO_DELETE_FILE
+#: port/core/ops/trash_zpfm.cpp:107 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:220
+msgctxt "7zpfm"
+msgid "Are you sure you want to delete '{0}'?"
+msgstr ""
+
+#. IDS_WANT_TO_DELETE_FOLDER
+#: port/core/ops/trash_zpfm.cpp:105 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:221
+msgctxt "7zpfm"
+msgid "Are you sure you want to delete the folder '{0}' and all its contents?"
+msgstr ""
+
+#. IDS_WANT_TO_DELETE_ITEMS
+#: port/core/ops/trash_zpfm.cpp:100 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:222
+msgctxt "7zpfm"
+msgid "Are you sure you want to delete these {0} items?"
+msgstr ""
+
+#: port/core/ops/trash_zpfm.cpp:106
+msgctxt "7zpfm"
+msgid "Are you sure you want to move '{0}' to the Trash?"
+msgstr ""
+
+#: port/core/ops/trash_zpfm.cpp:103
+msgctxt "7zpfm"
+msgid "Are you sure you want to move the folder '{0}' and all its contents to the Trash?"
+msgstr ""
+
+#: port/core/ops/trash_zpfm.cpp:99
+msgctxt "7zpfm"
+msgid "Are you sure you want to move these {0} items to the Trash?"
+msgstr ""
+
+#. IDS_SPLIT_CONFIRM_MESSAGE
+#: port/core/ops/file_parts_zpfm.cpp:520 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:260
+msgctxt "7zpfm"
+msgid "Are you sure you want to split file into {0} volumes?"
+msgstr ""
+
+#. IDS_EXTRACT_OVERWRITE_ASK
+#: vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:29
+msgctxt "7zpfm"
+msgid "Ask before overwrite"
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:307 port/backends/qt/options_dialog.cpp:221
+msgctxt "7zpfm"
+msgid "Associate 7-Zip with:"
+msgstr ""
+
+#. IDS_PROP_ATTRIBUTES
+#: port/backends/qt/column_spec.cpp:176 port/backends/qt/column_spec.cpp:43 port/backends/qt/column_spec.cpp:85 port/core/models/properties_zpfm.cpp:50 port/core/ops/scratch_zpfm.cpp:1046 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:13
+msgctxt "7zpfm"
+msgid "Attributes"
+msgstr ""
+
+#: port/specs/menu_layout.inc:82
+msgctxt "7zpfm"
+msgid "Auto Refresh"
+msgstr ""
+
+#: port/backends/linux/folder_watch.h:316
+msgctxt "7zpfm"
+msgid "Auto Refresh cannot watch %1 of the %2 expanded folders in this Tree View: %3. Use Ctrl+R."
+msgstr ""
+
+#: port/backends/linux/folder_watch.h:318
+msgctxt "7zpfm"
+msgid "Auto Refresh cannot watch %1 of the %2 subfolders in this Flat View: %3. Use Ctrl+R."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:160
+msgctxt "7zpfm"
+msgid "Auto Refresh cannot watch %1: %2. Use %3."
+msgstr ""
+
+#: port/backends/linux/folder_watch.h:329
+msgctxt "7zpfm"
+msgid "Auto Refresh watches %1 of the %2 expanded folders in this Tree View; use Ctrl+R for the others."
+msgstr ""
+
+#: port/backends/linux/folder_watch.h:331
+msgctxt "7zpfm"
+msgid "Auto Refresh watches %1 of the %2 subfolders in this Flat View; use Ctrl+R for the others."
+msgstr ""
+
+#. IDS_EXTRACT_OVERWRITE_RENAME
+#: vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:32
+msgctxt "7zpfm"
+msgid "Auto rename"
+msgstr ""
+
+#. IDS_EXTRACT_OVERWRITE_RENAME_EXISTING
+#: vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:33
+msgctxt "7zpfm"
+msgid "Auto rename existing files"
+msgstr ""
+
+#: port/core/models/language_zpfm.cpp:970
+msgctxt "7zpfm"
+msgid "Automatic (system locale)"
+msgstr ""
+
+#. IDS_PROP_AUX
+#: port/core/models/properties_zpfm.cpp:105 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:68
+msgctxt "7zpfm"
+msgid "Aux"
+msgstr ""
+
+#: port/backends/gtk/panel.cpp:780 port/backends/qt/panel.cpp:377
+msgctxt "7zpfm"
+msgid "Available space for the current user on the containing filesystem; archive contents do not have separate capacity."
+msgstr ""
+
+#: port/specs/menu_layout.inc:31
+msgctxt "7zpfm"
+msgid "BLAKE2sp"
+msgstr ""
+
+#: port/core/models/progress_zpfm.cpp:379
+msgctxt "7zpfm"
+msgid "Background"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:515 port/backends/qt/progress_dialog.cpp:441
+msgctxt "7zpfm"
+msgid "Background scheduling unavailable: no registered normal-policy worker."
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:27 port/backends/qt/benchmark_dialog.cpp:22
+msgctxt "7zpfm"
+msgid "Benchmark"
+msgstr ""
+
+#: port/core/models/help_zpfm.cpp:34
+msgctxt "7zpfm"
+msgid "Benchmark measures LZMA compression and decompression. Speed is KB/s; Rating is GIPS. Stop preserves results; Restart applies the selected dictionary, threads and passes."
+msgstr ""
+
+#. IDS_PROP_BIG_ENDIAN
+#: port/core/models/properties_zpfm.cpp:83 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:46
+msgctxt "7zpfm"
+msgid "Big-endian"
+msgstr ""
+
+#. IDS_PROP_BLOCK
+#: port/backends/qt/column_spec.cpp:47 port/core/models/properties_zpfm.cpp:68 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:31
+msgctxt "7zpfm"
+msgid "Block"
+msgstr ""
+
+#. IDS_PROP_NUM_BLOCKS
+#: port/core/models/properties_zpfm.cpp:79 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:42
+msgctxt "7zpfm"
+msgid "Blocks"
+msgstr ""
+
+#. IDS_BOOKMARK
+#: port/core/models/places_zpfm.cpp:366 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:188
+msgctxt "7zpfm"
+msgid "Bookmark"
+msgstr ""
+
+#. IDS_COMPRESS_SET_ARCHIVE_BROWSE
+#: port/backends/gtk/compress_dialog.cpp:825 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:219
+msgctxt "7zpfm"
+msgid "Browse"
+msgstr ""
+
+#: port/core/ops/folder_zpfm.cpp:613
+msgctxt "7zpfm"
+msgid "CD-ROM"
+msgstr ""
+
+#. IDS_PROP_CPU
+#: port/core/models/properties_zpfm.cpp:84 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:47
+msgctxt "7zpfm"
+msgid "CPU"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:72 port/backends/qt/benchmark_dialog.cpp:69
+msgctxt "7zpfm"
+msgid "CPU Usage"
+msgstr ""
+
+#. IDS_PROP_CRC
+#: port/backends/qt/column_spec.cpp:44 port/backends/qt/column_spec.cpp:86 port/core/models/properties_zpfm.cpp:60 port/specs/menu_layout.inc:21 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:23
+msgctxt "7zpfm"
+msgid "CRC"
+msgstr ""
+
+#. IDS_CHECKSUM_CRC_DATA_NAMES
+#: port/core/ops/checksum_zpfm.cpp:998 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:14
+msgctxt "7zpfm"
+msgid "CRC checksum for data and names:"
+msgstr ""
+
+#. IDS_CHECKSUM_CRC_DATA
+#: port/core/ops/checksum_zpfm.cpp:996 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:13
+msgctxt "7zpfm"
+msgid "CRC checksum for data:"
+msgstr ""
+
+#. IDS_CHECKSUM_CRC_STREAMS_NAMES
+#: port/core/ops/checksum_zpfm.cpp:1002 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:15
+msgctxt "7zpfm"
+msgid "CRC checksum for streams and names:"
+msgstr ""
+
+#. IDS_EXTRACT_MSG_CRC_ERROR
+#: port/core/models/operation_text_zpfm.cpp:39 port/core/models/properties_zpfm.cpp:179 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:46
+msgctxt "7zpfm"
+msgid "CRC failed"
+msgstr ""
+
+#. IDS_EXTRACT_MESSAGE_CRC_ERROR
+#: vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:37
+msgctxt "7zpfm"
+msgid "CRC failed in '{0}'. File is broken."
+msgstr ""
+
+#. IDS_EXTRACT_MESSAGE_CRC_ERROR_ENCRYPTED
+#: vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:39
+msgctxt "7zpfm"
+msgid "CRC failed in encrypted file '{0}'. Wrong password?"
+msgstr ""
+
+#: port/specs/menu_layout.inc:22
+msgctxt "7zpfm"
+msgid "CRC-32"
+msgstr ""
+
+#: port/specs/menu_layout.inc:23
+msgctxt "7zpfm"
+msgid "CRC-64"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:156
+msgctxt "7zpfm"
+msgid "Calculating folder totals…"
+msgstr ""
+
+#: port/backends/gtk/file_clipboard.cpp:1494 port/backends/qt/file_clipboard.cpp:635 port/core/models/extract_plan_zpfm.cpp:1492 port/core/models/extract_plan_zpfm.cpp:1782
+msgctxt "7zpfm"
+msgid "Can't create temp folder"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:227
+msgctxt "7zpfm"
+msgid "Can't create thread"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:137 port/backends/gtk/mutation.cpp:184 port/backends/gtk/mutation.cpp:245 port/backends/gtk/panel.cpp:262 port/backends/gtk/panel.cpp:335 port/backends/gtk/progress_window.cpp:1077 port/backends/qt/benchmark_dialog.cpp:118 port/backends/qt/folder_model.cpp:814 port/backends/qt/folder_navigation.cpp:43 port/backends/qt/folder_navigation.cpp:81 port/backends/qt/folder_view.cpp:869 port/backends/qt/mutation.cpp:44 port/backends/qt/widget_localisation.h:55 port/core/models/progress_zpfm.cpp:415 port/core/models/transfer_target_zpfm.cpp:324
+msgctxt "7zpfm"
+msgid "Cancel"
+msgstr ""
+
+#: port/core/ops/benchmark_zpfm.cpp:500
+msgctxt "7zpfm"
+msgid "Cancel ..."
+msgstr ""
+
+#: port/backends/qt/folder_modes.cpp:42
+msgctxt "7zpfm"
+msgid "Cancelled"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:770
+msgctxt "7zpfm"
+msgid "Cannot allocate compression parameters."
+msgstr ""
+
+#: port/core/os/linux_trash_zpfm.cpp:315
+msgctxt "7zpfm"
+msgid "Cannot allocate unique Trash name"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:158
+msgctxt "7zpfm"
+msgid "Cannot calculate folder totals: %1"
+msgstr ""
+
+#: port/core/os/linux_trash_zpfm.cpp:309
+msgctxt "7zpfm"
+msgid "Cannot clean failed Trash reservation; source unchanged"
+msgstr ""
+
+#: port/core/models/transfer_target_zpfm.cpp:420 port/core/ops/transfer_zpfm.cpp:980
+msgctxt "7zpfm"
+msgid "Cannot copy files onto itself"
+msgstr ""
+
+#: port/core/models/transfer_target_zpfm.cpp:425 port/core/ops/transfer_zpfm.cpp:982
+msgctxt "7zpfm"
+msgid "Cannot copy folder onto itself : %1"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:174
+msgctxt "7zpfm"
+msgid "Cannot create attachment directory."
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:167 port/backends/qt/benchmark_dialog.cpp:131
+msgctxt "7zpfm"
+msgid "Cannot create benchmark: %1"
+msgstr ""
+
+#: port/core/os/linux_desktop_zpfm.cpp:332 port/core/os/linux_desktop_zpfm.cpp:366 port/core/os/linux_desktop_zpfm.cpp:369 port/core/os/linux_desktop_zpfm.cpp:596
+msgctxt "7zpfm"
+msgid "Cannot create desktop integration directory."
+msgstr ""
+
+#: port/core/ops/operation_parts.hpp:1351 port/core/ops/operation_parts.hpp:1357
+msgctxt "7zpfm"
+msgid "Cannot create file with auto name"
+msgstr ""
+
+#: port/core/ops/operation_parts.hpp:1220 port/core/ops/operation_parts.hpp:1222 port/core/ops/operation_parts.hpp:1380 port/core/ops/operation_parts.hpp:251
+msgctxt "7zpfm"
+msgid "Cannot create folder"
+msgstr ""
+
+#. IDS_CANNOT_CREATE_FOLDER
+#: port/core/ops/file_parts_zpfm.cpp:529 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:8
+msgctxt "7zpfm"
+msgid "Cannot create folder '{0}'"
+msgstr ""
+
+#: port/core/ops/transfer_zpfm.cpp:1102
+msgctxt "7zpfm"
+msgid "Cannot create name for file"
+msgstr ""
+
+#: port/core/ops/extract_run_zpfm.cpp:111
+msgctxt "7zpfm"
+msgid "Cannot create output directory"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:172
+msgctxt "7zpfm"
+msgid "Cannot create temporary directory."
+msgstr ""
+
+#: port/core/os/linux_desktop_zpfm.cpp:782
+msgctxt "7zpfm"
+msgid "Cannot create user configuration directory."
+msgstr ""
+
+#: port/core/ops/operation_parts.hpp:1385
+msgctxt "7zpfm"
+msgid "Cannot delete output folder"
+msgstr ""
+
+#. IDS_COMBINE_CANT_DETECT_SPLIT_FILE
+#: port/core/ops/file_parts_zpfm.cpp:477 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:267
+msgctxt "7zpfm"
+msgid "Cannot detect file as split file"
+msgstr ""
+
+#: port/core/models/cli_zpfm.cpp:331 port/core/ops/checksum_zpfm.cpp:639
+msgctxt "7zpfm"
+msgid "Cannot find archive"
+msgstr ""
+
+#: port/core/ops/file_parts_zpfm.cpp:471
+msgctxt "7zpfm"
+msgid "Cannot find file"
+msgstr ""
+
+#. IDS_COMBINE_CANT_FIND_MORE_THAN_ONE_PART
+#: port/core/ops/file_parts_zpfm.cpp:480 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:268
+msgctxt "7zpfm"
+msgid "Cannot find more than one part of split file"
+msgstr ""
+
+#: port/core/os/linux_trash_zpfm.cpp:197
+msgctxt "7zpfm"
+msgid "Cannot inspect Trash source"
+msgstr ""
+
+#: port/core/os/linux_trash_zpfm.cpp:238
+msgctxt "7zpfm"
+msgid "Cannot locate source mount Trash"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:164
+msgctxt "7zpfm"
+msgid "Cannot move %1 to Trash."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:128
+msgctxt "7zpfm"
+msgid "Cannot move focus: %1"
+msgstr ""
+
+#: port/core/models/transfer_target_zpfm.cpp:424 port/core/ops/transfer_zpfm.cpp:981
+msgctxt "7zpfm"
+msgid "Cannot move folder onto itself : %1"
+msgstr ""
+
+#: port/core/os/linux_trash_zpfm.cpp:305 port/core/os/linux_trash_zpfm.cpp:313
+msgctxt "7zpfm"
+msgid "Cannot move item safely to Trash"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:130
+msgctxt "7zpfm"
+msgid "Cannot open %1: %2"
+msgstr ""
+
+#: port/core/os/linux_trash_zpfm.cpp:275 port/core/os/linux_trash_zpfm.cpp:280
+msgctxt "7zpfm"
+msgid "Cannot open Trash folder %1"
+msgstr ""
+
+#. IDS_CANT_OPEN_ENCRYPTED_ARCHIVE
+#: port/core/models/navigation_zpfm.cpp:123 port/core/models/navigation_zpfm.cpp:98 port/core/models/properties_zpfm.cpp:579 port/core/ops/operation_mutation_zpfm.cpp:1757 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:11
+msgctxt "7zpfm"
+msgid "Cannot open encrypted archive '{0}'. Wrong password?"
+msgstr ""
+
+#. IDS_CANT_OPEN_ARCHIVE
+#: port/core/models/navigation_zpfm.cpp:95 port/core/models/properties_zpfm.cpp:581 port/core/ops/operation_mutation_zpfm.cpp:1761 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:10
+msgctxt "7zpfm"
+msgid "Cannot open file '{0}' as archive"
+msgstr ""
+
+#: port/core/os/linux_trash_zpfm.cpp:210 port/core/os/linux_trash_zpfm.cpp:219 port/core/os/linux_trash_zpfm.cpp:224
+msgctxt "7zpfm"
+msgid "Cannot open home Trash location"
+msgstr ""
+
+#: port/core/ops/operation_parts.hpp:1472 port/core/ops/operation_parts.hpp:1506
+msgctxt "7zpfm"
+msgid "Cannot open output file"
+msgstr ""
+
+#: port/core/os/linux_trash_zpfm.cpp:270
+msgctxt "7zpfm"
+msgid "Cannot open private Trash"
+msgstr ""
+
+#: port/backends/gtk/menu_bar.cpp:2354
+msgctxt "7zpfm"
+msgid "Cannot open selection folder: %1"
+msgstr ""
+
+#: port/core/os/linux_trash_zpfm.cpp:247
+msgctxt "7zpfm"
+msgid "Cannot open source mount"
+msgstr ""
+
+#: port/core/models/properties_zpfm.cpp:267
+msgctxt "7zpfm"
+msgid "Cannot open the file as expected archive type"
+msgstr ""
+
+#. IDS_CANT_OPEN_AS_TYPE
+#: port/core/models/properties_zpfm.cpp:558 port/core/models/properties_zpfm.cpp:582 port/core/models/properties_zpfm.cpp:617 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:14
+msgctxt "7zpfm"
+msgid "Cannot open the file as {0} archive"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:97
+msgctxt "7zpfm"
+msgid "Cannot preserve the access time: %1"
+msgstr ""
+
+#: port/core/os/linux_desktop_zpfm.cpp:145 port/core/os/linux_desktop_zpfm.cpp:678 port/core/os/linux_desktop_zpfm.cpp:686 port/core/os/linux_desktop_zpfm.cpp:847
+msgctxt "7zpfm"
+msgid "Cannot read %1"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:198
+msgctxt "7zpfm"
+msgid "Cannot read Auto Refresh setting: %1. Use %2."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:184
+msgctxt "7zpfm"
+msgid "Cannot read benchmark: %1"
+msgstr ""
+
+#: port/backends/gtk/panel.cpp:1315 port/backends/qt/folder_columns.cpp:379
+msgctxt "7zpfm"
+msgid "Cannot read metadata: %1"
+msgstr ""
+
+#: port/backends/gtk/properties_dialog.cpp:293 port/backends/qt/menu_bar.cpp:695
+msgctxt "7zpfm"
+msgid "Cannot read properties: %1"
+msgstr ""
+
+#: port/backends/qt/folder_columns.cpp:55
+msgctxt "7zpfm"
+msgid "Cannot read provider columns: %1"
+msgstr ""
+
+#: port/core/models/options_zpfm.cpp:404
+msgctxt "7zpfm"
+msgid "Cannot read settings: %1 (%2)."
+msgstr ""
+
+#: port/core/models/options_zpfm.cpp:382
+msgctxt "7zpfm"
+msgid "Cannot read settings: %1 (%2). Editing is disabled."
+msgstr ""
+
+#: port/core/os/quarantine.hpp:156
+msgctxt "7zpfm"
+msgid "Cannot read the quarantine information of the file"
+msgstr ""
+
+#: port/core/os/linux_desktop_zpfm.cpp:480 port/core/os/linux_desktop_zpfm.cpp:613 port/core/os/linux_desktop_zpfm.cpp:871
+msgctxt "7zpfm"
+msgid "Cannot remove %1"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:170 port/core/ops/archive_run_zpfm.cpp:1124 port/core/ops/extract_run_zpfm.cpp:243 port/core/ops/transfer_zpfm.cpp:1726 port/core/ops/transfer_zpfm.cpp:1995
+msgctxt "7zpfm"
+msgid "Cannot remove folder"
+msgstr ""
+
+#: port/core/ops/operation_parts.hpp:1373
+msgctxt "7zpfm"
+msgid "Cannot rename existing file"
+msgstr ""
+
+#: port/core/ops/transfer_zpfm.cpp:1052
+msgctxt "7zpfm"
+msgid "Cannot replace folder with file with same name"
+msgstr ""
+
+#: port/core/os/linux_trash_zpfm.cpp:296
+msgctxt "7zpfm"
+msgid "Cannot reserve Trash metadata"
+msgstr ""
+
+#: port/core/models/settings_zpfm.cpp:345
+msgctxt "7zpfm"
+msgid "Cannot reset the settings: %1"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:136
+msgctxt "7zpfm"
+msgid "Cannot save display settings"
+msgstr ""
+
+#: port/core/models/options_zpfm.cpp:396
+msgctxt "7zpfm"
+msgid "Cannot save display settings (%1)."
+msgstr ""
+
+#: port/core/models/options_zpfm.cpp:386
+msgctxt "7zpfm"
+msgid "Cannot save settings: %1 (%2). Earlier changes may have been saved. Retry or Cancel."
+msgstr ""
+
+#: port/core/models/options_zpfm.cpp:390
+msgctxt "7zpfm"
+msgid "Cannot save settings: %1 contains a NUL character."
+msgstr ""
+
+#: port/core/models/options_zpfm.cpp:393
+msgctxt "7zpfm"
+msgid "Cannot save settings: %1 contains invalid UTF-8."
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:559
+msgctxt "7zpfm"
+msgid "Cannot save the external-file notice preference. The notice will be shown next time."
+msgstr ""
+
+#: port/core/ops/operation_mutation_zpfm.cpp:1097 port/core/ops/operation_parts.hpp:1148 port/core/ops/transfer_zpfm.cpp:1023 port/core/ops/transfer_zpfm.cpp:1469
+msgctxt "7zpfm"
+msgid "Cannot set file attribute"
+msgstr ""
+
+#: port/core/ops/operation_parts.hpp:1151 port/core/ops/transfer_zpfm.cpp:1016 port/core/ops/transfer_zpfm.cpp:1029 port/core/ops/transfer_zpfm.cpp:1472
+msgctxt "7zpfm"
+msgid "Cannot set file time"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:132
+msgctxt "7zpfm"
+msgid "Cannot sort: %1"
+msgstr ""
+
+#: port/backends/gtk/main.cpp:209 port/backends/qt/main.cpp:340
+msgctxt "7zpfm"
+msgid "Cannot start 7zpfm: %1"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:182
+msgctxt "7zpfm"
+msgid "Cannot start benchmark: %1"
+msgstr ""
+
+#. IDS_CANNOT_START_EDITOR
+#: port/core/ops/external_zpfm.cpp:561 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:197
+msgctxt "7zpfm"
+msgid "Cannot start editor."
+msgstr ""
+
+#: port/backends/gtk/launch.cpp:228 port/backends/gtk/launch.cpp:708 port/core/os/linux_process_zpfm.cpp:354
+msgctxt "7zpfm"
+msgid "Cannot start external program: "
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:88
+msgctxt "7zpfm"
+msgid "Cannot store a symbolic link in this archive format"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:134
+msgctxt "7zpfm"
+msgid "Cannot update display: %1"
+msgstr ""
+
+#. IDS_CANNOT_UPDATE_FILE
+#: port/core/ops/external_zpfm.cpp:574 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:196
+msgctxt "7zpfm"
+msgid "Cannot update file\n'{0}'"
+msgstr ""
+
+#: port/core/os/linux_desktop_zpfm.cpp:313
+msgctxt "7zpfm"
+msgid "Cannot write %1: %2"
+msgstr ""
+
+#: port/specs/options_layout.inc:12
+msgctxt "7zpfm"
+msgid "Cascaded context menu"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:1032 port/backends/qt/progress_dialog.cpp:602
+msgctxt "7zpfm"
+msgid "Change allowed limit for next operations"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:101
+msgctxt "7zpfm"
+msgid "Changed during compression; the source was kept"
+msgstr ""
+
+#. IDS_PROP_CHARACTS
+#: port/backends/qt/column_spec.cpp:68 port/core/models/properties_zpfm.cpp:88 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:51
+msgctxt "7zpfm"
+msgid "Characteristics"
+msgstr ""
+
+#. IDS_PROP_CHECKSUM
+#: port/backends/gtk/verify.cpp:163 port/backends/gtk/verify.cpp:205 port/backends/qt/sevenzip_menu.cpp:931 port/core/models/commands_zpfm.cpp:699 port/core/models/properties_zpfm.cpp:87 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:50
+msgctxt "7zpfm"
+msgid "Checksum"
+msgstr ""
+
+#. IDS_CHECKSUM_CALCULATING
+#: port/core/models/operation_text_zpfm.cpp:287 port/core/models/operation_text_zpfm.cpp:291 port/core/models/operation_text_zpfm.cpp:297 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:11
+msgctxt "7zpfm"
+msgid "Checksum calculating..."
+msgstr ""
+
+#. IDS_CHECKSUM_INFORMATION
+#: port/backends/gtk/progress_window.cpp:839 port/backends/gtk/progress_window.cpp:882 port/backends/qt/progress_dialog.cpp:536 port/backends/qt/progress_dialog.cpp:569 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:12
+msgctxt "7zpfm"
+msgid "Checksum information"
+msgstr ""
+
+#: port/core/models/help_zpfm.cpp:28
+msgctxt "7zpfm"
+msgid "Choose archive name and format, compression level and optional password. Advanced options affect supported formats only. Cancel leaves the archive unchanged."
+msgstr ""
+
+#: port/core/models/help_zpfm.cpp:30
+msgctxt "7zpfm"
+msgid "Choose the destination, path mode and overwrite policy. A password may be required. Existing files follow the selected overwrite policy; review the result for errors."
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:563
+msgctxt "7zpfm"
+msgid "Choose the programs on the Editor page of Options."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:371
+msgctxt "7zpfm"
+msgid "Clipboard changed during extraction. The newer clipboard was preserved."
+msgstr ""
+
+#: port/backends/gtk/temp_files.cpp:290 port/backends/qt/scratch_store.cpp:213
+msgctxt "7zpfm"
+msgid "Close"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:545
+msgctxt "7zpfm"
+msgid "Close both files in the external application before continuing. Finished Using Files removes unchanged extracted copies. Changes are never written back to archives. Keep Recovery leaves all copies on disk. Filesystem originals are never removed.\n\n%1"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:529
+msgctxt "7zpfm"
+msgid "Close the file in the external application before continuing. Keep Recovery leaves the copy on disk and does not update the archive.\n\n%1"
+msgstr ""
+
+#. IDS_PROP_CLUSTER_SIZE
+#: port/core/models/properties_zpfm.cpp:99 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:62
+msgctxt "7zpfm"
+msgid "Cluster Size"
+msgstr ""
+
+#. IDS_PROP_CODE_PAGE
+#: port/core/models/properties_zpfm.cpp:124 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:87
+msgctxt "7zpfm"
+msgid "Code Page"
+msgstr ""
+
+#: port/specs/menu_own.inc:7
+msgctxt "7zpfm"
+msgid "Collapse All"
+msgstr ""
+
+#: port/core/models/columns_zpfm.cpp:99
+msgctxt "7zpfm"
+msgid "Column settings could not be saved"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:138
+msgctxt "7zpfm"
+msgid "Column settings failed: %1. Changes were not saved."
+msgstr ""
+
+#: port/backends/qt/column_chooser.cpp:122
+msgctxt "7zpfm"
+msgid "Column value unavailable: %1"
+msgstr ""
+
+#: port/specs/menu_layout.inc:17
+msgctxt "7zpfm"
+msgid "Com&bine files..."
+msgstr ""
+
+#. IDS_COMBINE
+#: port/core/ops/file_parts_zpfm.cpp:536 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:263
+msgctxt "7zpfm"
+msgid "Combine Files"
+msgstr ""
+
+#: port/backends/gtk/file_parts.cpp:50 port/backends/qt/file_parts.cpp:55
+msgctxt "7zpfm"
+msgid "Combine to:"
+msgstr ""
+
+#. IDS_COMBINING
+#: port/core/models/operation_text_zpfm.cpp:305 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:265
+msgctxt "7zpfm"
+msgid "Combining..."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:214
+msgctxt "7zpfm"
+msgid "Command-R"
+msgstr ""
+
+#: port/specs/menu_layout.inc:20
+msgctxt "7zpfm"
+msgid "Comme&nt..."
+msgstr ""
+
+#. IDS_COMMENT
+#. IDS_PROP_COMMENT
+#: port/backends/qt/column_spec.cpp:32 port/backends/qt/column_spec.cpp:69 port/core/models/commands_zpfm.cpp:807 port/core/models/extract_plan_zpfm.cpp:1035 port/core/models/operation_text_zpfm.cpp:316 port/core/models/properties_zpfm.cpp:69 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:32 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:236
+msgctxt "7zpfm"
+msgid "Comment"
+msgstr ""
+
+#. IDS_PROP_C0MMENTED
+#: port/core/models/properties_zpfm.cpp:55 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:18
+msgctxt "7zpfm"
+msgid "Commented"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:365
+msgctxt "7zpfm"
+msgid "Comments must contain at most 65535 UTF-8 bytes and no NUL characters."
+msgstr ""
+
+#. IDS_CONTEXT_COMPRESS_EMAIL
+#: port/core/models/commands_zpfm.cpp:550 port/core/models/commands_zpfm.cpp:684 vendor/7zip/CPP/7zip/UI/Explorer/resource2.rc:14
+msgctxt "7zpfm"
+msgid "Compress and email..."
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:386
+msgctxt "7zpfm"
+msgid "Compress shared files"
+msgstr ""
+
+#. IDS_CONTEXT_COMPRESS_TO_EMAIL
+#: port/core/models/commands_zpfm.cpp:551 port/core/models/commands_zpfm.cpp:553 port/core/models/commands_zpfm.cpp:692 vendor/7zip/CPP/7zip/UI/Explorer/resource2.rc:15
+msgctxt "7zpfm"
+msgid "Compress to {0} and email"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:21 port/backends/qt/progress_dialog.cpp:42
+msgctxt "7zpfm"
+msgid "Compressed size:"
+msgstr ""
+
+#. IDS_PROGRESS_COMPRESSING
+#: port/backends/gtk/benchmark_dialog.cpp:83 port/backends/qt/benchmark_dialog.cpp:78 port/core/models/operation_text_zpfm.cpp:280 port/core/models/operation_text_zpfm.cpp:487 vendor/7zip/CPP/7zip/UI/GUI/resource2.rc:8
+msgctxt "7zpfm"
+msgid "Compressing"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:258
+msgctxt "7zpfm"
+msgid "Compression &level:"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:259
+msgctxt "7zpfm"
+msgid "Compression &method:"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:1026 port/backends/gtk/compress_dialog.cpp:1092 port/backends/gtk/compress_dialog.cpp:193 port/backends/gtk/compress_dialog.cpp:477 port/backends/gtk/compress_dialog.cpp:923 port/backends/gtk/compress_dialog.cpp:945 port/backends/gtk/compress_dialog.cpp:962 port/backends/qt/compress_dialog.cpp:403 port/backends/qt/compress_dialog.cpp:474 port/backends/qt/compress_dialog.cpp:484 port/backends/qt/compress_dialog.cpp:504 port/backends/qt/compress_dialog.cpp:526 port/backends/qt/compress_dialog.cpp:589 port/backends/qt/compress_dialog.cpp:76
+msgctxt "7zpfm"
+msgid "Compression model unavailable"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:21 port/backends/qt/progress_dialog.cpp:43
+msgctxt "7zpfm"
+msgid "Compression ratio:"
+msgstr ""
+
+#. IDS_COMPUTER
+#: vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:245
+msgctxt "7zpfm"
+msgid "Computer"
+msgstr ""
+
+#. IDS_CONFIRM_FILE_COPY
+#: port/core/models/transfer_target_zpfm.cpp:590 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:214
+msgctxt "7zpfm"
+msgid "Confirm File Copy"
+msgstr ""
+
+#. IDS_CONFIRM_FILE_DELETE
+#: port/core/ops/trash_zpfm.cpp:96 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:217
+msgctxt "7zpfm"
+msgid "Confirm File Delete"
+msgstr ""
+
+#: port/backends/gtk/replace_dialog.cpp:16 port/backends/qt/replace_dialog.cpp:7
+msgctxt "7zpfm"
+msgid "Confirm File Replace"
+msgstr ""
+
+#. IDS_CONFIRM_FOLDER_DELETE
+#: port/core/ops/trash_zpfm.cpp:95 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:218
+msgctxt "7zpfm"
+msgid "Confirm Folder Delete"
+msgstr ""
+
+#. IDS_CONFIRM_ITEMS_DELETE
+#: port/core/ops/trash_zpfm.cpp:94 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:219
+msgctxt "7zpfm"
+msgid "Confirm Multiple File Delete"
+msgstr ""
+
+#. IDS_SPLIT_CONFIRM_TITLE
+#: port/core/models/extract_plan_zpfm.cpp:1343 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:259
+msgctxt "7zpfm"
+msgid "Confirm Splitting"
+msgstr ""
+
+#: port/core/os/linux_dnd_zpfm.cpp:211
+msgctxt "7zpfm"
+msgid "Conflicting cut markers"
+msgstr ""
+
+#: port/core/os/linux_dnd_zpfm.cpp:209
+msgctxt "7zpfm"
+msgid "Conflicting file clipboard formats"
+msgstr ""
+
+#: port/specs/options_layout.inc:15
+msgctxt "7zpfm"
+msgid "Context menu items:"
+msgstr ""
+
+#. IDS_BUTTON_COPY
+#. IDS_COPY
+#: port/backends/gtk/transfer.cpp:347 port/backends/qt/transfer.cpp:86 port/core/models/commands_zpfm.cpp:414 port/core/models/extract_plan_zpfm.cpp:569 port/core/models/transfer_target_zpfm.cpp:326 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:204 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:253
+msgctxt "7zpfm"
+msgid "Copy"
+msgstr ""
+
+#. IDS_PROP_COPY_LINK
+#: port/core/models/properties_zpfm.cpp:136 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:99
+msgctxt "7zpfm"
+msgid "Copy Link"
+msgstr ""
+
+#: port/core/models/help_zpfm.cpp:16
+msgctxt "7zpfm"
+msgid "Copy To (F5) and Move To (F6) operate on selected items. Review destinations and replacement prompts before continuing. Progress dialogs report errors; cancellation may leave partial output. Dragging and Copy/Cut/Paste transfer items to another pane or application. Right-click or Shift+F10 opens selection-aware context actions."
+msgstr ""
+
+#. IDS_COPY_TO
+#: port/backends/gtk/transfer.cpp:158 port/backends/qt/transfer.cpp:122 port/core/models/transfer_target_zpfm.cpp:330 port/core/models/transfer_target_zpfm.cpp:596 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:206
+msgctxt "7zpfm"
+msgid "Copy to:"
+msgstr ""
+
+#. IDS_COPYING
+#: port/core/models/operation_text_zpfm.cpp:271 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:208
+msgctxt "7zpfm"
+msgid "Copying..."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:178
+msgctxt "7zpfm"
+msgid "Could not open %1 in a browser."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:142
+msgctxt "7zpfm"
+msgid "Could not open saved folder: %1"
+msgstr ""
+
+#: port/backends/gtk/places_menu.cpp:326 port/backends/qt/places_menu.cpp:168
+msgctxt "7zpfm"
+msgid "Could not read favourites"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:144
+msgctxt "7zpfm"
+msgid "Could not read folder history: %1"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:140
+msgctxt "7zpfm"
+msgid "Could not read window layout settings"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:148
+msgctxt "7zpfm"
+msgid "Could not save bookmark %1: %2"
+msgstr ""
+
+#: port/core/models/places_zpfm.cpp:128
+msgctxt "7zpfm"
+msgid "Could not save favourites/history settings"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:146
+msgctxt "7zpfm"
+msgid "Could not save folder history: %1"
+msgstr ""
+
+#. IDS_CREATE_FILE
+#: port/core/models/extract_plan_zpfm.cpp:954 port/specs/menu_layout.inc:37 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:228
+msgctxt "7zpfm"
+msgid "Create File"
+msgstr ""
+
+#. IDS_CREATE_FOLDER
+#: port/backends/gtk/mutation.cpp:440 port/backends/qt/archive_edit.cpp:38 port/backends/qt/archive_edit.cpp:47 port/core/models/extract_plan_zpfm.cpp:953 port/specs/menu_layout.inc:36 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:227
+msgctxt "7zpfm"
+msgid "Create Folder"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:381
+msgctxt "7zpfm"
+msgid "Create SF&X archive"
+msgstr ""
+
+#. IDS_PROP_CTIME
+#: port/backends/qt/column_spec.cpp:31 port/backends/qt/column_spec.cpp:59 port/backends/qt/column_spec.cpp:83 port/core/models/properties_zpfm.cpp:51 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:14
+msgctxt "7zpfm"
+msgid "Created"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:99
+msgctxt "7zpfm"
+msgid "Creation time is unavailable"
+msgstr ""
+
+#. IDS_PROP_CREATOR_APP
+#: port/core/models/properties_zpfm.cpp:92 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:55
+msgctxt "7zpfm"
+msgid "Creator Application"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:216
+msgctxt "7zpfm"
+msgid "Ctrl+R"
+msgstr ""
+
+#: port/specs/menu_own.inc:25
+msgctxt "7zpfm"
+msgid "Cu&t"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:94 port/backends/qt/benchmark_dialog.cpp:81 port/specs/options_layout.inc:21
+msgctxt "7zpfm"
+msgid "Current"
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:357 port/backends/qt/options_dialog.cpp:241
+msgctxt "7zpfm"
+msgid "Current User"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:233 port/core/ops/operation_parts.hpp:1418
+msgctxt "7zpfm"
+msgid "Dangerous link path was ignored"
+msgstr ""
+
+#. IDS_EXTRACT_MSG_DATA_ERROR
+#: port/core/models/operation_text_zpfm.cpp:37 port/core/models/properties_zpfm.cpp:178 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:45
+msgctxt "7zpfm"
+msgid "Data error"
+msgstr ""
+
+#. IDS_EXTRACT_MESSAGE_DATA_ERROR
+#: vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:36
+msgctxt "7zpfm"
+msgid "Data error in '{0}'. File is broken"
+msgstr ""
+
+#. IDS_EXTRACT_MESSAGE_DATA_ERROR_ENCRYPTED
+#: vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:38
+msgctxt "7zpfm"
+msgid "Data error in encrypted file '{0}'. Wrong password?"
+msgstr ""
+
+#: port/specs/menu_layout.inc:62
+msgctxt "7zpfm"
+msgid "Date"
+msgstr ""
+
+#: port/core/ops/benchmark_zpfm.cpp:378
+msgctxt "7zpfm"
+msgid "Decoding error"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:83 port/backends/qt/benchmark_dialog.cpp:78
+msgctxt "7zpfm"
+msgid "Decompressing"
+msgstr ""
+
+#: port/core/models/settings_zpfm.cpp:315
+msgctxt "7zpfm"
+msgid "Default settings are used, and changes are not saved."
+msgstr ""
+
+#. IDS_BUTTON_DELETE
+#: port/backends/gtk/mutation.cpp:328 port/backends/qt/mutation.cpp:270 port/core/models/commands_zpfm.cpp:416 port/core/models/extract_plan_zpfm.cpp:778 port/core/ops/scratch_zpfm.cpp:1396 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:255
+msgctxt "7zpfm"
+msgid "Delete"
+msgstr ""
+
+#: port/backends/gtk/menu_bar.cpp:955 port/backends/qt/menu_bar.cpp:314 port/core/ops/scratch_zpfm.cpp:1389
+msgctxt "7zpfm"
+msgid "Delete Temporary Files"
+msgstr ""
+
+#: port/core/models/help_zpfm.cpp:38
+msgctxt "7zpfm"
+msgid "Delete Temporary Files lists the temporary files 7zpfm keeps, by session: the exports of drags and copies out of archives, mail attachments and recovery copies. Enter opens a folder or a file, and <-- goes up. Delete removes the chosen items of sessions that have ended, mail attachments and recovery copies after a second confirmation. The files of a 7zpfm that still runs, and anything 7zpfm did not make, are kept. Close the documents other programs have open from these folders before deleting."
+msgstr ""
+
+#: port/specs/menu_layout.inc:95
+msgctxt "7zpfm"
+msgid "Delete Temporary Files..."
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:390
+msgctxt "7zpfm"
+msgid "Delete files after compression"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:1508
+msgctxt "7zpfm"
+msgid "Delete the mail attachments and recovery files of sessions that have ended? A mail message still being written may need its attachment."
+msgstr ""
+
+#. IDS_PROP_DELETED
+#: port/core/models/properties_zpfm.cpp:106 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:69
+msgctxt "7zpfm"
+msgid "Deleted"
+msgstr ""
+
+#. IDS_PROGRESS_DELETE
+#: port/core/models/operation_text_zpfm.cpp:474 port/core/models/operation_text_zpfm.cpp:489 vendor/7zip/CPP/7zip/UI/GUI/resource3.rc:13
+msgctxt "7zpfm"
+msgid "Deleting"
+msgstr ""
+
+#. IDS_DELETING
+#: port/core/models/operation_text_zpfm.cpp:268 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:223
+msgctxt "7zpfm"
+msgid "Deleting..."
+msgstr ""
+
+#. IDS_DESELECT
+#: port/backends/gtk/menu_bar.cpp:888 port/backends/qt/menu_bar.cpp:768 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:239
+msgctxt "7zpfm"
+msgid "Deselect"
+msgstr ""
+
+#: port/specs/menu_layout.inc:46
+msgctxt "7zpfm"
+msgid "Deselect All"
+msgstr ""
+
+#: port/specs/menu_layout.inc:52
+msgctxt "7zpfm"
+msgid "Deselect by Type"
+msgstr ""
+
+#: port/specs/menu_layout.inc:49
+msgctxt "7zpfm"
+msgid "Deselect..."
+msgstr ""
+
+#: port/backends/gtk/replace_dialog.cpp:17 port/backends/qt/replace_dialog.cpp:8
+msgctxt "7zpfm"
+msgid "Destination folder already contains processed file."
+msgstr ""
+
+#: port/backends/qt/folder_view.cpp:45
+msgctxt "7zpfm"
+msgid "Details"
+msgstr ""
+
+#. IDS_PROP_DEV_MAJOR
+#: port/core/models/properties_zpfm.cpp:144 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:107
+msgctxt "7zpfm"
+msgid "Dev Major"
+msgstr ""
+
+#. IDS_PROP_DEV_MINOR
+#: port/core/models/properties_zpfm.cpp:145 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:108
+msgctxt "7zpfm"
+msgid "Dev Minor"
+msgstr ""
+
+#. IDS_PROP_DEVICE_MAJOR
+#: port/backends/qt/column_spec.cpp:70 port/core/models/properties_zpfm.cpp:142 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:105
+msgctxt "7zpfm"
+msgid "Device Major"
+msgstr ""
+
+#. IDS_PROP_DEVICE_MINOR
+#: port/backends/qt/column_spec.cpp:71 port/core/models/properties_zpfm.cpp:143 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:106
+msgctxt "7zpfm"
+msgid "Device Minor"
+msgstr ""
+
+#: port/core/models/text.hpp:90
+msgctxt "7zpfm"
+msgid "Device or resource busy"
+msgstr ""
+
+#: port/specs/menu_layout.inc:34
+msgctxt "7zpfm"
+msgid "Di&ff"
+msgstr ""
+
+#. IDS_PROP_DICTIONARY_SIZE
+#: port/core/models/properties_zpfm.cpp:59 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:22
+msgctxt "7zpfm"
+msgid "Dictionary"
+msgstr ""
+
+#: port/backends/gtk/launch.cpp:1099
+msgctxt "7zpfm"
+msgid "Diff is unavailable for Volumes."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:575
+msgctxt "7zpfm"
+msgid "Diff requires a configured external program and a filesystem or archive panel"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:565
+msgctxt "7zpfm"
+msgid "Diff requires two selected items, or one item and a second panel."
+msgstr ""
+
+#: port/specs/options_layout.inc:30
+msgctxt "7zpfm"
+msgid "Diff:"
+msgstr ""
+
+#: port/core/models/text.hpp:103
+msgctxt "7zpfm"
+msgid "Directory not empty"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:555
+msgctxt "7zpfm"
+msgid "Discard Changes"
+msgstr ""
+
+#: port/core/models/text.hpp:105
+msgctxt "7zpfm"
+msgid "Disk quota exceeded"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:1062
+msgctxt "7zpfm"
+msgid "Do not change source files last access time"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:168
+msgctxt "7zpfm"
+msgid "Do this for all current items"
+msgstr ""
+
+#. IDS_DOCUMENTS
+#: port/core/models/navigation_zpfm.cpp:1035 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:247
+msgctxt "7zpfm"
+msgid "Documents"
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:683 port/backends/qt/options_dialog.cpp:441
+msgctxt "7zpfm"
+msgid "Dolphin actions installed. Restart Dolphin if needed."
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:678 port/backends/gtk/options_dialog.cpp:684 port/backends/qt/options_dialog.cpp:436 port/backends/qt/options_dialog.cpp:442
+msgctxt "7zpfm"
+msgid "Dolphin actions removed. Restart Dolphin if needed."
+msgstr ""
+
+#: port/core/os/linux_dnd_zpfm.cpp:273
+msgctxt "7zpfm"
+msgid "Drag already consumed"
+msgstr ""
+
+#: port/backends/gtk/file_clipboard.cpp:1268 port/backends/gtk/file_clipboard.cpp:1409 port/backends/gtk/file_clipboard.cpp:1590 port/backends/gtk/file_clipboard.cpp:1620 port/backends/gtk/file_clipboard.cpp:1640 port/backends/gtk/file_clipboard.cpp:1690 port/backends/gtk/file_clipboard.cpp:1751 port/backends/gtk/file_clipboard.cpp:1763 port/backends/gtk/file_clipboard.cpp:1779 port/backends/gtk/file_clipboard.cpp:1792 port/backends/qt/file_clipboard.cpp:1014 port/backends/qt/file_clipboard.cpp:1051 port/backends/qt/file_clipboard.cpp:1186 port/backends/qt/file_clipboard.cpp:1240 port/backends/qt/file_clipboard.cpp:557 port/backends/qt/file_clipboard.cpp:565 port/backends/qt/file_clipboard.cpp:568 port/backends/qt/file_clipboard.cpp:586 port/backends/qt/file_clipboard.cpp:605 port/backends/qt/file_clipboard.cpp:645 port/backends/qt/file_clipboard.cpp:658 port/backends/qt/file_clipboard.cpp:659 port/backends/qt/file_clipboard.cpp:669 port/backends/qt/file_clipboard.cpp:875 port/backends/qt/file_clipboard.cpp:897 port/backends/qt/file_clipboard.cpp:930 port/backends/qt/file_clipboard.cpp:984 port/backends/qt/file_clipboard.cpp:996 port/core/models/extract_plan_zpfm.cpp:1714
+msgctxt "7zpfm"
+msgid "Drag files"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:237
+msgctxt "7zpfm"
+msgid "Duplicate filename in archive"
+msgstr ""
+
+#: port/core/ops/checksum_zpfm.cpp:214
+msgctxt "7zpfm"
+msgid "Duplicate filename in archive: %1"
+msgstr ""
+
+#: port/core/ops/operation_mutation_zpfm.cpp:1400
+msgctxt "7zpfm"
+msgid "Duplicate filename on disk:"
+msgstr ""
+
+#: port/core/models/cli_zpfm.cpp:338
+msgctxt "7zpfm"
+msgid "Duplicate selection: %1"
+msgstr ""
+
+#: port/core/models/transfer_target_zpfm.cpp:548
+msgctxt "7zpfm"
+msgid "Duplicate source URL"
+msgstr ""
+
+#: port/specs/menu_layout.inc:42
+msgctxt "7zpfm"
+msgid "E&xit"
+msgstr ""
+
+#: port/backends/gtk/extract_dialog.cpp:145
+msgctxt "7zpfm"
+msgid "E&xtract to:"
+msgstr ""
+
+#: port/core/models/link_zpfm.cpp:105 port/core/ops/benchmark_zpfm.cpp:379 port/core/ops/benchmark_zpfm.cpp:409
+msgctxt "7zpfm"
+msgid "ERROR: %1"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:180
+msgctxt "7zpfm"
+msgid "ERROR: embedded licence is unavailable."
+msgstr ""
+
+#: port/core/os/linux_desktop_zpfm.cpp:503
+msgctxt "7zpfm"
+msgid "Earlier service menu files may remain in %1."
+msgstr ""
+
+#: port/specs/options_layout.inc:27
+msgctxt "7zpfm"
+msgid "Editor"
+msgstr ""
+
+#: port/specs/options_layout.inc:29
+msgctxt "7zpfm"
+msgid "Editor:"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:110 port/backends/gtk/progress_window.cpp:19 port/backends/qt/benchmark_dialog.cpp:96 port/backends/qt/progress_dialog.cpp:35
+msgctxt "7zpfm"
+msgid "Elapsed time:"
+msgstr ""
+
+#: port/backends/gtk/extract_dialog.cpp:219 port/specs/options_layout.inc:14
+msgctxt "7zpfm"
+msgid "Eliminate duplication of root folder"
+msgstr ""
+
+#. IDS_PROP_EMB_STUB_SIZE
+#: port/core/models/properties_zpfm.cpp:129 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:92
+msgctxt "7zpfm"
+msgid "Embedded Stub Size"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:425
+msgctxt "7zpfm"
+msgid "Encrypt file &names"
+msgstr ""
+
+#. IDS_PROP_ENCRYPTED
+#: port/backends/qt/column_spec.cpp:45 port/core/models/properties_zpfm.cpp:56 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:19
+msgctxt "7zpfm"
+msgid "Encrypted"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:394
+msgctxt "7zpfm"
+msgid "Encryption"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:722
+msgctxt "7zpfm"
+msgid "Ended"
+msgstr ""
+
+#. IDS_LANG_ENGLISH
+#. IDS_LANG_NATIVE
+#: vendor/7zip/CPP/7zip/UI/FileManager/LangPage.rc:38 vendor/7zip/CPP/7zip/UI/FileManager/LangPage.rc:39
+msgctxt "7zpfm"
+msgid "English"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:402
+msgctxt "7zpfm"
+msgid "Enter &password:"
+msgstr ""
+
+#: port/core/models/link_zpfm.cpp:155
+msgctxt "7zpfm"
+msgid "Enter a valid new link name and a nonempty target."
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:192 port/backends/gtk/progress_window.cpp:248 port/backends/qt/operation_worker.h:120 port/backends/qt/operation_worker.h:97
+msgctxt "7zpfm"
+msgid "Enter password"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:195 port/backends/qt/operation_worker.h:98
+msgctxt "7zpfm"
+msgid "Enter password:"
+msgstr ""
+
+#. IDS_PROP_ERROR
+#: port/core/models/properties_zpfm.cpp:96 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:59
+msgctxt "7zpfm"
+msgid "Error"
+msgstr ""
+
+#: port/core/ops/transfer_zpfm.cpp:317
+msgctxt "7zpfm"
+msgid "Error #%1"
+msgstr ""
+
+#. IDS_CREATE_FILE_ERROR
+#: port/core/models/commands_zpfm.cpp:806 port/core/models/operation_text_zpfm.cpp:546 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:234
+msgctxt "7zpfm"
+msgid "Error Creating File"
+msgstr ""
+
+#. IDS_CREATE_FOLDER_ERROR
+#: port/core/models/commands_zpfm.cpp:805 port/core/models/operation_text_zpfm.cpp:545 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:233
+msgctxt "7zpfm"
+msgid "Error Creating Folder"
+msgstr ""
+
+#. IDS_ERROR_DELETING
+#: port/core/models/commands_zpfm.cpp:804 port/core/models/operation_text_zpfm.cpp:544 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:224
+msgctxt "7zpfm"
+msgid "Error Deleting File or Folder"
+msgstr ""
+
+#. IDS_ERROR_RENAMING
+#: port/core/models/commands_zpfm.cpp:803 port/core/models/operation_text_zpfm.cpp:543 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:213
+msgctxt "7zpfm"
+msgid "Error Renaming File or Folder"
+msgstr ""
+
+#. IDS_PROP_ERROR_TYPE
+#: port/core/models/properties_zpfm.cpp:110 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:73
+msgctxt "7zpfm"
+msgid "Error Type"
+msgstr ""
+
+#: port/core/models/language_zpfm.cpp:1055 port/core/models/operation_text_zpfm.cpp:390
+msgctxt "7zpfm"
+msgid "Error in Lang file"
+msgstr ""
+
+#. IDS_PROP_ERROR_FLAGS
+#. IDS_PROP_NUM_ERRORS
+#: port/core/models/properties_zpfm.cpp:111 port/core/models/properties_zpfm.cpp:112 port/core/ops/checksum_zpfm.cpp:974 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:74 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:75
+msgctxt "7zpfm"
+msgid "Errors"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:20 port/backends/qt/progress_dialog.cpp:38
+msgctxt "7zpfm"
+msgid "Errors:"
+msgstr ""
+
+#: port/specs/menu_own.inc:6
+msgctxt "7zpfm"
+msgid "Expand All"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:724
+msgctxt "7zpfm"
+msgid "Exports"
+msgstr ""
+
+#. IDS_PROP_EXTENSION
+#: port/core/models/properties_zpfm.cpp:46 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:9
+msgctxt "7zpfm"
+msgid "Extension"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:543
+msgctxt "7zpfm"
+msgid "External Diff files"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:527
+msgctxt "7zpfm"
+msgid "External file"
+msgstr ""
+
+#: port/backends/gtk/launch.cpp:762 port/backends/gtk/launch.cpp:872
+msgctxt "7zpfm"
+msgid "External launch capability unavailable."
+msgstr ""
+
+#: port/core/models/language_zpfm.cpp:1041
+msgctxt "7zpfm"
+msgid "Extra lines"
+msgstr ""
+
+#. IDS_EXTRACT
+#: port/backends/gtk/extract_dialog.cpp:468 port/backends/gtk/extract_dialog.cpp:488 port/backends/gtk/extract_dialog.cpp:502 port/core/models/commands_zpfm.cpp:412 port/core/models/extract_plan_zpfm.cpp:203 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:251
+msgctxt "7zpfm"
+msgid "Extract"
+msgstr ""
+
+#. IDS_CONTEXT_EXTRACT_HERE
+#: port/core/models/commands_zpfm.cpp:544 port/core/models/commands_zpfm.cpp:611 port/core/models/commands_zpfm.cpp:674 vendor/7zip/CPP/7zip/UI/Explorer/resource2.rc:11
+msgctxt "7zpfm"
+msgid "Extract Here"
+msgstr ""
+
+#: port/specs/options_layout.inc:44
+msgctxt "7zpfm"
+msgid "Extract archive files before dragging (compatibility mode)"
+msgstr ""
+
+#: port/backends/gtk/file_clipboard.cpp:975
+msgctxt "7zpfm"
+msgid "Extract files"
+msgstr ""
+
+#. IDS_CONTEXT_EXTRACT
+#: port/core/models/commands_zpfm.cpp:543 port/core/models/commands_zpfm.cpp:609 port/core/models/commands_zpfm.cpp:672 vendor/7zip/CPP/7zip/UI/Explorer/resource2.rc:8
+msgctxt "7zpfm"
+msgid "Extract files..."
+msgstr ""
+
+#: port/backends/gtk/extract_dialog.cpp:80 port/backends/qt/extract_dialog.cpp:34
+msgctxt "7zpfm"
+msgid "Extract model unavailable"
+msgstr ""
+
+#. IDS_CONTEXT_EXTRACT_TO
+#: port/core/models/commands_zpfm.cpp:545 port/core/models/commands_zpfm.cpp:613 port/core/models/commands_zpfm.cpp:676 vendor/7zip/CPP/7zip/UI/Explorer/resource2.rc:12
+msgctxt "7zpfm"
+msgid "Extract to {0}"
+msgstr ""
+
+#. IDS_PROGRESS_EXTRACTING
+#: port/core/models/operation_text_zpfm.cpp:277 port/core/models/operation_text_zpfm.cpp:456 port/core/models/progress_zpfm.cpp:524 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:18
+msgctxt "7zpfm"
+msgid "Extracting"
+msgstr ""
+
+#: port/specs/menu_layout.inc:84
+msgctxt "7zpfm"
+msgid "F&avorites"
+msgstr ""
+
+#. IDS_METHOD_FAST
+#: vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:208
+msgctxt "7zpfm"
+msgid "Fast"
+msgstr ""
+
+#. IDS_METHOD_FASTEST
+#: vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:207
+msgctxt "7zpfm"
+msgid "Fastest"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:150
+msgctxt "7zpfm"
+msgid "Favourites unavailable: %1"
+msgstr ""
+
+#. IDS_WANT_UPDATE_MODIFIED_FILE
+#: port/core/ops/external_zpfm.cpp:572 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:195
+msgctxt "7zpfm"
+msgid "File '{0}' was modified.\nDo you want to update it in the archive?"
+msgstr ""
+
+#. IDS_CREATE_FILE_NAME
+#: port/core/models/extract_plan_zpfm.cpp:955 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:230
+msgctxt "7zpfm"
+msgid "File Name:"
+msgstr ""
+
+#. IDS_PROP_FILE_SYSTEM
+#: port/core/models/properties_zpfm.cpp:65 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:28
+msgctxt "7zpfm"
+msgid "File System"
+msgstr ""
+
+#: port/backends/gtk/file_clipboard.cpp:415 port/backends/gtk/file_clipboard.cpp:567 port/backends/gtk/file_clipboard.cpp:667 port/backends/qt/file_clipboard.cpp:468 port/backends/qt/file_clipboard.cpp:478 port/backends/qt/file_clipboard.cpp:486 port/backends/qt/file_clipboard.cpp:706 port/backends/qt/file_clipboard.cpp:715 port/backends/qt/file_clipboard.cpp:740 port/core/models/extract_plan_zpfm.cpp:1431 port/core/models/extract_plan_zpfm.cpp:1615
+msgctxt "7zpfm"
+msgid "File clipboard"
+msgstr ""
+
+#: port/backends/qt/file_clipboard.cpp:360
+msgctxt "7zpfm"
+msgid "File clipboard and drag/drop unavailable: transfer capability missing"
+msgstr ""
+
+#: port/backends/qt/file_clipboard.cpp:358
+msgctxt "7zpfm"
+msgid "File clipboard and drag/drop: local files, directories and symbolic links (targets are not followed). Archive drags extract after a KDE drop. For other applications enable compatible archive dragging in Options > Settings. Clipboard exports use temporary files, kept until Delete Temporary Files removes them; archive Cut moves only when pasted inside this process; other applications receive Copy only. Remote URLs and special files are unavailable. Filesystem symbolic links can be pasted into 7z/ZIP archives; other archive formats refuse them. Files from other programs dropped onto a folder on disk, and any drop outside the panels, open Add to Archive. A 7zpfm drag goes onto a folder row, a volume or into the current folder, not into the panel it came from: Ctrl copies, Shift moves, no key moves on the same volume, else copies; dragged with the right mouse button, a menu offers the choices."
+msgstr ""
+
+#: port/core/models/text.hpp:91
+msgctxt "7zpfm"
+msgid "File exists"
+msgstr ""
+
+#: port/core/models/text.hpp:102
+msgctxt "7zpfm"
+msgid "File name too long"
+msgstr ""
+
+#: port/core/models/text.hpp:98
+msgctxt "7zpfm"
+msgid "File too large"
+msgstr ""
+
+#. IDS_FILE_EXIST
+#: port/core/ops/file_parts_zpfm.cpp:492 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:194
+msgctxt "7zpfm"
+msgid "File {0} is already exist"
+msgstr ""
+
+#: port/core/models/progress_zpfm.cpp:522
+msgctxt "7zpfm"
+msgid "File: %1"
+msgstr ""
+
+#. IDS_PROP_FILES
+#: port/backends/qt/column_spec.cpp:34 port/backends/qt/column_spec.cpp:49 port/backends/qt/column_spec.cpp:73 port/core/models/display_zpfm.cpp:1596 port/core/models/properties_zpfm.cpp:73 port/core/ops/checksum_zpfm.cpp:579 port/core/ops/checksum_zpfm.cpp:982 port/core/ops/file_parts_zpfm.cpp:503 port/core/ops/scratch_zpfm.cpp:1060 port/core/ops/scratch_zpfm.cpp:1333 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:36
+msgctxt "7zpfm"
+msgid "Files"
+msgstr ""
+
+#: port/core/ops/extract_run_zpfm.cpp:331
+msgctxt "7zpfm"
+msgid "Files written outside that folder: %1"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:19 port/backends/qt/progress_dialog.cpp:37
+msgctxt "7zpfm"
+msgid "Files:"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:539
+msgctxt "7zpfm"
+msgid "Finished Using File"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:548
+msgctxt "7zpfm"
+msgid "Finished Using Files"
+msgstr ""
+
+#: port/core/ops/folder_zpfm.cpp:609
+msgctxt "7zpfm"
+msgid "Fixed"
+msgstr ""
+
+#: port/backends/gtk/menu_bar.cpp:1126 port/backends/gtk/panel.cpp:3809 port/backends/qt/folder_navigation.cpp:537 port/backends/qt/menu_bar.cpp:723 port/specs/menu_layout.inc:66
+msgctxt "7zpfm"
+msgid "Flat View"
+msgstr ""
+
+#: port/backends/qt/folder_modes.cpp:27
+msgctxt "7zpfm"
+msgid "Flat view requires a retained archive identity for this context."
+msgstr ""
+
+#. IDS_PROP_IS_FOLDER
+#: port/core/models/properties_zpfm.cpp:47 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:10
+msgctxt "7zpfm"
+msgid "Folder"
+msgstr ""
+
+#: port/backends/gtk/panel.cpp:848 port/backends/qt/panel.cpp:114
+msgctxt "7zpfm"
+msgid "Folder address"
+msgstr ""
+
+#. IDS_CREATE_FOLDER_NAME
+#: port/core/models/extract_plan_zpfm.cpp:955 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:229
+msgctxt "7zpfm"
+msgid "Folder name:"
+msgstr ""
+
+#. IDS_PROP_FOLDERS
+#: port/backends/qt/column_spec.cpp:33 port/backends/qt/column_spec.cpp:48 port/backends/qt/column_spec.cpp:72 port/core/models/display_zpfm.cpp:1595 port/core/models/properties_zpfm.cpp:72 port/core/ops/checksum_zpfm.cpp:578 port/core/ops/checksum_zpfm.cpp:981 port/core/ops/scratch_zpfm.cpp:1058 port/core/ops/scratch_zpfm.cpp:1333 port/specs/options_layout.inc:18 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:35
+msgctxt "7zpfm"
+msgid "Folders"
+msgstr ""
+
+#. IDS_FOLDERS_HISTORY
+#: port/backends/gtk/places_menu.cpp:347 port/backends/gtk/places_menu.cpp:493 port/backends/qt/places_menu.cpp:212 port/backends/qt/places_menu.cpp:261 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:243
+msgctxt "7zpfm"
+msgid "Folders History"
+msgstr ""
+
+#: port/specs/menu_layout.inc:80
+msgctxt "7zpfm"
+msgid "Folders History..."
+msgstr ""
+
+#. IDT_ZONE_FOR_OFFICE
+#: vendor/7zip/CPP/7zip/UI/FileManager/MenuPage2.rc:27
+msgctxt "7zpfm"
+msgid "For Office files"
+msgstr ""
+
+#. IDS_PROP_FREE_SPACE
+#: port/core/models/properties_zpfm.cpp:98 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:61
+msgctxt "7zpfm"
+msgid "Free Space"
+msgstr ""
+
+#. IDS_COMPRESS_UPDATE_MODE_FRESH
+#: port/backends/gtk/compress_dialog.cpp:370 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:215
+msgctxt "7zpfm"
+msgid "Freshen existing files"
+msgstr ""
+
+#. IDS_EXTRACT_PATHS_FULL
+#: port/backends/gtk/compress_dialog.cpp:373 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:24
+msgctxt "7zpfm"
+msgid "Full pathnames"
+msgstr ""
+
+#: port/specs/options_layout.inc:37
+msgctxt "7zpfm"
+msgid "Full row select"
+msgstr ""
+
+#: port/core/models/progress_zpfm.cpp:538
+msgctxt "7zpfm"
+msgid "GB"
+msgstr ""
+
+#: port/core/models/progress_zpfm.cpp:537
+msgctxt "7zpfm"
+msgid "GB / %1 GB (RAM)"
+msgstr ""
+
+#: port/specs/about_spec.h:18
+msgctxt "7zpfm"
+msgid "GNU LGPL 2.1"
+msgstr ""
+
+#. IDS_PROP_GROUP
+#: port/backends/qt/column_spec.cpp:63 port/core/models/properties_zpfm.cpp:67 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:30
+msgctxt "7zpfm"
+msgid "Group"
+msgstr ""
+
+#. IDS_PROP_GROUP_ID
+#: port/backends/qt/column_spec.cpp:65 port/core/models/properties_zpfm.cpp:141 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:104
+msgctxt "7zpfm"
+msgid "Group ID"
+msgstr ""
+
+#. IDS_PROP_HARD_LINK
+#: port/backends/gtk/mutation.cpp:608 port/backends/qt/column_spec.cpp:67 port/backends/qt/link_dialog.cpp:88 port/core/models/properties_zpfm.cpp:131 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:94
+msgctxt "7zpfm"
+msgid "Hard Link"
+msgstr ""
+
+#: port/core/models/link_zpfm.cpp:142
+msgctxt "7zpfm"
+msgid "Hard links cannot cross filesystems. Choose Symbolic Link or a destination on the same filesystem."
+msgstr ""
+
+#. IDS_PROGRESS_HEADER
+#: port/core/models/operation_text_zpfm.cpp:476 vendor/7zip/CPP/7zip/UI/GUI/resource3.rc:14
+msgctxt "7zpfm"
+msgid "Header creating"
+msgstr ""
+
+#. IDS_EXTRACT_MSG_HEADERS_ERROR
+#: port/core/models/operation_text_zpfm.cpp:49 port/core/models/properties_zpfm.cpp:170 port/core/ops/abi_zpfm.cpp:230 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:51
+msgctxt "7zpfm"
+msgid "Headers Error"
+msgstr ""
+
+#: port/core/models/properties_zpfm.cpp:171
+msgctxt "7zpfm"
+msgid "Headers Error : Wrong password?"
+msgstr ""
+
+#. IDS_PROP_HEADERS_SIZE
+#: port/core/models/properties_zpfm.cpp:86 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:49
+msgctxt "7zpfm"
+msgid "Headers Size"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:1071 port/backends/gtk/compress_dialog.cpp:457 port/backends/gtk/extract_dialog.cpp:266 port/backends/gtk/message.cpp:78 port/backends/gtk/options_dialog.cpp:203 port/backends/qt/help.cpp:16
+msgctxt "7zpfm"
+msgid "Help"
+msgstr ""
+
+#. IDS_PROP_HOST_OS
+#: port/core/models/properties_zpfm.cpp:64 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:27
+msgctxt "7zpfm"
+msgid "Host OS"
+msgstr ""
+
+#. IDS_PROP_ID
+#: port/core/models/properties_zpfm.cpp:90 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:53
+msgctxt "7zpfm"
+msgid "ID"
+msgstr ""
+
+#: port/specs/options_layout.inc:13
+msgctxt "7zpfm"
+msgid "Icons in context menu"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:534
+msgctxt "7zpfm"
+msgid "If this notice is hidden, the file is checked when the program closes, as 7-Zip does. A program that closes at once still shows it."
+msgstr ""
+
+#: port/core/models/tree_zpfm.cpp:748
+msgctxt "7zpfm"
+msgid "Include them?"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:2111
+msgctxt "7zpfm"
+msgid "Incorrect archive path"
+msgstr ""
+
+#. IDS_INCORRECT_VOLUME_SIZE
+#: port/core/models/compress_zpfm.cpp:2114 port/core/ops/file_parts_zpfm.cpp:468 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:17
+msgctxt "7zpfm"
+msgid "Incorrect volume size"
+msgstr ""
+
+#. IDS_BUTTON_INFO
+#: port/core/models/commands_zpfm.cpp:417 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:256
+msgctxt "7zpfm"
+msgid "Info"
+msgstr ""
+
+#: port/core/models/text.hpp:88 port/core/ops/abi_zpfm.cpp:228
+msgctxt "7zpfm"
+msgid "Input/output error"
+msgstr ""
+
+#: port/core/os/linux_process_zpfm.cpp:350
+msgctxt "7zpfm"
+msgid "Install xdg-utils and configure a desktop mail client that supports attachments."
+msgstr ""
+
+#: port/specs/options_layout.inc:11
+msgctxt "7zpfm"
+msgid "Integrate 7-Zip to shell context menu"
+msgstr ""
+
+#: port/core/models/text.hpp:95
+msgctxt "7zpfm"
+msgid "Invalid argument"
+msgstr ""
+
+#: port/core/models/text.hpp:92
+msgctxt "7zpfm"
+msgid "Invalid cross-device link"
+msgstr ""
+
+#: port/core/os/linux_dnd_zpfm.cpp:210
+msgctxt "7zpfm"
+msgid "Invalid cut marker"
+msgstr ""
+
+#: port/core/os/linux_dnd_zpfm.cpp:208
+msgctxt "7zpfm"
+msgid "Invalid file clipboard operation"
+msgstr ""
+
+#: port/backends/gtk/launch.cpp:785 port/backends/gtk/launch.cpp:907
+msgctxt "7zpfm"
+msgid "Invalid launch mode."
+msgstr ""
+
+#: port/core/models/transfer_target_zpfm.cpp:541 port/core/os/linux_dnd_zpfm.cpp:214
+msgctxt "7zpfm"
+msgid "Invalid local file URL"
+msgstr ""
+
+#. IDS_PROP_IS_TREE
+#: port/core/models/properties_zpfm.cpp:107 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:70
+msgctxt "7zpfm"
+msgid "Is Tree"
+msgstr ""
+
+#: port/core/models/text.hpp:94
+msgctxt "7zpfm"
+msgid "Is a directory"
+msgstr ""
+
+#. IDS_EXTRACT_MSG_IS_NOT_ARC
+#: port/core/models/operation_text_zpfm.cpp:47 port/core/models/properties_zpfm.cpp:169 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:50
+msgctxt "7zpfm"
+msgid "Is not archive"
+msgstr ""
+
+#. IDS_PROP_IS_NOT_ARC_TYPE
+#: port/core/models/properties_zpfm.cpp:125 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:88
+msgctxt "7zpfm"
+msgid "Is not archive type"
+msgstr ""
+
+#. IDS_PROP_IS_HASH
+#: port/core/models/properties_zpfm.cpp:138 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:101
+msgctxt "7zpfm"
+msgid "IsHash"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:656
+msgctxt "7zpfm"
+msgid "It ended with status %1."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:581
+msgctxt "7zpfm"
+msgid "Items cannot be moved out of an archive inside another archive."
+msgstr ""
+
+#: port/core/os/linux_process_zpfm.cpp:270
+msgctxt "7zpfm"
+msgid "Its error output could not be read: %1"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:541
+msgctxt "7zpfm"
+msgid "Keep Recovery"
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:928 port/backends/qt/options_dialog.cpp:582
+msgctxt "7zpfm"
+msgid "Keep marks while moving focus. Insert toggles a mark, then advances. Shift selects a range."
+msgstr ""
+
+#. IDS_PROP_VOLUME_NAME
+#: port/core/models/properties_zpfm.cpp:100 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:63
+msgctxt "7zpfm"
+msgid "Label"
+msgstr ""
+
+#: port/specs/options_layout.inc:48
+msgctxt "7zpfm"
+msgid "Language"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:188
+msgctxt "7zpfm"
+msgid "Language changes take effect after restarting 7zpfm."
+msgstr ""
+
+#: port/specs/options_layout.inc:49
+msgctxt "7zpfm"
+msgid "Language:"
+msgstr ""
+
+#: port/specs/menu_layout.inc:55
+msgctxt "7zpfm"
+msgid "Lar&ge Icons"
+msgstr ""
+
+#: port/specs/menu_layout.inc:75
+msgctxt "7zpfm"
+msgid "Large Buttons"
+msgstr ""
+
+#: port/backends/qt/folder_view.cpp:43
+msgctxt "7zpfm"
+msgid "Large Icons"
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:931 port/backends/qt/options_dialog.cpp:586
+msgctxt "7zpfm"
+msgid "Leave unchecked for extraction after dropping into Dolphin or compatible KDE applications. Enable for applications that do not accept that drag type."
+msgstr ""
+
+#: port/backends/gtk/about_dialog.cpp:62 port/backends/qt/about_dialog.cpp:60
+msgctxt "7zpfm"
+msgid "Licences — 7zpfm"
+msgstr ""
+
+#. IDS_PROP_NT_REPARSE
+#: port/backends/gtk/mutation.cpp:626 port/backends/qt/column_spec.cpp:183 port/backends/qt/link_dialog.cpp:101 port/core/models/extract_plan_zpfm.cpp:1140 port/core/models/properties_zpfm.cpp:130 port/core/ops/scratch_zpfm.cpp:1310 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:93
+msgctxt "7zpfm"
+msgid "Link"
+msgstr ""
+
+#: port/backends/gtk/mutation.cpp:602 port/backends/qt/link_dialog.cpp:86
+msgctxt "7zpfm"
+msgid "Link Type"
+msgstr ""
+
+#: port/backends/gtk/mutation.cpp:721 port/backends/qt/link_dialog.cpp:161
+msgctxt "7zpfm"
+msgid "Link created; refresh failed"
+msgstr ""
+
+#: port/backends/gtk/mutation.cpp:593 port/backends/qt/link_dialog.cpp:78
+msgctxt "7zpfm"
+msgid "Link from:"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:1394
+msgctxt "7zpfm"
+msgid "Link opening was blocked by 7-Zip."
+msgstr ""
+
+#: port/backends/gtk/mutation.cpp:594 port/backends/qt/link_dialog.cpp:79
+msgctxt "7zpfm"
+msgid "Link to:"
+msgstr ""
+
+#. IDS_PROP_LINKS
+#: port/backends/qt/column_spec.cpp:179 port/core/models/properties_zpfm.cpp:78 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:41
+msgctxt "7zpfm"
+msgid "Links"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:516 port/backends/qt/progress_dialog.cpp:442
+msgctxt "7zpfm"
+msgid "Linux CPU scheduling: Background uses batch policy for this operation and its codec workers; Foreground restores normal policy. I/O priority is unchanged."
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:713 port/backends/qt/options_dialog.cpp:517
+msgctxt "7zpfm"
+msgid "Linux kernel removable block devices only. Fixed or unknown storage (including network, overlay and device mapper) uses the output folder. Uncheck to apply the working folder everywhere."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:193
+msgctxt "7zpfm"
+msgid "Linux permits shared readers. A file that changes during compression is archived as it was read and listed; this is not a filesystem snapshot. Stop writers for a consistent backup."
+msgstr ""
+
+#: port/backends/qt/folder_view.cpp:44
+msgctxt "7zpfm"
+msgid "List"
+msgstr ""
+
+#. IDS_PROP_LOCAL_NAME
+#: port/core/models/properties_zpfm.cpp:101 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:64
+msgctxt "7zpfm"
+msgid "Local Name"
+msgstr ""
+
+#: port/specs/menu_layout.inc:25
+msgctxt "7zpfm"
+msgid "MD5"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:726
+msgctxt "7zpfm"
+msgid "Mail attachments"
+msgstr ""
+
+#: port/core/os/linux_process_zpfm.cpp:360
+msgctxt "7zpfm"
+msgid "Mail composition failed. Configure an attachment-capable desktop mail client. Archive retained at %1"
+msgstr ""
+
+#. IDS_SELECT_MASK
+#: port/backends/gtk/menu_bar.cpp:894 port/backends/qt/menu_bar.cpp:769 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:240
+msgctxt "7zpfm"
+msgid "Mask:"
+msgstr ""
+
+#. IDS_METHOD_MAXIMUM
+#: vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:210
+msgctxt "7zpfm"
+msgid "Maximum"
+msgstr ""
+
+#: port/specs/options_layout.inc:45
+msgctxt "7zpfm"
+msgid "Maximum amount of RAM memory usage allowed to unpack archives:"
+msgstr ""
+
+#: port/core/ops/benchmark_zpfm.cpp:404
+msgctxt "7zpfm"
+msgid "Memory usage"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:264 port/core/models/compress_zpfm.cpp:2089
+msgctxt "7zpfm"
+msgid "Memory usage for Compressing:"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:289
+msgctxt "7zpfm"
+msgid "Memory usage for Decompressing:"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:1024 port/backends/gtk/progress_window.cpp:1107 port/backends/qt/progress_dialog.cpp:595 port/backends/qt/progress_dialog.cpp:650
+msgctxt "7zpfm"
+msgid "Memory usage request"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:286 port/backends/qt/benchmark_dialog.cpp:177
+msgctxt "7zpfm"
+msgid "Memory usage:"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:87 port/backends/qt/progress_dialog.cpp:101
+msgctxt "7zpfm"
+msgid "Message"
+msgstr ""
+
+#. IDS_PROP_CHANGE_TIME
+#: port/backends/qt/column_spec.cpp:175 port/core/models/properties_zpfm.cpp:139 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:102
+msgctxt "7zpfm"
+msgid "Metadata Changed"
+msgstr ""
+
+#. IDS_PROP_METHOD
+#: port/backends/qt/column_spec.cpp:46 port/core/models/properties_zpfm.cpp:63 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:26
+msgctxt "7zpfm"
+msgid "Method"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:750
+msgctxt "7zpfm"
+msgid "Missing compression model or parameter text."
+msgstr ""
+
+#: port/core/models/language_zpfm.cpp:1040
+msgctxt "7zpfm"
+msgid "Missing lines"
+msgstr ""
+
+#. IDS_PROP_POSIX_ATTRIB
+#: port/backends/qt/column_spec.cpp:61 port/core/models/properties_zpfm.cpp:94 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:57
+msgctxt "7zpfm"
+msgid "Mode"
+msgstr ""
+
+#. IDS_PROP_MTIME
+#: port/backends/qt/column_spec.cpp:30 port/backends/qt/column_spec.cpp:42 port/backends/qt/column_spec.cpp:58 port/backends/qt/column_spec.cpp:82 port/core/models/properties_zpfm.cpp:53 port/core/ops/scratch_zpfm.cpp:1050 port/core/ops/scratch_zpfm.cpp:1332 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:16
+msgctxt "7zpfm"
+msgid "Modified"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:550
+msgctxt "7zpfm"
+msgid "Modified Diff files"
+msgstr ""
+
+#: port/core/models/replace_zpfm.cpp:81
+msgctxt "7zpfm"
+msgid "Modified: %1"
+msgstr ""
+
+#. IDS_BUTTON_MOVE
+#. IDS_MOVE
+#: port/backends/gtk/transfer.cpp:347 port/backends/qt/transfer.cpp:86 port/core/models/commands_zpfm.cpp:415 port/core/models/commands_zpfm.cpp:808 port/core/models/extract_plan_zpfm.cpp:569 port/core/models/extract_plan_zpfm.cpp:643 port/core/models/transfer_target_zpfm.cpp:328 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:205 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:254
+msgctxt "7zpfm"
+msgid "Move"
+msgstr ""
+
+#: port/core/models/transfer_target_zpfm.cpp:468
+msgctxt "7zpfm"
+msgid "Move %1 selected item(s) out of the archive? They will be removed from %2."
+msgstr ""
+
+#: port/specs/options_layout.inc:25
+msgctxt "7zpfm"
+msgid "Move deleted files to Trash"
+msgstr ""
+
+#: port/core/models/transfer_target_zpfm.cpp:460
+msgctxt "7zpfm"
+msgid "Move from Archive"
+msgstr ""
+
+#. IDS_MOVE_TO
+#: port/backends/gtk/transfer.cpp:158 port/backends/qt/transfer.cpp:122 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:207
+msgctxt "7zpfm"
+msgid "Move to:"
+msgstr ""
+
+#. IDS_MOVING
+#: port/core/models/operation_text_zpfm.cpp:274 port/core/models/operation_text_zpfm.cpp:494 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:9
+msgctxt "7zpfm"
+msgid "Moving..."
+msgstr ""
+
+#. IDS_PROP_IS_VOLUME
+#: port/core/models/properties_zpfm.cpp:76 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:39
+msgctxt "7zpfm"
+msgid "Multivolume"
+msgstr ""
+
+#. IDS_PROP_NT_SECURITY
+#: port/core/models/properties_zpfm.cpp:103 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:66
+msgctxt "7zpfm"
+msgid "NT Security"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:969
+msgctxt "7zpfm"
+msgid "NTFS"
+msgstr ""
+
+#. IDS_PROP_NAME
+#: port/backends/gtk/panel.cpp:2913 port/backends/qt/column_spec.cpp:23 port/backends/qt/column_spec.cpp:28 port/backends/qt/column_spec.cpp:39 port/backends/qt/column_spec.cpp:55 port/backends/qt/column_spec.cpp:79 port/backends/qt/list_modes.cpp:307 port/core/models/properties_zpfm.cpp:45 port/core/ops/checksum_zpfm.cpp:573 port/core/ops/checksum_zpfm.cpp:576 port/core/ops/checksum_zpfm.cpp:976 port/core/ops/checksum_zpfm.cpp:979 port/core/ops/scratch_zpfm.cpp:1332 port/core/ops/scratch_zpfm.cpp:1333 port/specs/menu_layout.inc:60 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:8
+msgctxt "7zpfm"
+msgid "Name"
+msgstr ""
+
+#: port/core/models/extract_plan_zpfm.cpp:955
+msgctxt "7zpfm"
+msgid "Name:"
+msgstr ""
+
+#. IDS_NETWORK
+#: vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:246
+msgctxt "7zpfm"
+msgid "Network"
+msgstr ""
+
+#. IDS_CREATE_FILE_DEFAULT_NAME
+#: port/core/models/extract_plan_zpfm.cpp:951 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:232
+msgctxt "7zpfm"
+msgid "New File"
+msgstr ""
+
+#. IDS_CREATE_FOLDER_DEFAULT_NAME
+#: port/core/models/extract_plan_zpfm.cpp:950 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:231
+msgctxt "7zpfm"
+msgid "New Folder"
+msgstr ""
+
+#: port/core/ops/file_parts_zpfm.cpp:483
+msgctxt "7zpfm"
+msgid "No data"
+msgstr ""
+
+#: port/backends/qt/file_clipboard.cpp:269
+msgctxt "7zpfm"
+msgid "No file clipboard data"
+msgstr ""
+
+#. IDS_EXTRACT_PATHS_NO
+#: vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:25
+msgctxt "7zpfm"
+msgid "No pathnames"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:383
+msgctxt "7zpfm"
+msgid "No portable self-extracting module is available."
+msgstr ""
+
+#: port/core/models/text.hpp:99
+msgctxt "7zpfm"
+msgid "No space left on device"
+msgstr ""
+
+#: port/core/models/text.hpp:87
+msgctxt "7zpfm"
+msgid "No such file or directory"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:92
+msgctxt "7zpfm"
+msgid "No supported input remains; no archive was created or updated"
+msgstr ""
+
+#: port/backends/gtk/replace_dialog.cpp:24 port/backends/qt/replace_dialog.cpp:15 port/backends/qt/widget_localisation.h:63
+msgctxt "7zpfm"
+msgid "No to A&ll"
+msgstr ""
+
+#. IDS_COMPRESS_NON_SOLID
+#: port/core/models/compress_zpfm.cpp:998 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:221
+msgctxt "7zpfm"
+msgid "Non-solid"
+msgstr ""
+
+#. IDS_METHOD_NORMAL
+#: vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:209
+msgctxt "7zpfm"
+msgid "Normal"
+msgstr ""
+
+#: port/core/os/linux_desktop_zpfm.cpp:773
+msgctxt "7zpfm"
+msgid "Not a desktop file id: %1"
+msgstr ""
+
+#: port/core/models/text.hpp:93
+msgctxt "7zpfm"
+msgid "Not a directory"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:90 port/core/ops/abi_zpfm.cpp:236
+msgctxt "7zpfm"
+msgid "Not a regular file or folder"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:207
+msgctxt "7zpfm"
+msgid "Not enough free space at the destination for the extracted data."
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:263
+msgctxt "7zpfm"
+msgid "Number of CPU &threads:"
+msgstr ""
+
+#: port/backends/gtk/about_dialog.cpp:176 port/backends/gtk/compress_dialog.cpp:1066 port/backends/gtk/compress_dialog.cpp:441 port/backends/gtk/extract_dialog.cpp:250 port/backends/gtk/file_parts.cpp:138 port/backends/gtk/menu_bar.cpp:908 port/backends/gtk/message.cpp:56 port/backends/gtk/message.cpp:94 port/backends/gtk/mutation.cpp:182 port/backends/gtk/options_dialog.cpp:196 port/backends/gtk/places_menu.cpp:443 port/backends/gtk/progress_window.cpp:219 port/backends/gtk/progress_window.cpp:877 port/backends/gtk/progress_window.cpp:911 port/backends/gtk/properties_dialog.cpp:246 port/backends/gtk/temp_files.cpp:622 port/backends/gtk/transfer.cpp:260 port/backends/qt/widget_localisation.h:54
+msgctxt "7zpfm"
+msgid "OK"
+msgstr ""
+
+#. IDS_PROP_OFFSET
+#: port/core/models/properties_zpfm.cpp:77 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:40
+msgctxt "7zpfm"
+msgid "Offset"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:186
+msgctxt "7zpfm"
+msgid "On this system .%1 files are %2."
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:567 port/core/ops/external_zpfm.cpp:72
+msgctxt "7zpfm"
+msgid "Only a file can be handed to another program; this item is a folder, a link or a special file"
+msgstr ""
+
+#: port/core/os/linux_dnd_zpfm.cpp:275
+msgctxt "7zpfm"
+msgid "Only an existing local destination directory is supported"
+msgstr ""
+
+#: port/core/os/linux_dnd_zpfm.cpp:207
+msgctxt "7zpfm"
+msgid "Only local file URLs are supported"
+msgstr ""
+
+#: port/core/os/linux_dnd_zpfm.cpp:213
+msgctxt "7zpfm"
+msgid "Only local file URLs are supported; remote URLs are unavailable"
+msgstr ""
+
+#: port/core/models/cli_zpfm.cpp:343 port/core/models/transfer_target_zpfm.cpp:544
+msgctxt "7zpfm"
+msgid "Only local files, directories and symbolic links are supported; special files are unavailable"
+msgstr ""
+
+#: port/backends/gtk/launch.cpp:280
+msgctxt "7zpfm"
+msgid "Open"
+msgstr ""
+
+#: port/specs/menu_layout.inc:4
+msgctxt "7zpfm"
+msgid "Open &Inside"
+msgstr ""
+
+#: port/specs/menu_layout.inc:6
+msgctxt "7zpfm"
+msgid "Open Inside #"
+msgstr ""
+
+#: port/specs/menu_layout.inc:5
+msgctxt "7zpfm"
+msgid "Open Inside *"
+msgstr ""
+
+#: port/backends/gtk/temp_files.cpp:702 port/backends/qt/scratch_store.cpp:508 port/specs/menu_layout.inc:7
+msgctxt "7zpfm"
+msgid "Open O&utside"
+msgstr ""
+
+#: port/backends/gtk/launch.cpp:665
+msgctxt "7zpfm"
+msgid "Open Outside requires an archive file, not a directory."
+msgstr ""
+
+#: port/specs/menu_layout.inc:78
+msgctxt "7zpfm"
+msgid "Open Root Folder"
+msgstr ""
+
+#: port/core/models/properties_zpfm.cpp:267
+msgctxt "7zpfm"
+msgid "Open WARNING:"
+msgstr ""
+
+#. IDS_CONTEXT_OPEN
+#: port/core/models/commands_zpfm.cpp:541 port/core/models/commands_zpfm.cpp:542 port/core/models/commands_zpfm.cpp:654 port/core/models/commands_zpfm.cpp:656 port/core/models/commands_zpfm.cpp:659 vendor/7zip/CPP/7zip/UI/Explorer/resource2.rc:7
+msgctxt "7zpfm"
+msgid "Open archive"
+msgstr ""
+
+#: port/core/models/help_zpfm.cpp:14
+msgctxt "7zpfm"
+msgid "Open enters folders and recognized archives. Open Inside forces archive opening; Open Outside uses the default application. Use Up One Level to return. View > 2 Panels switches between one and two panes."
+msgstr ""
+
+#: port/backends/gtk/launch.cpp:34 port/backends/gtk/menu_bar.cpp:1081 port/backends/gtk/menu_bar.cpp:2242 port/backends/gtk/panel.cpp:3223 port/backends/qt/menu_bar.cpp:539 port/backends/qt/menu_bar.cpp:547 port/backends/qt/menu_bar.cpp:568
+msgctxt "7zpfm"
+msgid "Open failed"
+msgstr ""
+
+#: port/backends/gtk/panel.cpp:325 port/backends/gtk/panel.cpp:350 port/backends/qt/folder_navigation.cpp:43 port/backends/qt/folder_navigation.cpp:54
+msgctxt "7zpfm"
+msgid "Opening archive"
+msgstr ""
+
+#: port/core/models/launch_zpfm.cpp:308
+msgctxt "7zpfm"
+msgid "Opening this item can run a program or script on this computer:\n%1\n\nOpen it anyway?"
+msgstr ""
+
+#. IDS_OPENNING
+#: vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:19
+msgctxt "7zpfm"
+msgid "Opening..."
+msgstr ""
+
+#. IDS_OPERATION_IS_NOT_SUPPORTED
+#: port/backends/qt/column_chooser.cpp:120 port/backends/qt/column_chooser.cpp:67 port/backends/qt/folder_columns.cpp:137 port/backends/qt/folder_selection.cpp:60 port/backends/qt/folder_view.cpp:209 port/backends/qt/menu_bar.cpp:1101 port/core/models/extract_plan_zpfm.cpp:1217 port/core/models/operation_text_zpfm.cpp:528 port/core/models/operation_text_zpfm.cpp:586 port/core/models/transfer_target_zpfm.cpp:444 port/core/ops/abi_zpfm.cpp:215 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:212
+msgctxt "7zpfm"
+msgid "Operation is not supported."
+msgstr ""
+
+#: port/core/models/text.hpp:86
+msgctxt "7zpfm"
+msgid "Operation not permitted"
+msgstr ""
+
+#: port/core/models/text.hpp:106 port/core/models/text.hpp:107
+msgctxt "7zpfm"
+msgid "Operation not supported"
+msgstr ""
+
+#. IDS_OPTIONS
+#: port/backends/gtk/compress_dialog.cpp:348 port/backends/gtk/compress_dialog.cpp:380 port/backends/gtk/compress_dialog.cpp:965 port/backends/gtk/options_dialog.cpp:183 port/backends/gtk/options_dialog.cpp:893 port/backends/gtk/options_dialog.cpp:909 port/backends/qt/options_dialog.cpp:152 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:190
+msgctxt "7zpfm"
+msgid "Options"
+msgstr ""
+
+#: port/core/models/help_zpfm.cpp:32
+msgctxt "7zpfm"
+msgid "Options configures file-manager behavior, viewer/editor commands, language and desktop integration. Apply saves without closing; Cancel does not undo earlier Apply. Unavailable platform features are disabled with explanations."
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:81
+msgctxt "7zpfm"
+msgid "Other files are in the folder, so it was kept"
+msgstr ""
+
+#: port/core/ops/extract_run_zpfm.cpp:342
+msgctxt "7zpfm"
+msgid "Other folders: %1"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:81
+msgctxt "7zpfm"
+msgid "Other users can change the folder"
+msgstr ""
+
+#. IDS_PROP_OUT_NAME
+#: port/core/models/properties_zpfm.cpp:135 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:98
+msgctxt "7zpfm"
+msgid "Out Name"
+msgstr ""
+
+#: port/core/models/transfer_target_zpfm.cpp:554
+msgctxt "7zpfm"
+msgid "Overlapping source directories"
+msgstr ""
+
+#: port/backends/gtk/extract_dialog.cpp:221
+msgctxt "7zpfm"
+msgid "Overwrite mode:"
+msgstr ""
+
+#. IDS_EXTRACT_OVERWRITE_WITHOUT_PROMPT
+#: vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:30
+msgctxt "7zpfm"
+msgid "Overwrite without prompt"
+msgstr ""
+
+#: port/specs/menu_layout.inc:19
+msgctxt "7zpfm"
+msgid "P&roperties"
+msgstr ""
+
+#. IDS_PROP_PACKED_SIZE
+#: port/backends/qt/column_spec.cpp:177 port/backends/qt/column_spec.cpp:41 port/backends/qt/column_spec.cpp:57 port/backends/qt/column_spec.cpp:81 port/core/models/properties_zpfm.cpp:49 port/core/ops/checksum_zpfm.cpp:570 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:12
+msgctxt "7zpfm"
+msgid "Packed Size"
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:755
+msgctxt "7zpfm"
+msgid "Parameters exceed 4096 bytes."
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:326
+msgctxt "7zpfm"
+msgid "Parameters:"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:506
+msgctxt "7zpfm"
+msgid "Parser views are read-only."
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:112 port/backends/qt/benchmark_dialog.cpp:98
+msgctxt "7zpfm"
+msgid "Passes:"
+msgstr ""
+
+#: port/backends/gtk/extract_dialog.cpp:223
+msgctxt "7zpfm"
+msgid "Password"
+msgstr ""
+
+#. IDS_PASSWORD_TOO_LONG
+#: port/core/models/compress_zpfm.cpp:2073 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:204
+msgctxt "7zpfm"
+msgid "Password is too long"
+msgstr ""
+
+#. IDS_PASSWORD_NOT_MATCH
+#: port/core/models/compress_zpfm.cpp:2076 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:202
+msgctxt "7zpfm"
+msgid "Passwords do not match"
+msgstr ""
+
+#. IDS_PROP_PATH
+#: port/core/models/properties_zpfm.cpp:378 port/core/models/properties_zpfm.cpp:44 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:7
+msgctxt "7zpfm"
+msgid "Path"
+msgstr ""
+
+#. IDS_PROP_PREFIX
+#: port/core/models/properties_zpfm.cpp:71 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:34
+msgctxt "7zpfm"
+msgid "Path Prefix"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:376 port/backends/gtk/extract_dialog.cpp:218
+msgctxt "7zpfm"
+msgid "Path mode:"
+msgstr ""
+
+#. IDS_PROGRESS_PAUSED
+#: port/core/models/progress_zpfm.cpp:375 vendor/7zip/CPP/7zip/UI/FileManager/ProgressDialog2.rc:35
+msgctxt "7zpfm"
+msgid "Paused"
+msgstr ""
+
+#: port/core/models/text.hpp:89
+msgctxt "7zpfm"
+msgid "Permission denied"
+msgstr ""
+
+#: port/core/models/link_zpfm.cpp:146
+msgctxt "7zpfm"
+msgid "Permission denied or read-only filesystem. Nothing was changed."
+msgstr ""
+
+#. IDS_PROP_PHY_SIZE
+#: port/core/models/properties_zpfm.cpp:85 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:48
+msgctxt "7zpfm"
+msgid "Physical Size"
+msgstr ""
+
+#. IDS_PROP_PHY_SIZE_CANT_BE_DETECTED
+#: port/core/models/properties_zpfm.cpp:126 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:89
+msgctxt "7zpfm"
+msgid "Physical Size can't be detected"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:531 port/backends/qt/progress_dialog.cpp:455
+msgctxt "7zpfm"
+msgid "Plasma taskbar progress published (requires the registered 7zpfm launcher)."
+msgstr ""
+
+#. IDS_PROP_POSITION
+#: port/core/models/properties_zpfm.cpp:70 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:33
+msgctxt "7zpfm"
+msgid "Position"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:21 port/backends/qt/progress_dialog.cpp:41
+msgctxt "7zpfm"
+msgid "Processed:"
+msgstr ""
+
+#. IDS_PROPERTIES
+#: port/backends/gtk/properties_dialog.cpp:104 port/backends/gtk/properties_dialog.cpp:169 port/backends/gtk/properties_dialog.cpp:292 port/backends/gtk/temp_files.cpp:622 port/backends/gtk/temp_files.cpp:705 port/backends/qt/menu_bar.cpp:694 port/backends/qt/scratch_store.cpp:460 port/backends/qt/scratch_store.cpp:513 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:242
+msgctxt "7zpfm"
+msgid "Properties"
+msgstr ""
+
+#. IDS_PROP_PROVIDER
+#: port/core/models/properties_zpfm.cpp:102 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:65
+msgctxt "7zpfm"
+msgid "Provider"
+msgstr ""
+
+#: port/core/ops/folder_zpfm.cpp:615
+msgctxt "7zpfm"
+msgid "RAM disk"
+msgstr ""
+
+#. IDS_MEM_RAM_SIZE
+#: port/core/models/compress_zpfm.cpp:2105 port/core/models/progress_zpfm.cpp:519 port/core/ops/benchmark_zpfm.cpp:406 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:25
+msgctxt "7zpfm"
+msgid "RAM size"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:205
+msgctxt "7zpfm"
+msgid "RAR decoder memory limit exceeded. Change the limit in Options > Settings to allow this dictionary."
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:73 port/backends/qt/benchmark_dialog.cpp:70
+msgctxt "7zpfm"
+msgid "Rating"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:73 port/backends/qt/benchmark_dialog.cpp:69
+msgctxt "7zpfm"
+msgid "Rating / Usage"
+msgstr ""
+
+#. IDS_PROP_READ_ONLY
+#: port/core/models/extract_plan_zpfm.cpp:2006 port/core/models/operation_text_zpfm.cpp:570 port/core/models/properties_zpfm.cpp:134 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:97
+msgctxt "7zpfm"
+msgid "Read-only"
+msgstr ""
+
+#: port/core/models/text.hpp:100
+msgctxt "7zpfm"
+msgid "Read-only file system"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:462
+msgctxt "7zpfm"
+msgid "Reading"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:728
+msgctxt "7zpfm"
+msgid "Recovery copies"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:1511
+msgctxt "7zpfm"
+msgid "Recovery files may hold edits that were saved nowhere else."
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:401
+msgctxt "7zpfm"
+msgid "Reenter password:"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:152
+msgctxt "7zpfm"
+msgid "Refresh failed"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:154
+msgctxt "7zpfm"
+msgid "Refresh failed; displayed rows are stale. Use %2 to retry or open another folder. %1"
+msgstr ""
+
+#. IDS_PATH_MODE_RELAT
+#: port/backends/gtk/compress_dialog.cpp:373 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:27
+msgctxt "7zpfm"
+msgid "Relative pathnames"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:19 port/backends/qt/progress_dialog.cpp:36
+msgctxt "7zpfm"
+msgid "Remaining time:"
+msgstr ""
+
+#: port/core/ops/folder_zpfm.cpp:611
+msgctxt "7zpfm"
+msgid "Remote"
+msgstr ""
+
+#: port/core/ops/folder_zpfm.cpp:607
+msgctxt "7zpfm"
+msgid "Removable"
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:802 port/backends/qt/options_dialog.cpp:526
+msgctxt "7zpfm"
+msgid "Removable-only uses the kernel block-device flag, not USB transport or mount location. Unknown storage stays in the output folder."
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:2135
+msgctxt "7zpfm"
+msgid "Remove ALL archive entries absent from the selected inputs, including unselected names?"
+msgstr ""
+
+#. IDS_PROGRESS_REMOVE
+#: port/core/models/operation_text_zpfm.cpp:491 vendor/7zip/CPP/7zip/UI/GUI/resource3.rc:5
+msgctxt "7zpfm"
+msgid "Removing"
+msgstr ""
+
+#: port/specs/menu_layout.inc:11
+msgctxt "7zpfm"
+msgid "Rena&me"
+msgstr ""
+
+#: port/core/models/extract_plan_zpfm.cpp:952
+msgctxt "7zpfm"
+msgid "Rename"
+msgstr ""
+
+#. IDS_RENAMING
+#: port/core/models/operation_text_zpfm.cpp:308 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:210
+msgctxt "7zpfm"
+msgid "Renaming..."
+msgstr ""
+
+#. IDS_PROGRESS_REPACK
+#: port/core/models/operation_text_zpfm.cpp:472 vendor/7zip/CPP/7zip/UI/GUI/resource3.rc:11
+msgctxt "7zpfm"
+msgid "Repacking"
+msgstr ""
+
+#. IDS_PROGRESS_REPLICATE
+#: port/core/models/operation_text_zpfm.cpp:470 vendor/7zip/CPP/7zip/UI/GUI/resource3.rc:10
+msgctxt "7zpfm"
+msgid "Replicating"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:94
+msgctxt "7zpfm"
+msgid "Requires single file input; directories should be combined with tar"
+msgstr ""
+
+#: port/backends/gtk/extract_dialog.cpp:242
+msgctxt "7zpfm"
+msgid "Restore file security"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:94 port/backends/qt/benchmark_dialog.cpp:81
+msgctxt "7zpfm"
+msgid "Resulting"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:720
+msgctxt "7zpfm"
+msgid "Running"
+msgstr ""
+
+#: port/specs/menu_layout.inc:56
+msgctxt "7zpfm"
+msgid "S&mall Icons"
+msgstr ""
+
+#. IDS_PROP_SHA1
+#: port/core/models/properties_zpfm.cpp:108 port/specs/menu_layout.inc:26 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:71
+msgctxt "7zpfm"
+msgid "SHA-1"
+msgstr ""
+
+#. IDS_PROP_SHA256
+#: port/core/models/properties_zpfm.cpp:109 port/specs/menu_layout.inc:27 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:72
+msgctxt "7zpfm"
+msgid "SHA-256"
+msgstr ""
+
+#: port/specs/menu_layout.inc:28
+msgctxt "7zpfm"
+msgid "SHA-384"
+msgstr ""
+
+#: port/specs/menu_layout.inc:29
+msgctxt "7zpfm"
+msgid "SHA-512"
+msgstr ""
+
+#: port/specs/menu_layout.inc:30
+msgctxt "7zpfm"
+msgid "SHA3-256"
+msgstr ""
+
+#. IDS_SCANNING
+#: port/core/models/operation_text_zpfm.cpp:485 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:20
+msgctxt "7zpfm"
+msgid "Scanning..."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:376
+msgctxt "7zpfm"
+msgid "Scheduling change failed. Foreground retries restoration; cancellation remains available."
+msgstr ""
+
+#. IDS_PROP_SECTOR_SIZE
+#: port/core/models/properties_zpfm.cpp:93 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:56
+msgctxt "7zpfm"
+msgid "Sector Size"
+msgstr ""
+
+#. IDS_SELECT
+#: port/backends/gtk/menu_bar.cpp:888 port/backends/qt/menu_bar.cpp:768 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:238
+msgctxt "7zpfm"
+msgid "Select"
+msgstr ""
+
+#: port/specs/menu_layout.inc:45
+msgctxt "7zpfm"
+msgid "Select &All"
+msgstr ""
+
+#: port/backends/gtk/launch.cpp:772
+msgctxt "7zpfm"
+msgid "Select a file to view or edit."
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:850 port/backends/qt/options_dialog.cpp:560
+msgctxt "7zpfm"
+msgid "Select application"
+msgstr ""
+
+#: port/specs/menu_layout.inc:51
+msgctxt "7zpfm"
+msgid "Select by Type"
+msgstr ""
+
+#: port/core/models/cli_zpfm.cpp:333
+msgctxt "7zpfm"
+msgid "Select files for this operation (Open requires one archive)."
+msgstr ""
+
+#: port/core/models/help_zpfm.cpp:12
+msgctxt "7zpfm"
+msgid "Select files, then use Add to create an archive, Extract to unpack, or Test to verify. F1 opens Help."
+msgstr ""
+
+#. IDS_COMBINE_SELECT_ONE_FILE
+#: port/core/models/extract_plan_zpfm.cpp:1227 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:266
+msgctxt "7zpfm"
+msgid "Select only first part of split file"
+msgstr ""
+
+#: port/specs/menu_layout.inc:48
+msgctxt "7zpfm"
+msgid "Select..."
+msgstr ""
+
+#: port/core/models/display_text_zpfm.cpp:191 port/core/models/tree_zpfm.cpp:743
+msgctxt "7zpfm"
+msgid "Selected items in collapsed folders: {0}"
+msgstr ""
+
+#: port/backends/gtk/menu_bar.cpp:1143 port/backends/gtk/menu_bar.cpp:1177 port/backends/qt/menu_bar.cpp:753 port/backends/qt/menu_bar.cpp:778 port/backends/qt/menu_bar.cpp:785
+msgctxt "7zpfm"
+msgid "Selection"
+msgstr ""
+
+#: port/core/models/cli_zpfm.cpp:336
+msgctxt "7zpfm"
+msgid "Selection is not an existing local path: %1"
+msgstr ""
+
+#: port/backends/gtk/menu_bar.cpp:1144 port/backends/gtk/menu_bar.cpp:1177 port/backends/qt/folder_selection.cpp:131 port/backends/qt/folder_selection.cpp:155
+msgctxt "7zpfm"
+msgid "Selection mask refused: %1"
+msgstr ""
+
+#: port/backends/gtk/extract_dialog.cpp:185
+msgctxt "7zpfm"
+msgid "Separate destination folder name"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:547
+msgctxt "7zpfm"
+msgid "Set Comment Error"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:1058
+msgctxt "7zpfm"
+msgid "Set archive time to latest file time"
+msgstr ""
+
+#: port/specs/options_layout.inc:34
+msgctxt "7zpfm"
+msgid "Settings"
+msgstr ""
+
+#: port/core/models/settings_zpfm.cpp:330
+msgctxt "7zpfm"
+msgid "Settings cannot be saved: %1"
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:224 port/backends/qt/options_dialog.cpp:175
+msgctxt "7zpfm"
+msgid "Settings capability unavailable."
+msgstr ""
+
+#: port/core/models/settings_zpfm.cpp:311
+msgctxt "7zpfm"
+msgid "Settings that could not be read are ignored, and removed when settings are saved."
+msgstr ""
+
+#. IDS_PROP_SHORT_COMMENT
+#: port/core/models/properties_zpfm.cpp:123 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:86
+msgctxt "7zpfm"
+msgid "Short Comment"
+msgstr ""
+
+#. IDS_PROP_SHORT_NAME
+#: port/core/models/properties_zpfm.cpp:91 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:54
+msgctxt "7zpfm"
+msgid "Short Name"
+msgstr ""
+
+#: port/specs/options_layout.inc:35
+msgctxt "7zpfm"
+msgid "Show \"..\" item"
+msgstr ""
+
+#: port/specs/menu_layout.inc:76
+msgctxt "7zpfm"
+msgid "Show Buttons Text"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:406 port/backends/gtk/extract_dialog.cpp:233
+msgctxt "7zpfm"
+msgid "Show Password"
+msgstr ""
+
+#: port/specs/options_layout.inc:38
+msgctxt "7zpfm"
+msgid "Show grid lines"
+msgstr ""
+
+#: port/specs/options_layout.inc:36
+msgctxt "7zpfm"
+msgid "Show real file icons"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:537
+msgctxt "7zpfm"
+msgid "Show this next time"
+msgstr ""
+
+#: port/specs/options_layout.inc:39
+msgctxt "7zpfm"
+msgid "Single-click to open an item"
+msgstr ""
+
+#. IDS_PROP_SIZE
+#: port/backends/gtk/benchmark_dialog.cpp:72 port/backends/qt/benchmark_dialog.cpp:69 port/backends/qt/column_spec.cpp:29 port/backends/qt/column_spec.cpp:40 port/backends/qt/column_spec.cpp:56 port/backends/qt/column_spec.cpp:80 port/core/models/display_zpfm.cpp:1598 port/core/models/properties_zpfm.cpp:48 port/core/ops/checksum_zpfm.cpp:581 port/core/ops/checksum_zpfm.cpp:984 port/core/ops/scratch_zpfm.cpp:1061 port/core/ops/scratch_zpfm.cpp:1069 port/core/ops/scratch_zpfm.cpp:1332 port/specs/menu_layout.inc:63 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:11
+msgctxt "7zpfm"
+msgid "Size"
+msgstr ""
+
+#: port/backends/gtk/mutation.cpp:245 port/backends/qt/mutation.cpp:43
+msgctxt "7zpfm"
+msgid "Skip"
+msgstr ""
+
+#. IDS_EXTRACT_OVERWRITE_SKIP_EXISTING
+#: vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:31
+msgctxt "7zpfm"
+msgid "Skip existing files"
+msgstr ""
+
+#. IDS_PROGRESS_SKIPPING
+#: port/core/models/operation_text_zpfm.cpp:460 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:20
+msgctxt "7zpfm"
+msgid "Skipping"
+msgstr ""
+
+#: port/backends/qt/folder_view.cpp:44
+msgctxt "7zpfm"
+msgid "Small Icons"
+msgstr ""
+
+#. IDS_COMPRESS_SOLID
+#. IDS_PROP_SOLID
+#: port/core/models/compress_zpfm.cpp:1000 port/core/models/properties_zpfm.cpp:54 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:17 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:222
+msgctxt "7zpfm"
+msgid "Solid"
+msgstr ""
+
+#: port/backends/qt/menu_bar.cpp:741
+msgctxt "7zpfm"
+msgid "Sort"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:205
+msgctxt "7zpfm"
+msgid "Source changed or Cut was already consumed. Select the source again."
+msgstr ""
+
+#: port/core/os/linux_trash_zpfm.cpp:232
+msgctxt "7zpfm"
+msgid "Source overlaps Trash"
+msgstr ""
+
+#: port/core/os/linux_trash_zpfm.cpp:240 port/core/os/linux_trash_zpfm.cpp:244 port/core/os/linux_trash_zpfm.cpp:267
+msgctxt "7zpfm"
+msgid "Source overlaps mount Trash"
+msgstr ""
+
+#: port/backends/gtk/panel.cpp:141 port/backends/qt/native_display.h:37
+msgctxt "7zpfm"
+msgid "Space unavailable"
+msgstr ""
+
+#. IDS_SPLIT_CONFIRM
+#: port/core/models/compress_zpfm.cpp:2117 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:224
+msgctxt "7zpfm"
+msgid "Specified volume size: {0} bytes.\nAre you sure you want to split archive into such volumes?"
+msgstr ""
+
+#: port/specs/options_layout.inc:22
+msgctxt "7zpfm"
+msgid "Specified:"
+msgstr ""
+
+#. IDS_EXTRACT_SET_FOLDER
+#: port/backends/gtk/extract_dialog.cpp:394 port/backends/qt/extract_dialog.cpp:76 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:22
+msgctxt "7zpfm"
+msgid "Specify a location for extracted files."
+msgstr ""
+
+#: port/backends/gtk/transfer.cpp:125 port/backends/qt/file_parts.cpp:68 port/backends/qt/link_dialog.cpp:72 port/backends/qt/transfer.cpp:146
+msgctxt "7zpfm"
+msgid "Specify a location for output folder"
+msgstr ""
+
+#. IDS_FOLDERS_SET_WORK_PATH_TITLE
+#: port/backends/gtk/options_dialog.cpp:849 port/backends/qt/options_dialog.cpp:507 vendor/7zip/CPP/7zip/UI/FileManager/FoldersPage.rc:22
+msgctxt "7zpfm"
+msgid "Specify a location for temporary archive files."
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:72 port/backends/qt/benchmark_dialog.cpp:69
+msgctxt "7zpfm"
+msgid "Speed"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:20 port/backends/qt/progress_dialog.cpp:40
+msgctxt "7zpfm"
+msgid "Speed:"
+msgstr ""
+
+#. IDS_PROP_SPLIT_AFTER
+#: port/core/models/properties_zpfm.cpp:58 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:21
+msgctxt "7zpfm"
+msgid "Split After"
+msgstr ""
+
+#. IDS_PROP_SPLIT_BEFORE
+#: port/core/models/properties_zpfm.cpp:57 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:20
+msgctxt "7zpfm"
+msgid "Split Before"
+msgstr ""
+
+#: port/core/ops/file_parts_zpfm.cpp:536
+msgctxt "7zpfm"
+msgid "Split File"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:322
+msgctxt "7zpfm"
+msgid "Split to &volumes, bytes:"
+msgstr ""
+
+#: port/backends/gtk/file_parts.cpp:70 port/backends/qt/file_parts.cpp:74
+msgctxt "7zpfm"
+msgid "Split to volumes,  bytes:"
+msgstr ""
+
+#: port/backends/gtk/file_parts.cpp:50 port/backends/qt/file_parts.cpp:55
+msgctxt "7zpfm"
+msgid "Split to:"
+msgstr ""
+
+#. IDS_SPLITTING
+#: port/core/models/operation_text_zpfm.cpp:301 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:258
+msgctxt "7zpfm"
+msgid "Splitting..."
+msgstr ""
+
+#: port/backends/qt/menu_bar.cpp:346
+msgctxt "7zpfm"
+msgid "Standard"
+msgstr ""
+
+#: port/specs/menu_layout.inc:73
+msgctxt "7zpfm"
+msgid "Standard Toolbar"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:1334
+msgctxt "7zpfm"
+msgid "State"
+msgstr ""
+
+#: port/core/ops/benchmark_zpfm.cpp:499
+msgctxt "7zpfm"
+msgid "Stop ..."
+msgstr ""
+
+#: port/core/ops/benchmark_zpfm.cpp:499
+msgctxt "7zpfm"
+msgid "Stop for restart ..."
+msgstr ""
+
+#. IDS_METHOD_STORE
+#: vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:206
+msgctxt "7zpfm"
+msgid "Store"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:994
+msgctxt "7zpfm"
+msgid "Store alternate data streams"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:1055
+msgctxt "7zpfm"
+msgid "Store creation time"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:997
+msgctxt "7zpfm"
+msgid "Store file security"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:993
+msgctxt "7zpfm"
+msgid "Store hard links"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:1056
+msgctxt "7zpfm"
+msgid "Store last access time"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:1054
+msgctxt "7zpfm"
+msgid "Store modification time"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:992
+msgctxt "7zpfm"
+msgid "Store symbolic links"
+msgstr ""
+
+#: port/core/models/help_zpfm.cpp:36
+msgctxt "7zpfm"
+msgid "Store symbolic links (tar and wim) stores each link as a link. Otherwise a link is stored as what it leads to; one that leads nowhere, or back into a folder it is in, is left out and listed. Store hard links (tar and wim) stores a file with several names once.\n\nA time is set with its box (:); otherwise the format's default applies. The precision applies to the times the format stores. Set archive time to latest file time gives the archive the newest time of its items.\n\nThe choices are remembered for each format, the links and the access time for every format. Alternate data streams and file security are unavailable, and on macOS so is keeping access times while files are read."
+msgstr ""
+
+#. IDS_PROP_STREAM_ID
+#: port/core/models/properties_zpfm.cpp:133 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:96
+msgctxt "7zpfm"
+msgid "Stream ID"
+msgstr ""
+
+#. IDS_PROP_NUM_STREAMS
+#: port/core/models/properties_zpfm.cpp:115 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:78
+msgctxt "7zpfm"
+msgid "Streams"
+msgstr ""
+
+#. IDS_PROP_SUBTYPE
+#: port/core/models/properties_zpfm.cpp:122 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:85
+msgctxt "7zpfm"
+msgid "SubType"
+msgstr ""
+
+#. IDS_PROP_SYM_LINK
+#: port/backends/gtk/mutation.cpp:610 port/backends/qt/column_spec.cpp:66 port/backends/qt/link_dialog.cpp:91 port/core/models/properties_zpfm.cpp:95 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:58
+msgctxt "7zpfm"
+msgid "Symbolic Link"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:86
+msgctxt "7zpfm"
+msgid "Symbolic link skipped"
+msgstr ""
+
+#. IDS_COMPRESS_UPDATE_MODE_SYNC
+#: port/backends/gtk/compress_dialog.cpp:370 port/core/models/compress_zpfm.cpp:2057 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:216
+msgctxt "7zpfm"
+msgid "Synchronize files"
+msgstr ""
+
+#. IDS_SYSTEM
+#: port/specs/options_layout.inc:7 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:248
+msgctxt "7zpfm"
+msgid "System"
+msgstr ""
+
+#: port/specs/options_layout.inc:20
+msgctxt "7zpfm"
+msgid "System temp folder"
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:317 port/backends/qt/options_dialog.cpp:231
+msgctxt "7zpfm"
+msgid "System-wide associations require administrator configuration; only current-user registration is offered."
+msgstr ""
+
+#. IDS_PROP_TAIL_SIZE
+#: port/core/models/properties_zpfm.cpp:128 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:91
+msgctxt "7zpfm"
+msgid "Tail Size"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:532 port/backends/qt/progress_dialog.cpp:456
+msgctxt "7zpfm"
+msgid "Taskbar progress unavailable: no session bus. In-window progress remains available."
+msgstr ""
+
+#. IDS_TEST
+#: port/core/models/commands_zpfm.cpp:413 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:252
+msgctxt "7zpfm"
+msgid "Test"
+msgstr ""
+
+#. IDS_CONTEXT_TEST
+#: port/core/models/commands_zpfm.cpp:546 port/core/models/commands_zpfm.cpp:615 port/core/models/commands_zpfm.cpp:678 port/core/models/commands_zpfm.cpp:699 vendor/7zip/CPP/7zip/UI/Explorer/resource2.rc:10
+msgctxt "7zpfm"
+msgid "Test archive"
+msgstr ""
+
+#. IDS_PROGRESS_TESTING
+#: port/core/models/operation_text_zpfm.cpp:283 port/core/models/operation_text_zpfm.cpp:458 port/core/models/progress_zpfm.cpp:524 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:7
+msgctxt "7zpfm"
+msgid "Testing"
+msgstr ""
+
+#: port/core/models/text.hpp:97
+msgctxt "7zpfm"
+msgid "Text file busy"
+msgstr ""
+
+#. IDS_IS_OPEN_WITH_OFFSET
+#: port/core/models/properties_zpfm.cpp:556 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:16
+msgctxt "7zpfm"
+msgid "The archive is open with offset"
+msgstr ""
+
+#: port/core/ops/archive_run_zpfm.cpp:539
+msgctxt "7zpfm"
+msgid "The archive to update is not a regular file"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:112
+msgctxt "7zpfm"
+msgid "The archive was saved, but the source was not deleted"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:114
+msgctxt "7zpfm"
+msgid "The archive was saved, but the source was not deleted: %1"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:176
+msgctxt "7zpfm"
+msgid "The changes could not be kept: %1"
+msgstr ""
+
+#: port/core/ops/checksum_zpfm.cpp:358
+msgctxt "7zpfm"
+msgid "The checksum file cannot be one of the selected inputs."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:583
+msgctxt "7zpfm"
+msgid "The clipboard holds no files."
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:557
+msgctxt "7zpfm"
+msgid "The copy was kept: %1"
+msgstr ""
+
+#: port/core/models/link_zpfm.cpp:149
+msgctxt "7zpfm"
+msgid "The destination already exists. Choose a new link name; nothing was replaced."
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:552
+msgctxt "7zpfm"
+msgid "The external application modified an extracted file. Diff does not write changes back to archives. Keep Recovery preserves your changes. Discard Changes removes the extracted copies.\n\n%1"
+msgstr ""
+
+#: port/core/ops/archive_run_zpfm.cpp:523 port/core/ops/archive_run_zpfm.cpp:545
+msgctxt "7zpfm"
+msgid "The file already exists"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:79
+msgctxt "7zpfm"
+msgid "The file changed after it was checked, so it was kept"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:77
+msgctxt "7zpfm"
+msgid "The file changed while it was read; close it in the other program and try again"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:75
+msgctxt "7zpfm"
+msgid "The file is no longer a regular file"
+msgstr ""
+
+#. IDS_IS_OPEN_AS_TYPE
+#: port/core/models/properties_zpfm.cpp:559 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:15
+msgctxt "7zpfm"
+msgid "The file is open as {0} archive"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:524 port/core/ops/archive_run_zpfm.cpp:553 port/core/upstream/WorkDir_zpfm.cpp:234
+msgctxt "7zpfm"
+msgid "The file is read-only"
+msgstr ""
+
+#: port/core/models/launch_zpfm.cpp:303
+msgctxt "7zpfm"
+msgid "The file looks like a virus (the file name contains hidden control or direction characters)."
+msgstr ""
+
+#. IDS_VIRUS
+#: port/core/models/launch_zpfm.cpp:302 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:198
+msgctxt "7zpfm"
+msgid "The file looks like a virus (the file name contains long spaces in name)."
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:79
+msgctxt "7zpfm"
+msgid "The folder belongs to another user"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:83 port/core/ops/scratch_zpfm.cpp:87
+msgctxt "7zpfm"
+msgid "The folder changed while it was in use"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:91
+msgctxt "7zpfm"
+msgid "The folder holds data 7zpfm did not make"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:85 port/core/ops/transfer_zpfm.cpp:1571
+msgctxt "7zpfm"
+msgid "The folder is a mount point"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:549 port/core/ops/abi_zpfm.cpp:235 port/core/ops/scratch_zpfm.cpp:77 port/core/os/linux_trash_zpfm.cpp:193
+msgctxt "7zpfm"
+msgid "The folder is a symbolic link"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:89
+msgctxt "7zpfm"
+msgid "The folder is in use by a running 7zpfm"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:83
+msgctxt "7zpfm"
+msgid "The folder is on another device"
+msgstr ""
+
+#: port/core/models/commands_zpfm.cpp:984
+msgctxt "7zpfm"
+msgid "The folder or the selection changed. Open the context menu again."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:552
+msgctxt "7zpfm"
+msgid "The folder's descript.ion file cannot be read as comments; it is left as it is."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:554
+msgctxt "7zpfm"
+msgid "The folder's descript.ion file cannot hold a comment for this name."
+msgstr ""
+
+#: port/backends/gtk/message.cpp:62
+msgctxt "7zpfm"
+msgid "The item chosen has no local path."
+msgstr ""
+
+#: port/backends/linux/folder_watch.h:279
+msgctxt "7zpfm"
+msgid "The limit on inotify watches (fs.inotify.max_user_watches) was reached"
+msgstr ""
+
+#: port/backends/linux/folder_watch.h:276
+msgctxt "7zpfm"
+msgid "The limit on open files or inotify instances (fs.inotify.max_user_instances) was reached"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:239
+msgctxt "7zpfm"
+msgid "The link leads back into a folder that holds it"
+msgstr ""
+
+#. IDS_MESSAGE_UNSUPPORTED_OPERATION_FOR_LONG_PATH_FOLDER
+#: port/core/ops/abi_zpfm.cpp:234 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:199
+msgctxt "7zpfm"
+msgid "The operation cannot be called from a folder that has a long path."
+msgstr ""
+
+#. IDS_MEM_REQUIRES_BIG_MEM
+#: port/core/models/compress_zpfm.cpp:2104 port/core/models/progress_zpfm.cpp:511 port/core/ops/benchmark_zpfm.cpp:399 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:21
+msgctxt "7zpfm"
+msgid "The operation requires big amount of memory (RAM)."
+msgstr ""
+
+#. IDS_MEM_OPERATION_BLOCKED
+#: port/core/models/compress_zpfm.cpp:2103 port/core/ops/benchmark_zpfm.cpp:398 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:229
+msgctxt "7zpfm"
+msgid "The operation was blocked by 7-Zip."
+msgstr ""
+
+#: port/core/models/compress_zpfm.cpp:2066 port/core/models/operation_text_zpfm.cpp:162
+msgctxt "7zpfm"
+msgid "The password contains a NUL character."
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:532
+msgctxt "7zpfm"
+msgid "The program closed at once, so 7zpfm cannot tell when you have finished with the file."
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:652
+msgctxt "7zpfm"
+msgid "The program that opens files could not open %1"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:508
+msgctxt "7zpfm"
+msgid "The selected archive handler is read-only."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:510
+msgctxt "7zpfm"
+msgid "The selected archive view cannot be updated by member name."
+msgstr ""
+
+#: port/core/models/settings_zpfm.cpp:317
+msgctxt "7zpfm"
+msgid "The settings file cannot be read: %1"
+msgstr ""
+
+#: port/core/models/settings_zpfm.cpp:312
+msgctxt "7zpfm"
+msgid "The settings file is corrupted: %1"
+msgstr ""
+
+#: port/core/models/settings_zpfm.cpp:314
+msgctxt "7zpfm"
+msgid "The settings file is from another version of 7zpfm: %1"
+msgstr ""
+
+#. IDS_MEM_ERROR
+#: port/core/models/compress_zpfm.cpp:2107 port/core/models/progress_zpfm.cpp:510 port/core/ops/benchmark_zpfm.cpp:408 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:7
+msgctxt "7zpfm"
+msgid "The system cannot allocate the required amount of memory"
+msgstr ""
+
+#. IDS_ERROR_LONG_PATH_TO_RECYCLE
+#: vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:225
+msgctxt "7zpfm"
+msgid "The system cannot move a file with long path to the Recycle Bin"
+msgstr ""
+
+#: port/backends/gtk/extract_dialog.cpp:352 port/backends/gtk/file_parts.cpp:238 port/backends/gtk/panel.cpp:1004 port/backends/gtk/transfer.cpp:380 port/backends/qt/engine_text.h:37 port/core/ops/abi_zpfm.cpp:238
+msgctxt "7zpfm"
+msgid "The text contains a NUL character."
+msgstr ""
+
+#. IDS_MESSAGE_NO_ERRORS
+#: port/core/ops/checksum_zpfm.cpp:590 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:5
+msgctxt "7zpfm"
+msgid "There are no errors"
+msgstr ""
+
+#. IDS_EXTRACT_MSG_DATA_AFTER_END
+#: port/core/models/operation_text_zpfm.cpp:45 port/core/models/operation_text_zpfm.cpp:84 port/core/models/properties_zpfm.cpp:175 port/core/ops/abi_zpfm.cpp:231 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:49
+msgctxt "7zpfm"
+msgid "There are some data after the end of the payload data"
+msgstr ""
+
+#: port/core/ops/transfer_zpfm.cpp:745
+msgctxt "7zpfm"
+msgid "There are unclosed input files:"
+msgstr ""
+
+#: port/core/ops/archive_run_zpfm.cpp:531
+msgctxt "7zpfm"
+msgid "There is a folder with the name of archive"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:522 port/core/ops/archive_run_zpfm.cpp:191
+msgctxt "7zpfm"
+msgid "There is some data block after the end of the archive"
+msgstr ""
+
+#: port/core/ops/extract_run_zpfm.cpp:329
+msgctxt "7zpfm"
+msgid "This archive stores original locations for its files. Extracting it with Absolute pathnames writes outside the folder you chose."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:517
+msgctxt "7zpfm"
+msgid "This archive type holds a single item: items cannot be added, deleted or made in it."
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:203
+msgctxt "7zpfm"
+msgid "This archive view has no retained operation identity."
+msgstr ""
+
+#: port/core/models/help_zpfm.cpp:24
+msgctxt "7zpfm"
+msgid "This built-in guide works offline. Help leaves your files and settings unchanged."
+msgstr ""
+
+#: port/backends/gtk/menu_bar.cpp:2392
+msgctxt "7zpfm"
+msgid "This operation is unavailable for the selected items."
+msgstr ""
+
+#: port/backends/gtk/panel.cpp:3761 port/backends/qt/folder_modes.cpp:44 port/backends/qt/folder_modes.cpp:86 port/backends/qt/folder_navigation.cpp:485
+msgctxt "7zpfm"
+msgid "This panel is already opening a folder."
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:1009 port/specs/menu_layout.inc:69
+msgctxt "7zpfm"
+msgid "Time"
+msgstr ""
+
+#: port/backends/qt/menu_bar.cpp:158
+msgctxt "7zpfm"
+msgid "Time format"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:1038
+msgctxt "7zpfm"
+msgid "Timestamp precision:"
+msgstr ""
+
+#: port/core/models/settings_zpfm.cpp:347
+msgctxt "7zpfm"
+msgid "To replace the settings file, use --reset-settings all."
+msgstr ""
+
+#. IDS_TOO_MANY_ITEMS
+#: port/core/ops/external_zpfm.cpp:576 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:202
+msgctxt "7zpfm"
+msgid "Too many items"
+msgstr ""
+
+#: port/core/models/text.hpp:104 port/core/ops/abi_zpfm.cpp:232
+msgctxt "7zpfm"
+msgid "Too many levels of symbolic links"
+msgstr ""
+
+#: port/core/models/text.hpp:101
+msgctxt "7zpfm"
+msgid "Too many links"
+msgstr ""
+
+#: port/core/models/text.hpp:96 port/core/ops/abi_zpfm.cpp:226
+msgctxt "7zpfm"
+msgid "Too many open files"
+msgstr ""
+
+#: port/specs/menu_layout.inc:71
+msgctxt "7zpfm"
+msgid "Toolbars"
+msgstr ""
+
+#: port/core/models/help_zpfm.cpp:22
+msgctxt "7zpfm"
+msgid "Tools > Delete Temporary Files lists 7zpfm's temporary files by session. Delete removes the chosen items of sessions that have ended, mail attachments and recovery files after a second confirmation. Close external documents before deleting. Compress and email opens a compose window with an attachment; it never sends automatically."
+msgstr ""
+
+#: port/core/models/help_zpfm.cpp:20
+msgctxt "7zpfm"
+msgid "Tools > Options configures panel behavior, working folders and viewer/editor commands. Apply saves without closing; Cancel does not undo earlier Apply. Unavailable platform features are disabled with explanations. Extract, Add to Archive and Benchmark provide their own Help."
+msgstr ""
+
+#. IDS_PROP_TOTAL_PHY_SIZE
+#: port/core/models/properties_zpfm.cpp:120 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:83
+msgctxt "7zpfm"
+msgid "Total Physical Size"
+msgstr ""
+
+#: port/backends/gtk/benchmark_dialog.cpp:115 port/backends/qt/benchmark_dialog.cpp:101
+msgctxt "7zpfm"
+msgid "Total Rating"
+msgstr ""
+
+#. IDS_PROP_TOTAL_SIZE
+#: port/core/models/properties_zpfm.cpp:97 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:60
+msgctxt "7zpfm"
+msgid "Total Size"
+msgstr ""
+
+#: port/backends/gtk/progress_window.cpp:20 port/backends/qt/progress_dialog.cpp:39
+msgctxt "7zpfm"
+msgid "Total size:"
+msgstr ""
+
+#: port/core/os/linux_trash_zpfm.cpp:284
+msgctxt "7zpfm"
+msgid "Trash is on another filesystem"
+msgstr ""
+
+#: port/backends/gtk/panel.cpp:3657 port/backends/gtk/panel.cpp:3663 port/backends/gtk/panel.cpp:3702 port/backends/gtk/panel.cpp:3928 port/backends/qt/folder_navigation.cpp:716 port/backends/qt/folder_view.cpp:45 port/backends/qt/folder_view.cpp:460 port/backends/qt/folder_view.cpp:876 port/backends/qt/folder_view.cpp:902 port/backends/qt/folder_view.cpp:916
+msgctxt "7zpfm"
+msgid "Tree View"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:166
+msgctxt "7zpfm"
+msgid "Try Again"
+msgstr ""
+
+#: port/core/models/transfer_target_zpfm.cpp:551
+msgctxt "7zpfm"
+msgid "Two sources have the same destination name. Transfer separately."
+msgstr ""
+
+#. IDS_PROP_FILE_TYPE
+#: port/backends/gtk/options_dialog.cpp:357 port/backends/qt/options_dialog.cpp:241 port/core/models/compress_zpfm.cpp:1434 port/core/models/properties_zpfm.cpp:61 port/specs/menu_layout.inc:61 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:24
+msgctxt "7zpfm"
+msgid "Type"
+msgstr ""
+
+#. IDS_METHOD_ULTRA
+#: vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:211
+msgctxt "7zpfm"
+msgid "Ultra"
+msgstr ""
+
+#: port/core/models/display_text_zpfm.cpp:176
+msgctxt "7zpfm"
+msgid "Unavailable"
+msgstr ""
+
+#. IDS_EXTRACT_MSG_UNAVAILABLE_DATA
+#: port/core/models/operation_text_zpfm.cpp:41 port/core/ops/abi_zpfm.cpp:229 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:47
+msgctxt "7zpfm"
+msgid "Unavailable data"
+msgstr ""
+
+#: port/core/models/places_zpfm.cpp:339
+msgctxt "7zpfm"
+msgid "Unavailable saved location"
+msgstr ""
+
+#. IDS_OPEN_MSG_UNAVAILABLE_START
+#: port/core/models/properties_zpfm.cpp:172 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:54
+msgctxt "7zpfm"
+msgid "Unavailable start of archive"
+msgstr ""
+
+#: port/backends/gtk/options_dialog.cpp:716 port/backends/qt/options_dialog.cpp:520
+msgctxt "7zpfm"
+msgid "Unchecked: permanently delete after confirmation. Shift+Delete always requests permanent deletion. Trash failures never fall back to permanent deletion."
+msgstr ""
+
+#. IDS_OPEN_MSG_UNCONFIRMED_START
+#: port/core/models/properties_zpfm.cpp:173 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:55
+msgctxt "7zpfm"
+msgid "Unconfirmed start of archive"
+msgstr ""
+
+#. IDS_EXTRACT_MSG_UEXPECTED_END
+#: port/core/models/operation_text_zpfm.cpp:43 port/core/models/properties_zpfm.cpp:174 port/core/ops/abi_zpfm.cpp:221 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:48
+msgctxt "7zpfm"
+msgid "Unexpected end of data"
+msgstr ""
+
+#: port/core/ops/folder_zpfm.cpp:617
+msgctxt "7zpfm"
+msgid "Unknown"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:732
+msgctxt "7zpfm"
+msgid "Unknown data"
+msgstr ""
+
+#: port/core/models/cli_zpfm.cpp:329
+msgctxt "7zpfm"
+msgid "Unknown desktop operation."
+msgstr ""
+
+#: port/backends/gtk/main.cpp:88 port/backends/gtk/message.cpp:436 port/backends/qt/main.cpp:145 port/backends/qt/main.cpp:243
+msgctxt "7zpfm"
+msgid "Unknown error"
+msgstr ""
+
+#. IDS_PROP_UNPACK_SIZE
+#: port/core/models/properties_zpfm.cpp:119 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:82
+msgctxt "7zpfm"
+msgid "Unpack Size"
+msgstr ""
+
+#: port/core/ops/scratch_zpfm.cpp:730
+msgctxt "7zpfm"
+msgid "Unsafe"
+msgstr ""
+
+#: port/backends/gtk/launch.cpp:1092
+msgctxt "7zpfm"
+msgid "Unsafe Diff input name."
+msgstr ""
+
+#: port/backends/gtk/launch.cpp:1140 port/backends/gtk/launch.cpp:636 port/backends/gtk/launch.cpp:647
+msgctxt "7zpfm"
+msgid "Unsafe external file name."
+msgstr ""
+
+#: port/specs/menu_layout.inc:64
+msgctxt "7zpfm"
+msgid "Unsorted"
+msgstr ""
+
+#: port/core/os/linux_desktop_zpfm.cpp:770
+msgctxt "7zpfm"
+msgid "Unsupported archive MIME type: %1"
+msgstr ""
+
+#. IDS_UNSUPPORTED_ARCHIVE_TYPE
+#: vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:12
+msgctxt "7zpfm"
+msgid "Unsupported archive type"
+msgstr ""
+
+#. IDS_EXTRACT_MSG_UNSUPPORTED_METHOD
+#: port/core/models/operation_text_zpfm.cpp:35 port/core/models/properties_zpfm.cpp:176 port/core/ops/abi_zpfm.cpp:220 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:44
+msgctxt "7zpfm"
+msgid "Unsupported compression method"
+msgstr ""
+
+#. IDS_EXTRACT_MESSAGE_UNSUPPORTED_METHOD
+#: vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:35
+msgctxt "7zpfm"
+msgid "Unsupported compression method for '{0}'."
+msgstr ""
+
+#. IDS_OPEN_MSG_UNSUPPORTED_FEATURE
+#: port/core/models/properties_zpfm.cpp:177 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:58
+msgctxt "7zpfm"
+msgid "Unsupported feature"
+msgstr ""
+
+#: port/core/models/settings_zpfm.cpp:319
+msgctxt "7zpfm"
+msgid "Until it can be read, default settings are used and changes are not saved."
+msgstr ""
+
+#: port/backends/gtk/panel.cpp:826 port/backends/gtk/panel.cpp:828 port/backends/qt/panel.cpp:105 port/backends/qt/panel.cpp:107 port/specs/menu_layout.inc:79
+msgctxt "7zpfm"
+msgid "Up One Level"
+msgstr ""
+
+#. IDS_COMPRESS_UPDATE_MODE_UPDATE
+#: port/backends/gtk/compress_dialog.cpp:369 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:214
+msgctxt "7zpfm"
+msgid "Update and add files"
+msgstr ""
+
+#: port/core/ops/external_zpfm.cpp:570
+msgctxt "7zpfm"
+msgid "Update archive"
+msgstr ""
+
+#. IDS_UPDATE_NOT_SUPPORTED
+#: vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:9
+msgctxt "7zpfm"
+msgid "Update operations are not supported for this archive."
+msgstr ""
+
+#. IDS_PROGRESS_UPDATE
+#: port/core/models/operation_text_zpfm.cpp:466 vendor/7zip/CPP/7zip/UI/GUI/resource3.rc:8
+msgctxt "7zpfm"
+msgid "Updating"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:520 port/core/ops/archive_run_zpfm.cpp:189 port/core/ops/archive_run_zpfm.cpp:516
+msgctxt "7zpfm"
+msgid "Updating for multivolume archives is not implemented"
+msgstr ""
+
+#: port/specs/options_layout.inc:24
+msgctxt "7zpfm"
+msgid "Use for removable drives only"
+msgstr ""
+
+#: port/specs/options_layout.inc:42
+msgctxt "7zpfm"
+msgid "Use large memory pages"
+msgstr ""
+
+#. IDS_PASSWORD_USE_ASCII
+#: port/core/models/compress_zpfm.cpp:2070 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:203
+msgctxt "7zpfm"
+msgid "Use only English letters, numbers and special characters (!, #, $, ...) for password."
+msgstr ""
+
+#. IDS_PROP_USER
+#: port/backends/qt/column_spec.cpp:62 port/core/models/properties_zpfm.cpp:66 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:29
+msgctxt "7zpfm"
+msgid "User"
+msgstr ""
+
+#. IDS_PROP_USER_ID
+#: port/backends/qt/column_spec.cpp:64 port/core/models/properties_zpfm.cpp:140 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:103
+msgctxt "7zpfm"
+msgid "User ID"
+msgstr ""
+
+#. IDS_PROP_VERSION
+#: port/core/models/properties_zpfm.cpp:74 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:37
+msgctxt "7zpfm"
+msgid "Version"
+msgstr ""
+
+#: port/specs/options_layout.inc:28
+msgctxt "7zpfm"
+msgid "View:"
+msgstr ""
+
+#. IDS_PROP_VA
+#: port/core/models/properties_zpfm.cpp:89 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:52
+msgctxt "7zpfm"
+msgid "Virtual Address"
+msgstr ""
+
+#. IDS_PROP_VIRTUAL_SIZE
+#: port/core/models/properties_zpfm.cpp:118 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:81
+msgctxt "7zpfm"
+msgid "Virtual Size"
+msgstr ""
+
+#. IDS_PROP_VOLUME
+#: port/core/models/properties_zpfm.cpp:75 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:38
+msgctxt "7zpfm"
+msgid "Volume"
+msgstr ""
+
+#. IDS_PROP_VOLUME_INDEX
+#: port/core/models/properties_zpfm.cpp:121 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:84
+msgctxt "7zpfm"
+msgid "Volume Index"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:118
+msgctxt "7zpfm"
+msgid "Volume kept after an incomplete compression"
+msgstr ""
+
+#. IDS_SPLIT_VOL_MUST_BE_SMALLER
+#: port/core/ops/file_parts_zpfm.cpp:474 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:261
+msgctxt "7zpfm"
+msgid "Volume size must be smaller than size of original file"
+msgstr ""
+
+#. IDS_PROP_NUM_VOLUMES
+#: port/core/models/operation_text_zpfm.cpp:201 port/core/models/places_zpfm.cpp:339 port/core/models/properties_zpfm.cpp:80 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:43
+msgctxt "7zpfm"
+msgid "Volumes"
+msgstr ""
+
+#. IDS_PROP_WARNING
+#: port/core/models/properties_zpfm.cpp:114 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:77
+msgctxt "7zpfm"
+msgid "Warning"
+msgstr ""
+
+#. IDS_PROP_WARNING_FLAGS
+#: port/core/models/properties_zpfm.cpp:113 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:76
+msgctxt "7zpfm"
+msgid "Warnings"
+msgstr ""
+
+#: port/backends/gtk/about_dialog.cpp:46 port/backends/qt/about_dialog.cpp:86 port/backends/qt/about_dialog.cpp:92
+msgctxt "7zpfm"
+msgid "Website"
+msgstr ""
+
+#: port/core/ops/extract_run_zpfm.cpp:332
+msgctxt "7zpfm"
+msgid "Where they go:"
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:995
+msgctxt "7zpfm"
+msgid "Windows alternate data streams are unavailable on Linux."
+msgstr ""
+
+#: port/backends/gtk/extract_dialog.cpp:245
+msgctxt "7zpfm"
+msgid "Windows file security restoration is unavailable on this backend."
+msgstr ""
+
+#: port/backends/gtk/compress_dialog.cpp:998
+msgctxt "7zpfm"
+msgid "Windows security descriptors and POSIX ACL preservation are unavailable. Basic POSIX mode bits are stored where supported."
+msgstr ""
+
+#: port/specs/options_layout.inc:19
+msgctxt "7zpfm"
+msgid "Working folder"
+msgstr ""
+
+#: port/backends/gtk/replace_dialog.cpp:18 port/backends/qt/replace_dialog.cpp:9
+msgctxt "7zpfm"
+msgid "Would you like to replace the existing file"
+msgstr ""
+
+#. IDS_EXTRACT_MSG_WRONG_PSW_CLAIM
+#: port/core/models/operation_text_zpfm.cpp:51 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:52
+msgctxt "7zpfm"
+msgid "Wrong password"
+msgstr ""
+
+#. IDS_EXTRACT_MSG_WRONG_PSW_GUESS
+#: port/core/models/operation_text_zpfm.cpp:76 port/core/ops/abi_zpfm.cpp:219 port/core/ops/transfer_zpfm.cpp:319 vendor/7zip/CPP/7zip/UI/GUI/Extract.rc:41
+msgctxt "7zpfm"
+msgid "Wrong password?"
+msgstr ""
+
+#: port/specs/menu_layout.inc:24
+msgctxt "7zpfm"
+msgid "XXH64"
+msgstr ""
+
+#: port/backends/gtk/replace_dialog.cpp:21 port/backends/qt/replace_dialog.cpp:12 port/backends/qt/widget_localisation.h:62
+msgctxt "7zpfm"
+msgid "Yes to &All"
+msgstr ""
+
+#. IDS_SELECT_ONE_FILE
+#: port/core/models/extract_plan_zpfm.cpp:1226 port/core/models/operation_text_zpfm.cpp:573 vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:200
+msgctxt "7zpfm"
+msgid "You must select one file"
+msgstr ""
+
+#. IDS_SELECT_FILES
+#: port/core/models/operation_text_zpfm.cpp:579 vendor/7zip/CPP/7zip/UI/Explorer/resource2.rc:16
+msgctxt "7zpfm"
+msgid "You must select one or more files"
+msgstr ""
+
+#. IDS_PROP_ZEROS_TAIL_IS_ALLOWED
+#: port/core/models/properties_zpfm.cpp:127 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:90
+msgctxt "7zpfm"
+msgid "Zeros Tail Is Allowed"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:210
+msgctxt "7zpfm"
+msgid "aborted"
+msgstr ""
+
+#. IDS_MEM_CURRENT_MEM_LIMIT
+#: port/core/models/progress_zpfm.cpp:517 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:23
+msgctxt "7zpfm"
+msgid "allowed memory usage limit"
+msgstr ""
+
+#: port/core/ops/folder_zpfm.cpp:1678 port/core/ops/folder_zpfm.cpp:1766 port/core/ops/folder_zpfm.cpp:1794 port/core/ops/folder_zpfm.cpp:1841 port/core/ops/folder_zpfm.cpp:1896
+msgctxt "7zpfm"
+msgid "cannot enumerate directory: %1"
+msgstr ""
+
+#: port/core/ops/folder_zpfm.cpp:1723
+msgctxt "7zpfm"
+msgid "cannot enumerate mounted volumes"
+msgstr ""
+
+#: port/core/ops/operation_mutation_zpfm.cpp:692 port/core/upstream/WorkDir_zpfm.cpp:219
+msgctxt "7zpfm"
+msgid "cannot move the file"
+msgstr ""
+
+#: port/backends/gtk/main.cpp:327
+msgctxt "7zpfm"
+msgid "cannot open display"
+msgstr ""
+
+#: port/core/upstream/WorkDir_zpfm.cpp:171 port/core/upstream/WorkDir_zpfm.cpp:64
+msgctxt "7zpfm"
+msgid "cannot open file"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:224
+msgctxt "7zpfm"
+msgid "changed during the operation"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:212
+msgctxt "7zpfm"
+msgid "data error"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:211
+msgctxt "7zpfm"
+msgid "data integrity check failed"
+msgstr ""
+
+#: port/core/models/properties_zpfm.cpp:342
+msgctxt "7zpfm"
+msgid "data:%1"
+msgstr ""
+
+#: port/core/models/cli_zpfm.cpp:202
+msgctxt "7zpfm"
+msgid "desktop action requires -- followed by local paths"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:216
+msgctxt "7zpfm"
+msgid "destination already exists"
+msgstr ""
+
+#: port/core/os/linux_process_zpfm.cpp:288
+msgctxt "7zpfm"
+msgid "ended by signal %1"
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:202
+msgctxt "7zpfm"
+msgid "engine %1, backend %2"
+msgstr ""
+
+#: port/backends/gtk/main.cpp:61 port/backends/qt/main.cpp:88
+msgctxt "7zpfm"
+msgid "engine: internally linked; external engine overrides are refused"
+msgstr ""
+
+#: port/core/os/linux_process_zpfm.cpp:285
+msgctxt "7zpfm"
+msgid "exit status %1"
+msgstr ""
+
+#: port/backends/gtk/main.cpp:101 port/backends/gtk/main.cpp:78 port/backends/qt/main.cpp:191
+msgctxt "7zpfm"
+msgid "external engine overrides are not supported in release builds"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:225
+msgctxt "7zpfm"
+msgid "file name too long"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:223
+msgctxt "7zpfm"
+msgid "file too large for the destination"
+msgstr ""
+
+#. IDS_PROP_INODE
+#: port/backends/qt/column_spec.cpp:178 port/core/models/properties_zpfm.cpp:132 vendor/7zip/CPP/7zip/UI/FileManager/PropertyName.rc:95
+msgctxt "7zpfm"
+msgid "iNode"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:240
+msgctxt "7zpfm"
+msgid "internal engine error"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:56 port/core/ops/abi_zpfm.cpp:203
+msgctxt "7zpfm"
+msgid "invalid argument"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:108
+msgctxt "7zpfm"
+msgid "it is reached through a symbolic link"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:106
+msgctxt "7zpfm"
+msgid "items were left out of the archive"
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:241
+msgctxt "7zpfm"
+msgid "layout exports missing for SETTINGS capability"
+msgstr ""
+
+#. IDS_MEM_USAGE_LIMIT_SET_BY_7ZIP
+#: port/core/models/compress_zpfm.cpp:2106 port/core/ops/benchmark_zpfm.cpp:407 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:24
+msgctxt "7zpfm"
+msgid "memory usage limit set by 7-Zip"
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:277
+msgctxt "7zpfm"
+msgid "missing: %1 (engine caps 0x%2, required 0x%3)"
+msgstr ""
+
+#: port/core/models/cli_zpfm.cpp:199
+msgctxt "7zpfm"
+msgid "modes are mutually exclusive"
+msgstr ""
+
+#: port/backends/qt/folder_navigation.cpp:779
+msgctxt "7zpfm"
+msgid "navigation ok, sort state not restored: %1"
+msgstr ""
+
+#: port/backends/qt/folder_navigation.cpp:937
+msgctxt "7zpfm"
+msgid "no NAME answered for row %1"
+msgstr ""
+
+#: port/backends/qt/folder_navigation.cpp:820
+msgctxt "7zpfm"
+msgid "no column table for provider %1"
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:175
+msgctxt "7zpfm"
+msgid "no detail"
+msgstr ""
+
+#: port/backends/qt/folder_navigation.cpp:482
+msgctxt "7zpfm"
+msgid "no engine link/context bound"
+msgstr ""
+
+#: port/backends/qt/folder_columns.cpp:130 port/backends/qt/folder_navigation.cpp:1035 port/backends/qt/folder_refresh.cpp:154
+msgctxt "7zpfm"
+msgid "no folder open"
+msgstr ""
+
+#: port/backends/qt/folder_navigation.cpp:907
+msgctxt "7zpfm"
+msgid "no item at row %1"
+msgstr ""
+
+#: port/backends/qt/panel.cpp:231
+msgctxt "7zpfm"
+msgid "no model bound"
+msgstr ""
+
+#: port/core/ops/folder_zpfm.cpp:1467
+msgctxt "7zpfm"
+msgid "no such dir inside archive: %1"
+msgstr ""
+
+#: port/core/ops/folder_zpfm.cpp:1817 port/core/ops/folder_zpfm.cpp:1831 port/core/ops/folder_zpfm.cpp:1844 port/core/ops/folder_zpfm.cpp:1872
+msgctxt "7zpfm"
+msgid "no such file or dir: %1"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:214
+msgctxt "7zpfm"
+msgid "no suitable archive format"
+msgstr ""
+
+#: port/backends/qt/folder_navigation.cpp:1044
+msgctxt "7zpfm"
+msgid "no-parent: folder prop 101 unanswered (nowhere above)"
+msgstr ""
+
+#: port/core/ops/folder_zpfm.cpp:1399 port/core/ops/folder_zpfm.cpp:1407 port/core/ops/folder_zpfm.cpp:1418
+msgctxt "7zpfm"
+msgid "not an archive or unreadable: %1"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:222
+msgctxt "7zpfm"
+msgid "not enough space on the destination"
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:190 port/core/ops/abi_zpfm.cpp:209
+msgctxt "7zpfm"
+msgid "not found"
+msgstr ""
+
+#. IDS_COMPRESS_NS
+#: port/core/models/compress_zpfm.cpp:1450 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:227
+msgctxt "7zpfm"
+msgid "ns"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:202
+msgctxt "7zpfm"
+msgid "operation completed"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:54 port/core/ops/abi_zpfm.cpp:208
+msgctxt "7zpfm"
+msgid "out of memory"
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:174
+msgctxt "7zpfm"
+msgid "path %1: %2"
+msgstr ""
+
+#: port/core/ops/folder_zpfm.cpp:1738
+msgctxt "7zpfm"
+msgid "path must be absolute without . or .. components: %1"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:217
+msgctxt "7zpfm"
+msgid "permission denied"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:218
+msgctxt "7zpfm"
+msgid "read failed"
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:162
+msgctxt "7zpfm"
+msgid "release builds use the internal engine only"
+msgstr ""
+
+#. IDS_MEM_REQUIRED_MEM_SIZE
+#: port/core/models/compress_zpfm.cpp:2086 port/core/models/progress_zpfm.cpp:516 port/core/ops/benchmark_zpfm.cpp:402 vendor/7zip/CPP/7zip/UI/FileManager/resourceGui.rc:22
+msgctxt "7zpfm"
+msgid "required memory usage size"
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:223
+msgctxt "7zpfm"
+msgid "reset exports missing for SETTINGS_RESET capability"
+msgstr ""
+
+#. IDS_COMPRESS_SEC
+#: port/core/models/compress_zpfm.cpp:1450 vendor/7zip/CPP/7zip/UI/GUI/CompressDialog.rc:226
+msgctxt "7zpfm"
+msgid "sec"
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:232
+msgctxt "7zpfm"
+msgid "settings exports missing for SETTINGS capability"
+msgstr ""
+
+#: port/backends/qt/folder_columns.cpp:234 port/backends/qt/folder_columns.cpp:267
+msgctxt "7zpfm"
+msgid "sort column %1 out of range"
+msgstr ""
+
+#: port/core/models/operation_text_zpfm.cpp:107
+msgctxt "7zpfm"
+msgid "the archive's copy differs from the source"
+msgstr ""
+
+#: port/core/models/extract_plan_zpfm.cpp:1282
+msgctxt "7zpfm"
+msgid "too big number of parts"
+msgstr ""
+
+#: port/specs/about_spec.h:18
+msgctxt "7zpfm"
+msgid "unRAR licence"
+msgstr ""
+
+#: port/core/models/cli_zpfm.cpp:196
+msgctxt "7zpfm"
+msgid "unknown argument '%1'"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:243
+msgctxt "7zpfm"
+msgid "unknown result code"
+msgstr ""
+
+#: port/core/models/cli_zpfm.cpp:166
+msgctxt "7zpfm"
+msgid "usage: 7zpfm [[--] PATH]\n       PATH : a folder, or an archive to open; a missing tail opens the nearest folder\n       --version : print the 7zpfm and engine versions and archive format count\n"
+msgstr ""
+
+#: port/backends/qt/folder_navigation.cpp:919
+msgctxt "7zpfm"
+msgid "volume has no filesystem path"
+msgstr ""
+
+#: port/backends/gtk/replace_dialog.cpp:19 port/backends/qt/replace_dialog.cpp:10
+msgctxt "7zpfm"
+msgid "with this one?"
+msgstr ""
+
+#: port/core/ops/abi_zpfm.cpp:213
+msgctxt "7zpfm"
+msgid "write failed"
+msgstr ""
+
+#: port/core/os/linux_process_zpfm.cpp:365
+msgctxt "7zpfm"
+msgid "xdg-email did not finish within 30 seconds and was stopped."
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:306
+msgctxt "7zpfm"
+msgid "zpfm_ctx_get_prop(ENGINE_VERSION) returned %1 kind %2"
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:251
+msgctxt "7zpfm"
+msgid "zpfm_launch_command missing for LAUNCH capability"
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:258
+msgctxt "7zpfm"
+msgid "zpfm_launch_policy missing for LAUNCH capability"
+msgstr ""
+
+#: port/backends/linux/engine_link.cpp:293
+msgctxt "7zpfm"
+msgid "zpfm_open returned %1"
+msgstr ""
+
+#. IDS_FILE_SIZE
+#: port/core/models/display_zpfm.cpp:1527 port/core/models/text.hpp:121 port/core/ops/file_parts_zpfm.cpp:504 vendor/7zip/CPP/7zip/UI/FileManager/OverwriteDialog.rc:92
+msgctxt "7zpfm"
+msgid "{0} bytes"
+msgstr ""
+
+#. IDS_N_SELECTED_ITEMS
+#: vendor/7zip/CPP/7zip/UI/FileManager/resource.rc:192
+msgctxt "7zpfm"
+msgid "{0} object(s) selected"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:128
+msgctxt "QDialog"
+msgid "&Archive:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:241
+msgctxt "QDialog"
+msgid "&Dictionary size:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:370
+msgctxt "QDialog"
+msgid "&Encryption method:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:243
+msgctxt "QDialog"
+msgid "&Solid Block size:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:322
+msgctxt "QDialog"
+msgid "&Update mode:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:242
+msgctxt "QDialog"
+msgid "&Word size:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:326
+msgctxt "QDialog"
+msgid "Absolute pathnames"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:323
+msgctxt "QDialog"
+msgid "Add and replace files"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:139 port/backends/qt/compress_dialog.cpp:171 port/backends/qt/compress_dialog.cpp:743 port/backends/qt/compress_dialog.cpp:754 port/backends/qt/compress_dialog.cpp:760 port/backends/qt/compress_dialog.cpp:78
+msgctxt "QDialog"
+msgid "Add to Archive"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:238
+msgctxt "QDialog"
+msgid "Archive &format:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:155
+msgctxt "QDialog"
+msgid "Browse"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:340
+msgctxt "QDialog"
+msgid "Compress shared files"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:239
+msgctxt "QDialog"
+msgid "Compression &level:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:240
+msgctxt "QDialog"
+msgid "Compression &method:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:337
+msgctxt "QDialog"
+msgid "Create SF&X archive"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:341
+msgctxt "QDialog"
+msgid "Delete files after compression"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:469
+msgctxt "QDialog"
+msgid "Do not change source files last access time"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:371
+msgctxt "QDialog"
+msgid "Encrypt file &names"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:342
+msgctxt "QDialog"
+msgid "Encryption"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:357
+msgctxt "QDialog"
+msgid "Enter &password:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:324
+msgctxt "QDialog"
+msgid "Freshen existing files"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:326
+msgctxt "QDialog"
+msgid "Full pathnames"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:250
+msgctxt "QDialog"
+msgid "Memory usage for Compressing:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:254
+msgctxt "QDialog"
+msgid "Memory usage for Decompressing:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:405
+msgctxt "QDialog"
+msgid "NTFS"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:339
+msgctxt "QDialog"
+msgid "No portable self-extracting module is available."
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:244
+msgctxt "QDialog"
+msgid "Number of CPU &threads:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:297 port/backends/qt/compress_dialog.cpp:327 port/backends/qt/compress_dialog.cpp:398
+msgctxt "QDialog"
+msgid "Options"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:281
+msgctxt "QDialog"
+msgid "Parameters:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:325
+msgctxt "QDialog"
+msgid "Path mode:"
+msgstr ""
+
+#: port/backends/qt/properties_dialog.cpp:37 port/backends/qt/properties_dialog.cpp:99
+msgctxt "QDialog"
+msgid "Properties"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:358
+msgctxt "QDialog"
+msgid "Reenter password:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:326
+msgctxt "QDialog"
+msgid "Relative pathnames"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:463
+msgctxt "QDialog"
+msgid "Set archive time to latest file time"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:359
+msgctxt "QDialog"
+msgid "Show Password"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:260
+msgctxt "QDialog"
+msgid "Split to &volumes, bytes:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:421
+msgctxt "QDialog"
+msgid "Store alternate data streams"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:460
+msgctxt "QDialog"
+msgid "Store creation time"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:424
+msgctxt "QDialog"
+msgid "Store file security"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:420
+msgctxt "QDialog"
+msgid "Store hard links"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:461
+msgctxt "QDialog"
+msgid "Store last access time"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:459
+msgctxt "QDialog"
+msgid "Store modification time"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:419
+msgctxt "QDialog"
+msgid "Store symbolic links"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:324
+msgctxt "QDialog"
+msgid "Synchronize files"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:436
+msgctxt "QDialog"
+msgid "Time"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:451
+msgctxt "QDialog"
+msgid "Timestamp precision:"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:323
+msgctxt "QDialog"
+msgid "Update and add files"
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:422
+msgctxt "QDialog"
+msgid "Windows alternate data streams are unavailable on Linux."
+msgstr ""
+
+#: port/backends/qt/compress_dialog.cpp:425
+msgctxt "QDialog"
+msgid "Windows security descriptors and POSIX ACL preservation are unavailable. Basic POSIX mode bits are stored where supported."
+msgstr ""
+
+#: port/backends/qt/file_clipboard.cpp:915
+msgctxt "QObject"
+msgid "Extract files"
+msgstr ""
+
+#: port/backends/qt/extract_dialog.cpp:56
+msgctxt "ZpfExtractDialog"
+msgid "E&xtract to:"
+msgstr ""
+
+#: port/backends/qt/extract_dialog.cpp:124
+msgctxt "ZpfExtractDialog"
+msgid "Eliminate duplication of root folder"
+msgstr ""
+
+#: port/backends/qt/extract_dialog.cpp:125
+msgctxt "ZpfExtractDialog"
+msgid "Overwrite mode:"
+msgstr ""
+
+#: port/backends/qt/extract_dialog.cpp:126
+msgctxt "ZpfExtractDialog"
+msgid "Password"
+msgstr ""
+
+#: port/backends/qt/extract_dialog.cpp:123
+msgctxt "ZpfExtractDialog"
+msgid "Path mode:"
+msgstr ""
+
+#: port/backends/qt/extract_dialog.cpp:139
+msgctxt "ZpfExtractDialog"
+msgid "Restore file security"
+msgstr ""
+
+#: port/backends/qt/extract_dialog.cpp:104
+msgctxt "ZpfExtractDialog"
+msgid "Separate destination folder name"
+msgstr ""
+
+#: port/backends/qt/extract_dialog.cpp:132
+msgctxt "ZpfExtractDialog"
+msgid "Show Password"
+msgstr ""
+
+#: port/backends/qt/extract_dialog.cpp:141
+msgctxt "ZpfExtractDialog"
+msgid "Windows file security restoration is unavailable on this backend."
+msgstr ""
+
+#: port/backends/qt/sevenzip_menu.cpp:1061 port/backends/qt/sevenzip_menu.cpp:600 port/backends/qt/sevenzip_menu.cpp:621 port/backends/qt/sevenzip_menu.cpp:667
+msgctxt "ZpfSevenZipMenu"
+msgid "Add to Archive"
+msgstr ""
+
+#: port/backends/qt/sevenzip_menu.cpp:535
+msgctxt "ZpfSevenZipMenu"
+msgid "Cannot open selection folder: %1"
+msgstr ""
+
+#: port/backends/qt/sevenzip_menu.cpp:226 port/backends/qt/sevenzip_menu.cpp:964
+msgctxt "ZpfSevenZipMenu"
+msgid "Extract"
+msgstr ""
+
+#: port/backends/qt/sevenzip_menu.cpp:890
+msgctxt "ZpfSevenZipMenu"
+msgid "Open failed"
+msgstr ""
+
+#: port/backends/qt/sevenzip_menu.cpp:439
+msgctxt "ZpfSevenZipMenu"
+msgid "Open with this handler or parser. Available operations depend on the selected view."
+msgstr ""
+
+#: port/backends/qt/sevenzip_menu.cpp:560
+msgctxt "ZpfSevenZipMenu"
+msgid "This operation is unavailable for the selected items."
+msgstr ""

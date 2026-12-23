@@ -1,0 +1,3 @@
+# Presentation specs are declarative inputs that generators read line by line
+# (for example about_resources.py reads about_spec.h). They are not reformatted.
+DisableFormat: true

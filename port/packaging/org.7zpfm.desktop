@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=7zpfm
+Icon=org.7zpfm
+Exec=7zpfm -- %f
+Terminal=false
+Categories=Utility;Archiving;
+MimeType=application/x-7z-compressed;application/zip;application/vnd.rar;application/x-tar;application/gzip;application/x-bzip2;application/x-xz;

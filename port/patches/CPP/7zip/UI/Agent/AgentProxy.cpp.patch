@@ -1,0 +1,23 @@
+# Upstream: CPP/7zip/UI/Agent/AgentProxy.cpp
+# Base-SHA256: 5919cfbb76814f1369e65079fa9a59814d3002d9da8f591881628130f26f7036
+# Hunk 1: Upstream defect: CProxyArc2::Load copies an item's name after the property that holds it is freed (a use-after-free on archive data; WIM, FAT, APFS and XAR names come out as garbage on POSIX); declare the property where it lives until the copy (docs/upstream-fixes.md).
+# Hunk 2: The inner declaration that hunk 1 replaces.
+--- a/CPP/7zip/UI/Agent/AgentProxy.cpp
++++ b/CPP/7zip/UI/Agent/AgentProxy.cpp
+@@ -974,6 +974,8 @@
+     {
+       const wchar_t *s;
+       unsigned len;
++      // ZPF: upstream frees the name before copying it (the property's scope).
++      NCOM::CPropVariant prop;
+       if (p && propType == NPropDataType::kUtf8z)
+       {
+         tempAString = (const char *)p;
+@@ -983,7 +985,6 @@
+       }
+       else
+       {
+-        NCOM::CPropVariant prop;
+         RINOK(arc.Archive->GetProperty(i, kpidName, &prop))
+         if (prop.vt == VT_BSTR)
+           s = prop.bstrVal;

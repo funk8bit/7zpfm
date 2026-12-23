@@ -1,0 +1,17 @@
+# Upstream: CPP/7zip/Compress/Rar3Decoder.cpp
+# Base-SHA256: fee600a4b359a12fc38a4a95f057d075a5f34a1eea9ba545915de9049d006d96
+# Hunk 1: Upstream defect: running out of memory for a filter is reported as a data error by catch(...); return E_OUTOFMEMORY (docs/upstream-fixes.md).
+--- a/CPP/7zip/Compress/Rar3Decoder.cpp
++++ b/CPP/7zip/Compress/Rar3Decoder.cpp
+@@ -940,6 +940,11 @@
+     return res;
+   }
+   catch(const CInBufferException &e)  { /* _errorMode = true; */ return e.ErrorCode; }
++  // ZPF: upstream reports running out of memory as a data error. Only the
++  // filters' allocations throw here, and they are bounded (at most 8193
++  // filters, each allocation at most 8 KB), so a failure is memory, not
++  // damaged data.
++  catch(const CNewException &) { return E_OUTOFMEMORY; }
+   catch(...) { /* _errorMode = true; */ return S_FALSE; }
+   // CNewException is possible here. But probably CNewException is caused
+   // by error in data stream.

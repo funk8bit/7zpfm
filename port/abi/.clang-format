@@ -1,0 +1,4 @@
+# The flat C ABI headers are a hand-aligned, line-oriented contract read by the
+# Swift importer, the ctypes test harnesses and the fingerprint tools; one
+# definition per line. They are not reformatted.
+DisableFormat: true

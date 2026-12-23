@@ -1,0 +1,191 @@
+{
+  "catalog_schema": 1,
+  "template_id": "sha256:ea8073cec044fdb35de0635ba482793289a0e027567b1f1dbc7c4a9c8b1b16da",
+  "inputs": {
+    "shared": "sha256:db4fcd1e98ba2214df5eda87ac37a607db39d912727387b06a0f2b538a43386f",
+    "native": "sha256:96f03a168035bad6b18cc892c76ab4635e3b599ed15a7a28c32fa956fad23928"
+  },
+  "catalogues": [
+    {
+      "file": "7zpfm_ar.ts",
+      "language": "ar",
+      "catalog_id": "sha256:7efd7fde916f87a2d3647c54be86cca31ef83af2ea38df75de7801917fa755ec",
+      "based_on_template": "sha256:ea8073cec044fdb35de0635ba482793289a0e027567b1f1dbc7c4a9c8b1b16da",
+      "issues": [],
+      "coverage": {
+        "translated": 1283,
+        "unfinished": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "invalid-placeholders": 0,
+        "invalid-plural": 0
+      },
+      "file_sha256": "sha256:8beaa272b5ae6dc39ba31c8e6043997e6d55305234aacb20e43fec15233650dd"
+    },
+    {
+      "file": "7zpfm_de.ts",
+      "language": "de",
+      "catalog_id": "sha256:dff8fe36ead8c580ae6a25cb5f1605c0c2774e5449179ae150fdeaa39eb62971",
+      "based_on_template": "sha256:ea8073cec044fdb35de0635ba482793289a0e027567b1f1dbc7c4a9c8b1b16da",
+      "issues": [],
+      "coverage": {
+        "translated": 1283,
+        "unfinished": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "invalid-placeholders": 0,
+        "invalid-plural": 0
+      },
+      "file_sha256": "sha256:5f77bc3c32c4599446d64ea6b0e1e29833852100b4bd8c1505e9cb888bfd39a3"
+    },
+    {
+      "file": "7zpfm_es.ts",
+      "language": "es",
+      "catalog_id": "sha256:5f455d75f19ff525cf16fbed6cf7c0997c0921042deed6e78d29e585cf9fb4cb",
+      "based_on_template": "sha256:ea8073cec044fdb35de0635ba482793289a0e027567b1f1dbc7c4a9c8b1b16da",
+      "issues": [],
+      "coverage": {
+        "translated": 1283,
+        "unfinished": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "invalid-placeholders": 0,
+        "invalid-plural": 0
+      },
+      "file_sha256": "sha256:c4780901047e79d58318066340eb909eddb5126b6d5af9e4e9a1413f8db956df"
+    },
+    {
+      "file": "7zpfm_fr.ts",
+      "language": "fr",
+      "catalog_id": "sha256:b7e15b47b102b813241343273d8147e577f7d59537c185778bd4004e5d142bb7",
+      "based_on_template": "sha256:ea8073cec044fdb35de0635ba482793289a0e027567b1f1dbc7c4a9c8b1b16da",
+      "issues": [],
+      "coverage": {
+        "translated": 1283,
+        "unfinished": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "invalid-placeholders": 0,
+        "invalid-plural": 0
+      },
+      "file_sha256": "sha256:fb0b762cf8a747e048003672db9622fd626322608364a7854b96ae71268f17ac"
+    },
+    {
+      "file": "7zpfm_it.ts",
+      "language": "it",
+      "catalog_id": "sha256:8f784ddb277b5bc408d752d942fc535983dd7916a15823d0ddc08a14de1a0cf2",
+      "based_on_template": "sha256:ea8073cec044fdb35de0635ba482793289a0e027567b1f1dbc7c4a9c8b1b16da",
+      "issues": [],
+      "coverage": {
+        "translated": 1283,
+        "unfinished": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "invalid-placeholders": 0,
+        "invalid-plural": 0
+      },
+      "file_sha256": "sha256:6e534d500824f4eb9d3c806285fc1fc670aa91a66a198c47db92c0c00b9af042"
+    },
+    {
+      "file": "7zpfm_ja.ts",
+      "language": "ja",
+      "catalog_id": "sha256:c7ac42970d5d052177fd6654f54e73dce8ca61076f6471beb3bf11ed6a0ccd87",
+      "based_on_template": "sha256:ea8073cec044fdb35de0635ba482793289a0e027567b1f1dbc7c4a9c8b1b16da",
+      "issues": [],
+      "coverage": {
+        "translated": 1283,
+        "unfinished": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "invalid-placeholders": 0,
+        "invalid-plural": 0
+      },
+      "file_sha256": "sha256:eba4471d87143a14ee6ca1b0519342904b7d4a998846b03e233d330f67ab0293"
+    },
+    {
+      "file": "7zpfm_ko.ts",
+      "language": "ko",
+      "catalog_id": "sha256:bc87edc98cd33445edda97ded952b527f16edb0160737b64e3a43e7d4ac82b26",
+      "based_on_template": "sha256:ea8073cec044fdb35de0635ba482793289a0e027567b1f1dbc7c4a9c8b1b16da",
+      "issues": [],
+      "coverage": {
+        "translated": 1283,
+        "unfinished": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "invalid-placeholders": 0,
+        "invalid-plural": 0
+      },
+      "file_sha256": "sha256:ec280766ba7c224b89a167c3404e83b79f37ab9000568378cb616604ce50c209"
+    },
+    {
+      "file": "7zpfm_pt_BR.ts",
+      "language": "pt_BR",
+      "catalog_id": "sha256:c237c91863fbb6376936d00b09f92013cd04e2e13e1fb727db4aad63641085a8",
+      "based_on_template": "sha256:ea8073cec044fdb35de0635ba482793289a0e027567b1f1dbc7c4a9c8b1b16da",
+      "issues": [],
+      "coverage": {
+        "translated": 1283,
+        "unfinished": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "invalid-placeholders": 0,
+        "invalid-plural": 0
+      },
+      "file_sha256": "sha256:c553bda4f03c98ec8acb141be05b8cd0124e4f8ac2a9c990b89d582158fc9b24"
+    },
+    {
+      "file": "7zpfm_pt_PT.ts",
+      "language": "pt_PT",
+      "catalog_id": "sha256:c24685a1a420606a1a20b37b662ed4b4428ffb03cd3322eef8b17f53f808e299",
+      "based_on_template": "sha256:ea8073cec044fdb35de0635ba482793289a0e027567b1f1dbc7c4a9c8b1b16da",
+      "issues": [],
+      "coverage": {
+        "translated": 1283,
+        "unfinished": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "invalid-placeholders": 0,
+        "invalid-plural": 0
+      },
+      "file_sha256": "sha256:1087584ea55b75bbc8eb0f123b63289f8134c0a4013a52dd3030b3d49a00614a"
+    },
+    {
+      "file": "7zpfm_zh_Hans.ts",
+      "language": "zh_Hans",
+      "catalog_id": "sha256:7a7e1890f053ba7baaa55a089ea4f7f97b0f23180dd1ac1d558566a87ba7b3b9",
+      "based_on_template": "sha256:ea8073cec044fdb35de0635ba482793289a0e027567b1f1dbc7c4a9c8b1b16da",
+      "issues": [],
+      "coverage": {
+        "translated": 1283,
+        "unfinished": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "invalid-placeholders": 0,
+        "invalid-plural": 0
+      },
+      "file_sha256": "sha256:6857171d8bb55820f1ca83e8b1d60c0e036d4075fd7ad24745990cb449686c86"
+    },
+    {
+      "file": "7zpfm_zh_Hant.ts",
+      "language": "zh_Hant",
+      "catalog_id": "sha256:a20375860e0d5ae50c9f0ec015d227aeaf98bf7440e310e2166b4c63316e38ae",
+      "based_on_template": "sha256:ea8073cec044fdb35de0635ba482793289a0e027567b1f1dbc7c4a9c8b1b16da",
+      "issues": [],
+      "coverage": {
+        "translated": 1283,
+        "unfinished": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "invalid-placeholders": 0,
+        "invalid-plural": 0
+      },
+      "file_sha256": "sha256:c7b2d1078bfab2f0a3186e0e0ffd318848bbcd1155c2060cfc95628c890a4761"
+    }
+  ],
+  "manifest_id": "sha256:c18599ba3cb1f5a59e9e866a91e6328ed8e5873a7d61d974d65e78164da7a927",
+  "template": {
+    "file": "merged_en.ts",
+    "file_sha256": "sha256:ae2e37682ee378a8484f7ab43b5293ccc1adb8dfbf35cfac34765d763a91cb72"
+  }
+}

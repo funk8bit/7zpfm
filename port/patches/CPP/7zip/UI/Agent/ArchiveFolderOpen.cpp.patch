@@ -1,0 +1,33 @@
+# Upstream: CPP/7zip/UI/Agent/ArchiveFolderOpen.cpp
+# Base-SHA256: 561a537dd7d47b8fe11c62dcd6ac2fbb997581867206a74fb2be1ff5ac9e665c
+# Hunk 1: Declare upstream's COM_TRY macros.
+# Hunk 2: Upstream defect: an exception in this throw() method (OpenFolderFile), such as running out of memory for the new CAgent, ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 3: The end of the COM_TRY of hunk 2.
+--- a/CPP/7zip/UI/Agent/ArchiveFolderOpen.cpp
++++ b/CPP/7zip/UI/Agent/ArchiveFolderOpen.cpp
+@@ -4,6 +4,7 @@
+ 
+ // #ifdef NEW_FOLDER_INTERFACE
+ 
++#include "../../../Common/ComTry.h"
+ #include "../../../Common/StringToInt.h"
+ #include "../../../Windows/DLL.h"
+ #include "../../../Windows/ResourceString.h"
+@@ -93,6 +94,9 @@
+     const wchar_t *filePath, const wchar_t *arcFormat,
+     IFolderFolder **resultFolder, IProgress *progress))
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   CMyComPtr<IArchiveOpenCallback> openArchiveCallback;
+   if (progress)
+   {
+@@ -128,6 +132,7 @@
+     RINOK(hres)
+   }
+   return res;
++  COM_TRY_END
+ }
+ 
+ /*

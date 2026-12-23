@@ -1,0 +1,15 @@
+# Upstream: CPP/7zip/Archive/Zip/ZipHandler.cpp
+# Base-SHA256: 579287a77ab8213851638c574126e613109a0571701bc4b719fcc572458d0641
+# Hunk 1: Upstream defect: a password that cannot be set for want of memory is reported as a wrong password, so the user is asked for it again; return the failure (docs/upstream-fixes.md).
+--- a/CPP/7zip/Archive/Zip/ZipHandler.cpp
++++ b/CPP/7zip/Archive/Zip/ZipHandler.cpp
+@@ -1128,6 +1128,9 @@
+       }
+       HRESULT result = cryptoSetPassword->CryptoSetPassword(
+         (const Byte *)(const char *)charPassword, charPassword.Len());
++      // ZPF: upstream reports running out of memory as a wrong password.
++      if (result == E_OUTOFMEMORY)
++        return result;
+       if (result != S_OK)
+       {
+         res = NExtract::NOperationResult::kWrongPassword;

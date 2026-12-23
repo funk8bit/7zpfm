@@ -1,0 +1,64 @@
+# Upstream: CPP/7zip/UI/Common/ArchiveExtractCallback.cpp
+# Base-SHA256: 03137dc2f4d32554b349395f8045ff45b53c1067ede2bd0a6025cbb8d2fa7b33
+# Hunk 1: Upstream defect: an exception in this throw() method (ReportExtractResult), such as running out of memory for the name of a block whose data error it reports ("#0"), ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 2: The end of the COM_TRY of hunk 1.
+# Hunk 3: Upstream defect: an exception in this throw() method (RequestMemoryUse), such as running out of memory for the path string when a large dictionary is asked for, ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 4: The end of the COM_TRY of hunk 3.
+# Hunk 5: Upstream defect: CloseArc throws when memory runs out, and CArchiveExtractCallback_Closer's destructor calls it again while that exception unwinds, so a second exception ends the process; return the failure with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 6: The end of the COM_TRY of hunk 5.
+--- a/CPP/7zip/UI/Common/ArchiveExtractCallback.cpp
++++ b/CPP/7zip/UI/Common/ArchiveExtractCallback.cpp
+@@ -2896,6 +2896,9 @@
+ 
+ Z7_COM7F_IMF(CArchiveExtractCallback::ReportExtractResult(UInt32 indexType, UInt32 index, Int32 opRes))
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   if (_folderArchiveExtractCallback2)
+   {
+     bool isEncrypted = false;
+@@ -2919,6 +2922,7 @@
+   }
+ 
+   return S_OK;
++  COM_TRY_END
+ }
+ 
+ 
+@@ -3015,6 +3019,9 @@
+     UInt32 flags, UInt32 indexType, UInt32 index, const wchar_t *path,
+     UInt64 requiredSize, UInt64 *allowedSize, UInt32 *answerFlags))
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   if ((flags & NRequestMemoryUseFlags::k_IsReport) == 0)
+   {
+     const UInt64 memLimit = _ntOptions.MemLimit;
+@@ -3078,6 +3085,7 @@
+   return _requestMemoryUseCallback->RequestMemoryUse(
+       flags, indexType, index, path,
+       requiredSize, allowedSize, answerFlags);
++  COM_TRY_END
+ }
+ 
+ #endif // Z7_SFX
+@@ -3224,6 +3232,10 @@
+ 
+ HRESULT CArchiveExtractCallback::CloseArc()
+ {
++  // ZPF: upstream CloseArc throws twice: when memory runs out it throws, and
++  // CArchiveExtractCallback_Closer's destructor calls it again while that
++  // exception unwinds, so a second one ends the process. Return the failure.
++  COM_TRY_BEGIN
+   // we call CloseReparseAndFile() here because we can have non-closed file in some cases?
+   HRESULT res = CloseReparseAndFile();
+ #ifdef SUPPORT_LINKS
+@@ -3240,4 +3252,5 @@
+   }
+   _arc = NULL;
+   return res;
+-}
++  COM_TRY_END
++}

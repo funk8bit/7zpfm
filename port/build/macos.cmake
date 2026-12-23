@@ -1,0 +1,23 @@
+# Set deployment policy before project() initializes the C/C++ toolchain.
+include_guard(GLOBAL)
+if(CMAKE_HOST_APPLE OR CMAKE_SYSTEM_NAME STREQUAL "Darwin")
+  if(NOT DEFINED CMAKE_OSX_DEPLOYMENT_TARGET)
+    set(CMAKE_OSX_DEPLOYMENT_TARGET "11.0" CACHE STRING "Oldest macOS deployment target")
+  endif()
+  if(CMAKE_OSX_DEPLOYMENT_TARGET VERSION_LESS "11.0")
+    message(FATAL_ERROR "7zpfm requires a macOS deployment target of at least 11.0")
+  endif()
+  if(NOT DEFINED CMAKE_OSX_ARCHITECTURES)
+    if(ZPF_INTERNAL_ENGINE)
+      set(CMAKE_OSX_ARCHITECTURES "arm64;x86_64" CACHE STRING "macOS application architectures")
+    else()
+      # Standalone engine builds target this Mac's architecture; product builds are universal.
+      execute_process(COMMAND uname -m OUTPUT_VARIABLE ZPF_NATIVE_ARCH OUTPUT_STRIP_TRAILING_WHITESPACE
+        RESULT_VARIABLE ZPF_NATIVE_ARCH_STATUS)
+      if(NOT ZPF_NATIVE_ARCH_STATUS EQUAL 0)
+        message(FATAL_ERROR "Cannot determine the native architecture")
+      endif()
+      set(CMAKE_OSX_ARCHITECTURES "${ZPF_NATIVE_ARCH}" CACHE STRING "macOS architectures")
+    endif()
+  endif()
+endif()

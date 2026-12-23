@@ -1,0 +1,14 @@
+# Upstream: CPP/7zip/Archive/Chm/ChmHandler.cpp
+# Base-SHA256: c39323da10cdc7a6f97a1f09945d496b00227641a60a9338d460df0c9fdb44aa
+# Hunk 1: Upstream defect: running out of memory while it opens a CHM file is reported as not an archive ("no suitable archive format"); return E_OUTOFMEMORY (docs/upstream-fixes.md).
+--- a/CPP/7zip/Archive/Chm/ChmHandler.cpp
++++ b/CPP/7zip/Archive/Chm/ChmHandler.cpp
+@@ -198,6 +198,8 @@
+     */
+     m_Stream = inStream;
+   }
++  // ZPF: upstream reports running out of memory as not an archive.
++  catch(const CNewException &) { return E_OUTOFMEMORY; }
+   catch(...)
+   {
+     return S_FALSE;

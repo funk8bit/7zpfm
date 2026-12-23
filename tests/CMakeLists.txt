@@ -1,0 +1,15 @@
+# The suite's action checks: one program that links 7zpfm's core as the
+# clients do. tests/run configures and builds it in build-tests/.
+cmake_minimum_required(VERSION 3.16)
+include(../port/build/macos.cmake)
+project(actions C CXX)
+set(ZPF_INTERNAL_ENGINE ON)
+find_package(Threads REQUIRED)
+add_subdirectory(../port engine EXCLUDE_FROM_ALL)
+add_executable(actions actions.cpp)
+target_compile_features(actions PRIVATE cxx_std_17)
+target_include_directories(actions PRIVATE ../port/abi)
+zpf_link_obj(actions)
+if(APPLE)
+  target_link_libraries(actions PRIVATE "-framework CoreFoundation")
+endif()

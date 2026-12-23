@@ -1,0 +1,6 @@
+<RCC><qresource prefix="/about">
+<file alias="License.txt">../../../vendor/7zip/DOC/License.txt</file>
+<file alias="copying.txt">../../../vendor/7zip/DOC/copying.txt</file>
+<file alias="unRarLicense.txt">../../../vendor/7zip/DOC/unRarLicense.txt</file>
+<file alias="7zipLogo.ico">../../../vendor/7zip/CPP/7zip/UI/FileManager/7zipLogo.ico</file>
+</qresource></RCC>

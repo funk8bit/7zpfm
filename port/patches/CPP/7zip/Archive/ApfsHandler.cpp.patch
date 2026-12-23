@@ -1,0 +1,24 @@
+# Upstream: CPP/7zip/Archive/ApfsHandler.cpp
+# Base-SHA256: 945e1db7f73be5b0dd63086ca7dbe3166722ab5562d9b25e4e3b000f26173afb
+# Hunk 1: Upstream defect: an exception in this throw() method (GetStream), such as running out of memory for the stream and extent list of a file it extracts or tests, ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 2: The end of the COM_TRY of hunk 1.
+--- a/CPP/7zip/Archive/ApfsHandler.cpp
++++ b/CPP/7zip/Archive/ApfsHandler.cpp
+@@ -4294,6 +4294,9 @@
+ 
+ Z7_COM7F_IMF(CHandler::GetStream(UInt32 index, ISequentialInStream **stream))
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   *stream = NULL;
+ 
+   const CRef2 &ref2 = Refs2[index];
+@@ -4367,6 +4370,7 @@
+     }
+   }
+   return GetStream2(_stream, extents, rem, stream);
++  COM_TRY_END
+ }
+ 
+ 

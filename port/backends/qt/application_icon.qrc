@@ -1,0 +1,13 @@
+<RCC>
+  <qresource prefix="/application-icon">
+    <file alias="16.png">../../packaging/icons/png/7zpfm-16.png</file>
+    <file alias="24.png">../../packaging/icons/png/7zpfm-24.png</file>
+    <file alias="32.png">../../packaging/icons/png/7zpfm-32.png</file>
+    <file alias="48.png">../../packaging/icons/png/7zpfm-48.png</file>
+    <file alias="64.png">../../packaging/icons/png/7zpfm-64.png</file>
+    <file alias="128.png">../../packaging/icons/png/7zpfm-128.png</file>
+    <file alias="256.png">../../packaging/icons/png/7zpfm-256.png</file>
+    <file alias="512.png">../../packaging/icons/png/7zpfm-512.png</file>
+    <file alias="1024.png">../../packaging/icons/png/7zpfm-1024.png</file>
+  </qresource>
+</RCC>

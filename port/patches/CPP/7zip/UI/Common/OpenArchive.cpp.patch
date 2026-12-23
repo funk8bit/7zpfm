@@ -1,0 +1,22 @@
+# Upstream: CPP/7zip/UI/Common/OpenArchive.cpp
+# Base-SHA256: bbf3043c79fa6a79d6adbcd552b5b5ccbf991b20a605d84e2d6159bfe3c706a4
+# Hunk 1: Upstream defect: running out of memory while it opens the stream of an archive's main subfile (the payload of an .rpm, for example) silently shows the outer archive instead; return E_OUTOFMEMORY (docs/upstream-fixes.md).
+--- a/CPP/7zip/UI/Common/OpenArchive.cpp
++++ b/CPP/7zip/UI/Common/OpenArchive.cpp
+@@ -3304,8 +3304,14 @@
+       break;
+     
+     CMyComPtr<ISequentialInStream> subSeqStream;
+-    if (getStream->GetStream(mainSubfile, &subSeqStream) != S_OK || !subSeqStream)
+-      break;
++    {
++      // ZPF: upstream reports running out of memory as "no inner archive".
++      const HRESULT res = getStream->GetStream(mainSubfile, &subSeqStream);
++      if (res == E_OUTOFMEMORY)
++        return res;
++      if (res != S_OK || !subSeqStream)
++        break;
++    }
+     
+     CMyComPtr<IInStream> subStream;
+     if (subSeqStream.QueryInterface(IID_IInStream, &subStream) != S_OK || !subStream)

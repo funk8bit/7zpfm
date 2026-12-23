@@ -1,0 +1,15 @@
+# Upstream: CPP/7zip/UI/Common/ArchiveName.cpp
+# Base-SHA256: e3113444617309197d7bbe74e49c19da1391a990635cbdf465017aef18e0f752
+# Hunk 1: Upstream defect: CreateArchiveName assigns the parent folder's name, an FString, to a UString, so off Windows each byte of the name becomes a character and a folder named in other letters proposes its bytes as letters; convert it as a name is, with upstream's fs2us (docs/upstream-fixes.md).
+--- a/CPP/7zip/UI/Common/ArchiveName.cpp
++++ b/CPP/7zip/UI/Common/ArchiveName.cpp
+@@ -80,7 +80,8 @@
+             {
+               const int slash = dirPrefix.ReverseFind_PathSepar();
+               if (slash >= 0 && slash != (int)dirPrefix.Len() - 1)
+-                name = dirPrefix.Ptr(slash + 1);
++                // ZPF: upstream reads the folder's bytes as letters.
++                name = fs2us(dirPrefix.Ptr(slash + 1));
+               else if (fi3.Find(dirPrefix))
+                 name = fs2us(fi3.Name);
+             }

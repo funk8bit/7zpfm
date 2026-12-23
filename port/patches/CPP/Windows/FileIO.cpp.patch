@@ -1,0 +1,24 @@
+# Upstream: CPP/Windows/FileIO.cpp
+# Base-SHA256: 400ffdd5921d44e8e9c04a10e8cd658ab878edd1cf774395462820551092003b
+# Hunk 1: Declare zpf::open_preserving_atime (port/core/os/native_io.hpp).
+# Hunk 2: PreserveATime reads open without updating the access time (O_NOATIME on Linux; refused on macOS unless the volume is noatime) instead of restoring timestamps. Every open is close-on-exec (O_CLOEXEC), so no program the frontends start inherits it. A read never waits: a FIFO, device or socket is refused (ENOTSUP), checked before the open and on the opened descriptor, which is opened non-blocking, so an input swapped for a FIFO after a scan cannot block the operation.
+--- a/CPP/Windows/FileIO.cpp
++++ b/CPP/Windows/FileIO.cpp
+@@ -753,6 +753,7 @@
+ 
+ 
+ // POSIX
++#include "os/native_io.hpp"
+ 
+ #include <fcntl.h>
+ #include <unistd.h>
+@@ -807,7 +808,8 @@
+   // mode |= S_ISUID | S_ISGID | S_ISVTX; // for debug
+   // printf("\n open() mode=%o\n", (unsigned)(mode));
+ 
+-  _handle = ::open(name, flags, mode);
++  _handle = zpf::open_preserving_atime(name, flags, mode,
++      PreserveATime && (flags & O_ACCMODE) == O_RDONLY);
+   return _handle != -1;
+ 
+   /*

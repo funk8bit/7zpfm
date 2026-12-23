@@ -1,0 +1,28 @@
+# Port C/C++ formatting (clang-format 23). vendor/7zip/ is outside this tree and
+# is never formatted. Include order and comment text are left as written:
+# include order can matter for platform headers, and comments carry tables.
+BasedOnStyle: LLVM
+Language: Cpp
+Standard: c++17
+ColumnLimit: 110
+IndentWidth: 2
+ContinuationIndentWidth: 4
+PointerAlignment: Right
+SortIncludes: Never
+# String literals stay whole: localisation extraction reads them from source.
+BreakStringLiterals: false
+IncludeBlocks: Preserve
+ReflowComments: false
+# One statement per line: no short blocks, ifs, loops or case bodies on one line.
+AllowShortBlocksOnASingleLine: Never
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortEnumsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: InlineOnly
+AllowShortLambdasOnASingleLine: Inline
+# Upstream's COM method macros (vendor/7zip/CPP/7zip/IDecl.h), so that a port
+# COM method written as a function-try-block formats as a function.
+Macros:
+  - Z7_COM7F_IMF(f)=HRESULT f throw()
+  - Z7_COM7F_IMF2(t, f)=t f throw()

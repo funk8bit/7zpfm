@@ -1,0 +1,11 @@
+// Generated from port/build/x64_slice_code.S.in: the code of upstream's
+// @ZPF_ASM_SOURCE@, assembled by uasm and checked by port/build/asm_code.py,
+// for the x86_64 slice of a Mach-O build. Other slices assemble nothing.
+#if defined(__x86_64__)
+	.text
+	.p2align 6
+	.globl _@ZPF_ASM_SYMBOL@
+	.private_extern _@ZPF_ASM_SYMBOL@
+_@ZPF_ASM_SYMBOL@:
+	.incbin "@ZPF_ASM_CODE@"
+#endif

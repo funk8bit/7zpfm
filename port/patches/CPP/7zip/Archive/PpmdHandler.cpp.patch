@@ -1,0 +1,44 @@
+# Upstream: CPP/7zip/Archive/PpmdHandler.cpp
+# Base-SHA256: 3de8417ffb2bd9223221c7f04bd95606061cafdb120fed0de1c5a5f50ac13bbd
+# Hunk 1: Upstream defect: an exception in this throw() method (GetArchiveProperty), such as running out of memory for the method's name (Properties), ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 2: The end of the COM_TRY of hunk 1.
+# Hunk 3: Upstream defect: an exception in this throw() method (Extract), such as running out of memory for its progress object and model while it extracts or tests, ends the process; contain it with upstream's COM_TRY (docs/upstream-fixes.md).
+# Hunk 4: The end of the COM_TRY of hunk 3.
+--- a/CPP/7zip/Archive/PpmdHandler.cpp
++++ b/CPP/7zip/Archive/PpmdHandler.cpp
+@@ -143,6 +143,9 @@
+ 
+ Z7_COM7F_IMF(CHandler::GetArchiveProperty(PROPID propID, PROPVARIANT *value))
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   NCOM::CPropVariant prop;
+   switch (propID)
+   {
+@@ -151,6 +154,7 @@
+   }
+   prop.Detach(value);
+   return S_OK;
++  COM_TRY_END
+ }
+ 
+ 
+@@ -295,6 +299,9 @@
+ Z7_COM7F_IMF(CHandler::Extract(const UInt32 *indices, UInt32 numItems,
+     Int32 testMode, IArchiveExtractCallback *extractCallback))
+ {
++  // ZPF: upstream throw() method without COM_TRY: an exception, such as
++  // running out of memory, would end the process.
++  COM_TRY_BEGIN
+   if (numItems == 0)
+     return S_OK;
+   if (numItems != (UInt32)(Int32)-1 && (numItems != 1 || indices[0] != 0))
+@@ -400,6 +407,7 @@
+   }
+ }
+   return extractCallback->SetOperationResult(opRes);
++  COM_TRY_END
+ }
+ 
+ 

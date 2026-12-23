@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The GTK frontend's resources, compiled into the executable so that it
+     works copied alone: the catalogues (port/i18n), as Qt's build compiles
+     them in, compressed; About's logo and licences, as Qt's
+     about_resources.qrc; the application's icons, which the desktop
+     registration writes into the icon theme, as Qt's
+     application_icon.qrc, in an icon theme's folders, from which the
+     display's theme takes the window's icon (desktop_integration.h).
+     CMakeLists.txt fills the catalogues' list from the same catalogues as
+     Qt's and compiles it with glib-compile-resources. -->
+<gresources>
+  <gresource prefix="/org/7zpfm/translations">
+@ZPF_GRESOURCE_FILES@  </gresource>
+  <gresource prefix="/org/7zpfm/about">
+    <file>License.txt</file>
+    <file>copying.txt</file>
+    <file>unRarLicense.txt</file>
+    <file>7zipLogo.ico</file>
+  </gresource>
+  <gresource prefix="/org/7zpfm/icons">
+    <file alias="16x16/apps/org.7zpfm.png">7zpfm-16.png</file>
+    <file alias="24x24/apps/org.7zpfm.png">7zpfm-24.png</file>
+    <file alias="32x32/apps/org.7zpfm.png">7zpfm-32.png</file>
+    <file alias="48x48/apps/org.7zpfm.png">7zpfm-48.png</file>
+    <file alias="64x64/apps/org.7zpfm.png">7zpfm-64.png</file>
+    <file alias="128x128/apps/org.7zpfm.png">7zpfm-128.png</file>
+    <file alias="256x256/apps/org.7zpfm.png">7zpfm-256.png</file>
+    <file alias="512x512/apps/org.7zpfm.png">7zpfm-512.png</file>
+    <file alias="1024x1024/apps/org.7zpfm.png">7zpfm-1024.png</file>
+  </gresource>
+</gresources>
